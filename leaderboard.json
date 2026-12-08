@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:19:56.231675Z",
+  "updated": "2026-12-08T11:34:12.732657Z",
   "boards": {
     "walk": [
       {
@@ -30,7 +30,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 160135
+        "value": 160200
       },
       {
         "name": "YonDragon_YT",
@@ -57,52 +57,52 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 283
+        "value": 60
       },
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 124
-      },
-      {
-        "name": "JoControl",
-        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 100
-      },
-      {
-        "name": "Dr_Joshi",
-        "uuid": "300e66ae31c44c73927a8781e68943b6",
-        "value": 84
+        "value": 45
       },
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 65
+        "value": 38
       },
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 39
+        "value": 33
+      },
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 16
       },
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 24
+        "value": 16
       },
       {
-        "name": "Wild_AleXXX",
-        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
-        "value": 13
-      },
-      {
-        "name": "AsianDari",
-        "uuid": "d06d3ee1784941e2b44c90a51420741a",
-        "value": 9
+        "name": "YonDragon_YT",
+        "uuid": "b70c0d38e976443eaab0b8a470716dec",
+        "value": 8
       },
       {
         "name": "Nosh_Game",
         "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
-        "value": 8
+        "value": 5
+      },
+      {
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+        "value": 5
+      },
+      {
+        "name": "AsianDari",
+        "uuid": "d06d3ee1784941e2b44c90a51420741a",
+        "value": 4
       }
     ],
     "deaths": [
@@ -181,7 +181,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 196705
+        "value": 196878
       },
       {
         "name": "SilasHDx",
@@ -228,7 +228,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 26472
+        "value": 26479
       },
       {
         "name": "JCrafter077",
@@ -285,7 +285,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 9689
+        "value": 9696
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1597068,
-    "elytra": 1022459,
-    "playtime": 1976677,
-    "kills": 773,
+    "walk": 1597133,
+    "elytra": 1022563,
+    "playtime": 1976850,
+    "kills": 234,
     "deaths": 6332,
-    "mined": 228582,
-    "placed": 112466,
+    "mined": 228589,
+    "placed": 112473,
     "diamonds": 1732,
-    "jumps": 548122
+    "jumps": 548151
   },
   "profiles": {
     "troadd": {
@@ -371,7 +371,7 @@
       "name": "Dr_Joshi",
       "playtime": 13577,
       "walk": 6833,
-      "kills": 84,
+      "kills": 0,
       "deaths": 184,
       "mined": 34,
       "placed": 1081,
@@ -411,7 +411,7 @@
       "name": "SilasHDx",
       "playtime": 183405,
       "walk": 161265,
-      "kills": 24,
+      "kills": 16,
       "deaths": 34,
       "mined": 29701,
       "placed": 16283,
@@ -507,7 +507,7 @@
       "name": "Wild_AleXXX",
       "playtime": 68967,
       "walk": 69902,
-      "kills": 13,
+      "kills": 5,
       "deaths": 31,
       "mined": 6735,
       "placed": 3783,
@@ -593,7 +593,7 @@
       "name": "fotocast_mc",
       "playtime": 235507,
       "walk": 163362,
-      "kills": 283,
+      "kills": 60,
       "deaths": 3999,
       "mined": 10748,
       "placed": 9252,
@@ -711,20 +711,20 @@
     },
     "butterflycreeper": {
       "name": "ButterflyCreeper",
-      "playtime": 196705,
-      "walk": 160135,
-      "kills": 124,
+      "playtime": 196878,
+      "walk": 160200,
+      "kills": 45,
       "deaths": 118,
-      "mined": 26472,
-      "placed": 9689,
+      "mined": 26479,
+      "placed": 9696,
       "diamonds": 171,
       "fav-block": "netherrack",
       "fav-count": 1717,
       "first-joined": 1791216306620,
       "last-seen": 1796727600000,
       "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-      "elytra": 116698,
-      "jumps": 64277,
+      "elytra": 116802,
+      "jumps": 64306,
       "tool": "trident",
       "tool-count": 10952,
       "mob": "creeper",
@@ -733,19 +733,19 @@
       "killed-by": "player",
       "killed-by-count": 15,
       "move": {
-        "laufen": 76874,
-        "sprinten": 83260,
+        "laufen": 76894,
+        "sprinten": 83305,
         "schwimmen": 192456,
-        "elytra": 116698,
+        "elytra": 116802,
         "boot": 14964,
         "reiten": 8178,
         "lore": 1089,
         "klettern": 3640
       },
-      "tracked-minutes": 7,
+      "tracked-minutes": 8,
       "night-minutes": 0,
       "activity": {
-        "2026-12-08": 7
+        "2026-12-08": 8
       },
       "death-causes": {},
       "victim": {
@@ -763,7 +763,7 @@
       "name": "Troad13",
       "playtime": 24051,
       "walk": 19709,
-      "kills": 5,
+      "kills": 0,
       "deaths": 30,
       "mined": 1927,
       "placed": 1210,
@@ -845,7 +845,7 @@
       "name": "ReferesXP",
       "playtime": 249155,
       "walk": 201023,
-      "kills": 39,
+      "kills": 33,
       "deaths": 67,
       "mined": 29299,
       "placed": 10628,
@@ -967,7 +967,7 @@
       "name": "JoControl",
       "playtime": 211629,
       "walk": 206225,
-      "kills": 100,
+      "kills": 16,
       "deaths": 287,
       "mined": 31833,
       "placed": 21076,
@@ -1015,7 +1015,7 @@
       "name": "JCrafter077",
       "playtime": 182925,
       "walk": 187501,
-      "kills": 65,
+      "kills": 38,
       "deaths": 1357,
       "mined": 17844,
       "placed": 12130,
@@ -1063,7 +1063,7 @@
       "name": "AsianDari",
       "playtime": 57876,
       "walk": 50491,
-      "kills": 9,
+      "kills": 4,
       "deaths": 43,
       "mined": 8358,
       "placed": 2843,
@@ -1151,7 +1151,7 @@
       "name": "Nosh_Game",
       "playtime": 75424,
       "walk": 59402,
-      "kills": 8,
+      "kills": 5,
       "deaths": 12,
       "mined": 14449,
       "placed": 5131,
@@ -1195,7 +1195,7 @@
       "name": "McAffe13",
       "playtime": 59594,
       "walk": 41402,
-      "kills": 7,
+      "kills": 2,
       "deaths": 59,
       "mined": 8725,
       "placed": 1943,
@@ -1239,7 +1239,7 @@
       "name": "EinCreeperkopf",
       "playtime": 56471,
       "walk": 38610,
-      "kills": 0,
+      "kills": 1,
       "deaths": 12,
       "mined": 8609,
       "placed": 3182,
@@ -1279,7 +1279,7 @@
       "name": "NicoCreate",
       "playtime": 14465,
       "walk": 6919,
-      "kills": 3,
+      "kills": 0,
       "deaths": 41,
       "mined": 171,
       "placed": 241,
@@ -1392,7 +1392,7 @@
     "current": {
       "name": "ButterflyCreeper",
       "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-      "value": 300,
+      "value": 473,
       "kills": 0
     }
   },

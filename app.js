@@ -516,21 +516,21 @@ const MOVE = [["laufen", "Laufen", "#7bc67e"], ["sprinten", "Sprinten", "#f3c851
 /** Abzeichen aus den Profil-Daten. */
 function badgesFor(p, d) {
   const b = [];
-  const add = (ok, icon, name, why) => { if (ok) b.push({ icon, name, why }); };
+  const add = (ok, icon, name, why, req) => { if (ok) b.push({ icon, name, why, req }); };
   const wins = d.weekly?.winners?.[p.name.toLowerCase()] || 0;
-  add(wins > 0, "👑", "Spieler der Woche", `${wins}× gewonnen`);
-  add(p.diamonds >= 100, "💎", "Diamantenjäger", `${fmtNum(p.diamonds)} Diamanten`);
-  add(p.deaths >= 100, "🪦", "Stammgast im Jenseits", `${fmtNum(p.deaths)} Tode`);
-  add(p.walk >= 100000, "🏃", "Marathon", "100 km gelaufen");
-  add((p.elytra || 0) >= 500000, "🦅", "Vielflieger", "500 km mit der Elytra");
-  add((p["masks-owned"] || 0) >= 5, "🎭", "Meister der Masken", `${p["masks-owned"]} Masken erbeutet`);
-  add(p.placed >= 50000, "🧱", "Baumeister", `${fmtNum(p.placed)} Blöcke gesetzt`);
-  add(p.mined >= 50000, "⛏️", "Bergarbeiter", `${fmtNum(p.mined)} Blöcke abgebaut`);
-  add(p.kills >= 50, "⚔️", "Kämpfer", `${fmtNum(p.kills)} Kills`);
-  add(p.playtime >= 100 * 3600, "⏱️", "Dauerzocker", "100 Stunden gespielt");
-  add((p["tracked-minutes"] || 0) >= 600 && (p["night-minutes"] || 0) / p["tracked-minutes"] >= 0.3, "🌙", "Nachteule", "oft zwischen 22 und 6 Uhr online");
-  add((p["mobs-killed"] || 0) >= 5000, "🧟", "Monsterjäger", `${fmtNum(p["mobs-killed"])} Mobs besiegt`);
-  add((p.jumps || 0) >= 50000, "🐇", "Hüpfer", `${fmtNum(p.jumps)} Sprünge`);
+  add(wins > 0, "👑", "Spieler der Woche", `${wins}× gewonnen`, "Spiele in einer Woche (Montag bis Sonntag) länger als alle anderen.");
+  add(p.diamonds >= 100, "💎", "Diamantenjäger", `${fmtNum(p.diamonds)} Diamanten`, "Baue mindestens 100 Diamanterze ab.");
+  add(p.deaths >= 100, "🪦", "Stammgast im Jenseits", `${fmtNum(p.deaths)} Tode`, "Stirb mindestens 100-mal.");
+  add(p.walk >= 100000, "🏃", "Marathon", `${fmtNum(Math.round(p.walk / 1000))} km gelaufen`, "Lauf insgesamt 100 km (Gehen, Sprinten, Schleichen, im und auf dem Wasser).");
+  add((p.elytra || 0) >= 500000, "🦅", "Vielflieger", `${fmtNum(Math.round((p.elytra || 0) / 1000))} km geflogen`, "Flieg insgesamt 500 km mit der Elytra.");
+  add((p["masks-owned"] || 0) >= 5, "🎭", "Meister der Masken", `${p["masks-owned"]} Masken erbeutet`, "Erbeute mindestens 5 Masken, indem du Spieler besiegst.");
+  add(p.placed >= 50000, "🧱", "Baumeister", `${fmtNum(p.placed)} Blöcke gesetzt`, "Setze mindestens 50.000 Blöcke.");
+  add(p.mined >= 50000, "⛏️", "Bergarbeiter", `${fmtNum(p.mined)} Blöcke abgebaut`, "Baue mindestens 50.000 Blöcke ab.");
+  add(p.kills >= 50, "⚔️", "Kämpfer", `${fmtNum(p.kills)} Kills`, "Besiege mindestens 50 Spieler.");
+  add(p.playtime >= 100 * 3600, "⏱️", "Dauerzocker", `${fmtNum(hours(p.playtime))} Std. gespielt`, "Spiele insgesamt mindestens 100 Stunden.");
+  add((p["tracked-minutes"] || 0) >= 600 && (p["night-minutes"] || 0) / p["tracked-minutes"] >= 0.3, "🌙", "Nachteule", `${Math.round((p["night-minutes"] || 0) / (p["tracked-minutes"] || 1) * 100)} % der Zeit nachts online`, "Verbringe mindestens 30 % deiner Spielzeit zwischen 22 und 6 Uhr (ab 10 Stunden Spielzeit, gezählt seit dem 8.12.2026).");
+  add((p["mobs-killed"] || 0) >= 5000, "🧟", "Monsterjäger", `${fmtNum(p["mobs-killed"])} Mobs besiegt`, "Besiege mindestens 5.000 Mobs.");
+  add((p.jumps || 0) >= 50000, "🐇", "Hüpfer", `${fmtNum(p.jumps)} Sprünge`, "Springe mindestens 50.000-mal.");
   return b;
 }
 
@@ -613,7 +613,23 @@ async function openProfile(name) {
     kids.push(h("p", { class: "profile-meta" }, "Für diesen Spieler gibt es noch keine Statistik."));
   } else {
     const badges = badgesFor(p, d);
-    if (badges.length) kids.push(h("div", { class: "achievements" }, badges.map((b) => h("span", { class: "achv", title: `${b.name}: ${b.why}` }, h("b", {}, b.icon), b.name))));
+    if (badges.length) {
+      const info = h("p", { class: "achv-info", hidden: true });
+      let open = null;
+      const btns = badges.map((b) => {
+        const btn = h("button", { type: "button", class: "achv", "aria-expanded": "false" }, h("b", {}, b.icon), b.name);
+        btn.addEventListener("click", () => {
+          btns.forEach((x) => x.setAttribute("aria-expanded", "false"));
+          if (open === b) { open = null; info.hidden = true; return; }
+          open = b;
+          btn.setAttribute("aria-expanded", "true");
+          fill(info, h("strong", {}, `${b.icon} ${b.name}`), h("span", {}, b.req), h("em", {}, `${realName}: ${b.why}`));
+          info.hidden = false;
+        });
+        return btn;
+      });
+      kids.push(h("div", { class: "achievements" }, btns), info);
+    }
 
     const [kd, kdLabel] = kdText(p.kills, p.deaths);
     const avg = (k) => { const r = ranks.find((x) => x.k === k); if (!r || !r.avg) return null; const pct = Math.round(((p[k] || 0) / r.avg - 1) * 100); return `${pct >= 0 ? "+" : ""}${pct} % zum Schnitt · #${r.rank}`; };

@@ -9,6 +9,9 @@ if (!CFG.discordWebhook && CFG.discordWebhookEnc) {
 const DISCORD = Boolean(CFG.discordWebhook);
 const LIVE = !DISCORD && Boolean(CFG.supabaseUrl && CFG.supabaseAnonKey);
 const POLL_MS = 4000;
+/** Skins taeglich neu laden: Tages-Stempel an allen mc-heads.net-Bildern (sonst zeigen Browser/CDN alte Skins). */
+const SKIN_DAY = (() => { const d = new Date(); return `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`; })();
+document.querySelectorAll('img[src*="mc-heads.net/"]').forEach((img) => { if (!img.src.includes("?")) img.src = `${img.src}?d=${SKIN_DAY}`; });
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -158,7 +161,7 @@ function discordApi() {
         embeds: [{
           title: cut(`Neue Bewerbung (${a.bewerbung_als}): ${d.mc_name}`, 256),
           color: 0xf3c851,
-          thumbnail: { url: `https://mc-heads.net/avatar/${encodeURIComponent(d.mc_name)}/64` },
+          thumbnail: { url: `https://mc-heads.net/avatar/${encodeURIComponent(d.mc_name)}/64?d=${SKIN_DAY}` },
           fields: fields.map(([name, value, inline]) => ({ name, value: cut(value), inline })),
           footer: { text: "Twin SMP · Bewerbungsseite" },
           timestamp: new Date().toISOString(),
@@ -398,7 +401,7 @@ async function getSiteData() {
   return siteData;
 }
 let creatorList = [];
-const head = (p, size) => `https://mc-heads.net/avatar/${encodeURIComponent(/^[0-9a-f]{32}$/i.test(p?.uuid || "") ? p.uuid : p?.name || "MHF_Steve")}/${size}`;
+const head = (p, size) => `https://mc-heads.net/avatar/${encodeURIComponent(/^[0-9a-f]{32}$/i.test(p?.uuid || "") ? p.uuid : p?.name || "MHF_Steve")}/${size}?d=${SKIN_DAY}`;
 const hours = (s) => Math.round(s / 3600);
 const prettyBlock = (id) => String(id || "").replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 
@@ -659,7 +662,7 @@ async function openProfile(name) {
   const ranks = p ? ranksFor(realName, d) : [];
   const topRanks = ranks.filter((r) => r.rank <= 3).sort((a, b) => a.rank - b.rank);
   kids.push(h("div", { class: "profile-head" },
-    h("img", { src: `https://mc-heads.net/body/${encodeURIComponent(bodyId)}/96`, alt: `Skin von ${realName}` }),
+    h("img", { src: `https://mc-heads.net/body/${encodeURIComponent(bodyId)}/96?d=${SKIN_DAY}`, alt: `Skin von ${realName}` }),
     h("div", {},
       h("h2", { id: "profile-name" }, realName),
       h("div", { class: "profile-badges" }, roles.map((b) => h("span", {}, b))),
@@ -842,7 +845,7 @@ async function loadLeaderboard() {
       const id = /^[0-9a-f]{32}$/i.test(r.uuid || "") ? r.uuid : r.name;
       return h("li", { "data-player": r.name },
         h("span", { class: "lb-rank" }, String(i + 1)),
-        h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32`, alt: "", width: 32, height: 32, loading: "lazy" }),
+        h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32?d=${SKIN_DAY}`, alt: "", width: 32, height: 32, loading: "lazy" }),
         h("span", { class: "lb-name" }, r.name),
         h("span", { class: "lb-value" }, fmt(Number(r.value) || 0)));
     }));
@@ -874,7 +877,7 @@ async function loadLeaderboard() {
     const id = /^[0-9a-f]{32}$/i.test(r.p.uuid || "") ? r.p.uuid : r.p.name;
     return h("li", { "data-player": r.p.name, title: r.got.map((x) => x.name).join(", ") },
       h("span", { class: "lb-rank" }, String(i + 1)),
-      h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32`, alt: "", width: 32, height: 32, loading: "lazy" }),
+      h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32?d=${SKIN_DAY}`, alt: "", width: 32, height: 32, loading: "lazy" }),
       h("span", { class: "lb-name" }, r.p.name, h("small", { class: "lb-badges", "aria-hidden": "true" }, r.got.map((x) => x.icon).join(""))),
       h("span", { class: "lb-value" }, `${r.got.length} / ${r.total}`));
   }));
@@ -961,7 +964,7 @@ async function loadPlayers() {
   for (const p of list) {
     const id = /^[0-9a-f]{32}$/i.test(p.uuid || "") ? p.uuid : p.name;
     grid.append(h("article", { class: "card member player", "data-player": p.name },
-      h("img", { class: "avatar", src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/96`, alt: `Minecraft-Kopf von ${p.name}`, width: 96, height: 96, loading: "lazy" }),
+      h("img", { class: "avatar", src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/96?d=${SKIN_DAY}`, alt: `Minecraft-Kopf von ${p.name}`, width: 96, height: 96, loading: "lazy" }),
       h("h3", {}, p.name)));
   }
   return list.map((p) => p.name);
@@ -992,9 +995,7 @@ async function loadCreators() {
         .map((l) => ({ link: l.link, twitch: /twitch\.tv/i.test(l.link) }));
       if (!links.length) links.push({ link: c.link, twitch: /twitch\.tv/i.test(c.link) });
       const id = /^[0-9a-f]{32}$/i.test(c.uuid || "") ? c.uuid : c.name;
-      // Zuerst der eigene, aktuelle Kopf aus assets/team (Team-Mitglieder), sonst mc-heads.net
-      const img = h("img", { class: "avatar", src: `assets/team/${c.name.toLowerCase()}.png?v=2`, alt: `Minecraft-Kopf von ${c.name}`, width: 128, height: 128, loading: "lazy" });
-      img.addEventListener("error", () => { img.src = `https://mc-heads.net/avatar/${encodeURIComponent(id)}/128`; }, { once: true });
+      const img = h("img", { class: "avatar", src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/128?d=${SKIN_DAY}`, alt: `Minecraft-Kopf von ${c.name}`, width: 128, height: 128, loading: "lazy" });
       grid.append(h("article", { class: "card member creator", "data-player": c.name },
         img,
         h("h3", {}, c.name),

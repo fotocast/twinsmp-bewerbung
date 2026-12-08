@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:34:12.732657Z",
+  "updated": "2026-12-08T11:37:45.775762Z",
   "boards": {
     "walk": [
       {
@@ -107,54 +107,54 @@
     ],
     "deaths": [
       {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 85
+      },
+      {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 3999
+        "value": 82
       },
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 1357
+        "value": 35
       },
       {
-        "name": "JoControl",
-        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 287
+        "name": "LOLXXX11",
+        "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+        "value": 31
       },
       {
-        "name": "Dr_Joshi",
-        "uuid": "300e66ae31c44c73927a8781e68943b6",
-        "value": 184
-      },
-      {
-        "name": "ButterflyCreeper",
-        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 118
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+        "value": 25
       },
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 67
-      },
-      {
-        "name": "McAffe13",
-        "uuid": "ca82c64011854c4f850bf90050a47684",
-        "value": 59
+        "value": 15
       },
       {
         "name": "AsianDari",
         "uuid": "d06d3ee1784941e2b44c90a51420741a",
-        "value": 43
+        "value": 13
       },
       {
-        "name": "NicoCreate",
-        "uuid": "356e55ffad1f4d1ca949045a17319de2",
-        "value": 41
+        "name": "McAffe13",
+        "uuid": "ca82c64011854c4f850bf90050a47684",
+        "value": 13
       },
       {
-        "name": "SilasHDx",
-        "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 34
+        "name": "EinCreeperkopf",
+        "uuid": "accef0c3e39d4cec83278a569e112f7a",
+        "value": 12
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 11
       }
     ],
     "playtime": [
@@ -320,7 +320,7 @@
     "elytra": 1022563,
     "playtime": 1976850,
     "kills": 234,
-    "deaths": 6332,
+    "deaths": 370,
     "mined": 228589,
     "placed": 112473,
     "diamonds": 1732,
@@ -332,7 +332,7 @@
       "playtime": 1299,
       "walk": 645,
       "kills": 0,
-      "deaths": 6,
+      "deaths": 1,
       "mined": 5,
       "placed": 298,
       "diamonds": 0,
@@ -372,7 +372,7 @@
       "playtime": 13577,
       "walk": 6833,
       "kills": 0,
-      "deaths": 184,
+      "deaths": 0,
       "mined": 34,
       "placed": 1081,
       "diamonds": 0,
@@ -412,7 +412,7 @@
       "playtime": 183405,
       "walk": 161265,
       "kills": 16,
-      "deaths": 34,
+      "deaths": 10,
       "mined": 29701,
       "placed": 16283,
       "diamonds": 386,
@@ -508,7 +508,7 @@
       "playtime": 68967,
       "walk": 69902,
       "kills": 5,
-      "deaths": 31,
+      "deaths": 25,
       "mined": 6735,
       "placed": 3783,
       "diamonds": 95,
@@ -556,7 +556,7 @@
       "playtime": 7829,
       "walk": 135,
       "kills": 0,
-      "deaths": 2,
+      "deaths": 1,
       "mined": 0,
       "placed": 0,
       "diamonds": 0,
@@ -594,7 +594,7 @@
       "playtime": 235507,
       "walk": 163362,
       "kills": 60,
-      "deaths": 3999,
+      "deaths": 82,
       "mined": 10748,
       "placed": 9252,
       "diamonds": 83,
@@ -642,7 +642,7 @@
       "playtime": 64,
       "walk": 35,
       "kills": 0,
-      "deaths": 1,
+      "deaths": 0,
       "mined": 0,
       "placed": 0,
       "diamonds": 0,
@@ -714,7 +714,7 @@
       "playtime": 196878,
       "walk": 160200,
       "kills": 45,
-      "deaths": 118,
+      "deaths": 11,
       "mined": 26479,
       "placed": 9696,
       "diamonds": 171,
@@ -764,7 +764,7 @@
       "playtime": 24051,
       "walk": 19709,
       "kills": 0,
-      "deaths": 30,
+      "deaths": 7,
       "mined": 1927,
       "placed": 1210,
       "diamonds": 58,
@@ -846,7 +846,7 @@
       "playtime": 249155,
       "walk": 201023,
       "kills": 33,
-      "deaths": 67,
+      "deaths": 15,
       "mined": 29299,
       "placed": 10628,
       "diamonds": 187,
@@ -928,7 +928,7 @@
       "playtime": 58238,
       "walk": 61233,
       "kills": 1,
-      "deaths": 32,
+      "deaths": 31,
       "mined": 9104,
       "placed": 5674,
       "diamonds": 119,
@@ -968,7 +968,7 @@
       "playtime": 211629,
       "walk": 206225,
       "kills": 16,
-      "deaths": 287,
+      "deaths": 85,
       "mined": 31833,
       "placed": 21076,
       "diamonds": 149,
@@ -1016,7 +1016,7 @@
       "playtime": 182925,
       "walk": 187501,
       "kills": 38,
-      "deaths": 1357,
+      "deaths": 35,
       "mined": 17844,
       "placed": 12130,
       "diamonds": 170,
@@ -1064,7 +1064,7 @@
       "playtime": 57876,
       "walk": 50491,
       "kills": 4,
-      "deaths": 43,
+      "deaths": 13,
       "mined": 8358,
       "placed": 2843,
       "diamonds": 65,
@@ -1152,7 +1152,7 @@
       "playtime": 75424,
       "walk": 59402,
       "kills": 5,
-      "deaths": 12,
+      "deaths": 8,
       "mined": 14449,
       "placed": 5131,
       "diamonds": 128,
@@ -1196,7 +1196,7 @@
       "playtime": 59594,
       "walk": 41402,
       "kills": 2,
-      "deaths": 59,
+      "deaths": 13,
       "mined": 8725,
       "placed": 1943,
       "diamonds": 5,
@@ -1280,7 +1280,7 @@
       "playtime": 14465,
       "walk": 6919,
       "kills": 0,
-      "deaths": 41,
+      "deaths": 4,
       "mined": 171,
       "placed": 241,
       "diamonds": 0,

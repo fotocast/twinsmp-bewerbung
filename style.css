@@ -116,6 +116,12 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: clamp(2
 .hero-logo { width: min(448px, 86vw); height: auto; filter: drop-shadow(8px 8px 0 rgba(0, 0, 0, .55)); }
 .hero-claim { font-size: clamp(1.15rem, 2.6vw, 1.55rem); max-width: 34ch; margin: 1.4rem auto 1.8rem; color: var(--text); }
 .hero-claim em { font-style: normal; color: var(--gold); }
+.server-stats { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin: 0 auto 1.8rem; }
+.server-stats .stat { display: grid; justify-items: center; gap: .15rem; min-width: 170px; padding: .8rem 1.2rem; color: var(--muted); text-decoration: none; font-size: .92rem; }
+.server-stats .stat strong { display: flex; align-items: center; gap: .5rem; font-family: var(--font-pixel); font-size: 1.7rem; color: var(--text); }
+.server-stats .dot { width: 12px; height: 12px; background: var(--muted); display: inline-block; }
+.server-stats .dot.on { background: #3ddc84; box-shadow: 0 0 8px #3ddc84; }
+.server-stats .dot.off { background: var(--red); }
 .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-bottom: 32px; }
 .feature h3 { font-size: 1.1rem; margin: .6rem 0 .3rem; }

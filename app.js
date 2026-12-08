@@ -307,8 +307,7 @@ async function main() {
     if (!DISCORD) setupAdmin();
   }
   setupChat();
-  loadCreators();
-  loadPlayers();
+  loadStats();
   window.addEventListener("hashchange", route);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) route(); });
   route();
@@ -368,6 +367,32 @@ function socialUrl(platform, raw) {
 
 const CREATOR_LINK = /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be|twitch\.tv)\/\S+$/i;
 
+/** Startseite: Spieler insgesamt (Team + Creator + Spieler, ohne Doppelte) und wer gerade online ist. */
+async function loadStats() {
+  const [creators, players] = await Promise.all([loadCreators(), loadPlayers()]);
+  const names = new Set([...$$(".team-grid .member h3").map((x) => x.textContent), ...creators, ...players]
+    .map((n) => String(n).trim().toLowerCase()).filter(Boolean));
+  $("#stat-total").textContent = String(names.size);
+  updateOnline();
+  setInterval(updateOnline, 60_000);
+}
+
+/** Echte Spieler online (Bots zaehlen beim Server-Ping nicht mit). Quelle: mcstatus.io, aktualisiert jede Minute. */
+async function updateOnline() {
+  const dot = $("#stat-dot"), num = $("#stat-online"), label = $("#stat-online-label");
+  try {
+    const res = await fetch(`https://api.mcstatus.io/v2/status/java/${encodeURIComponent(CFG.serverAddress)}`, { cache: "no-store" });
+    const d = await res.json();
+    if (!d.online) { num.textContent = "0"; label.textContent = "Server offline"; dot.className = "dot off"; return; }
+    const n = Number(d.players?.online) || 0;
+    num.textContent = String(n);
+    label.textContent = "gerade online";
+    dot.className = "dot on";
+  } catch {
+    num.textContent = "?"; label.textContent = "Status nicht erreichbar"; dot.className = "dot";
+  }
+}
+
 /** players.json: Spieler ohne YouTube/Twitch (Team und Creator stehen auf ihren eigenen Seiten). */
 async function loadPlayers() {
   let list = [];
@@ -379,11 +404,11 @@ async function loadPlayers() {
     .filter((p) => p && /^[A-Za-z0-9_]{3,16}$/.test(p.name || ""))
     .sort((a, b) => a.name.localeCompare(b.name, "de", { sensitivity: "base" }));
   const grid = $(".player-grid");
-  if (!grid) return;
+  if (!grid) return list.map((p) => p.name);
   grid.replaceChildren();
   if (!list.length) {
     grid.append(h("div", { class: "card creator-empty" }, h("p", {}, "Hier stehen bald unsere Spieler.")));
-    return;
+    return [];
   }
   for (const p of list) {
     const id = /^[0-9a-f]{32}$/i.test(p.uuid || "") ? p.uuid : p.name;
@@ -391,6 +416,7 @@ async function loadPlayers() {
       h("img", { class: "avatar", src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/96`, alt: `Minecraft-Kopf von ${p.name}`, width: 96, height: 96, loading: "lazy" }),
       h("h3", {}, p.name)));
   }
+  return list.map((p) => p.name);
 }
 
 /** creators.json traegt der Discord-Bot beim Annehmen ein. */
@@ -430,6 +456,7 @@ async function loadCreators() {
         }, l.twitch ? "Twitch" : "YouTube")))));
     }
   }
+  return list.map((c) => c.name);
 }
 
 // ----------------------------------------------------------------------- Formular

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
   <div class="demo-banner" id="demo-banner" hidden>Demo-Modus – noch nicht mit Supabase verbunden. Daten bleiben nur in diesem Browser. Admin-Passwort: <b>demo</b></div>
@@ -36,6 +36,10 @@
       <div class="hero">
         <img class="hero-logo" src="assets/logo.png" alt="Twin SMP" width="448" height="254">
         <p class="hero-claim">Der Minecraft-Server, auf dem du nie weißt, <em>wer wirklich vor dir steht.</em></p>
+        <div class="server-stats" aria-live="polite">
+          <a class="stat card" href="#spieler"><strong id="stat-total">–</strong><span>Spieler insgesamt</span></a>
+          <div class="stat card"><strong><i class="dot" id="stat-dot" aria-hidden="true"></i><span id="stat-online">–</span></strong><span id="stat-online-label">gerade online</span></div>
+        </div>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#bewerben">Jetzt bewerben</a>
           <a class="btn btn-ghost" href="#chat" id="hero-chat" hidden>Zu meiner Bewerbung</a>
@@ -410,7 +414,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" hidden></div>
-  <script src="config.js?v=18"></script>
-  <script type="module" src="app.js?v=18"></script>
+  <script src="config.js?v=19"></script>
+  <script type="module" src="app.js?v=19"></script>
 </body>
 </html>

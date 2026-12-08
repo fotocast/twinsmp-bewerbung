@@ -387,7 +387,15 @@ async function getSiteData() {
     const res = await fetch(`leaderboard.json?t=${Date.now()}`, { cache: "no-store" });
     if (res.ok) siteData = await res.json();
   } catch { /* offline */ }
-  return siteData || {};
+  siteData = siteData || {};
+  // Galerie-Bilder pro Spieler (fuer das Fotograf-Abzeichen)
+  try {
+    const res = await fetch(`galerie.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) galleryCache = (await res.json()).images || [];
+  } catch { /* offline */ }
+  siteData.galleryCount = {};
+  for (const x of galleryCache || []) if (x.mc) siteData.galleryCount[x.mc.toLowerCase()] = (siteData.galleryCount[x.mc.toLowerCase()] || 0) + 1;
+  return siteData;
 }
 let creatorList = [];
 const head = (p, size) => `https://mc-heads.net/avatar/${encodeURIComponent(/^[0-9a-f]{32}$/i.test(p?.uuid || "") ? p.uuid : p?.name || "MHF_Steve")}/${size}`;
@@ -535,6 +543,25 @@ function badgesFor(p, d) {
     Math.min(night / 0.3, (p["tracked-minutes"] || 0) / 600));
   add((p["mobs-killed"] || 0) >= 5000, "🧟", "Monsterjäger", `${fmtNum(p["mobs-killed"] || 0)} Mobs besiegt`, "Besiege mindestens 5.000 Mobs.", (p["mobs-killed"] || 0) / 5000);
   add((p.jumps || 0) >= 50000, "🐇", "Hüpfer", `${fmtNum(p.jumps || 0)} Sprünge`, "Springe mindestens 50.000-mal.", (p.jumps || 0) / 50000);
+  const n = (k) => Number(p[k]) || 0;
+  add(n("bred") >= 500, "🐔", "Hühnerflüsterer", `${fmtNum(n("bred"))} Tiere gezüchtet`, "Züchte mindestens 500 Tiere.", n("bred") / 500);
+  add(n("fish") >= 500, "🎣", "Angelprofi", `${fmtNum(n("fish"))} Fische geangelt`, "Angle mindestens 500 Fische.", n("fish") / 500);
+  add(n("eaten") >= 5000, "🍗", "Vielfraß", `${fmtNum(n("eaten"))}-mal gegessen`, "Iss mindestens 5.000-mal etwas.", n("eaten") / 5000);
+  const swim = Number(p.move?.schwimmen) || 0;
+  add(swim >= 50000, "🌊", "Tiefseetaucher", `${fmtNum(Math.round(swim / 1000))} km geschwommen`, "Schwimm insgesamt 50 km.", swim / 50000);
+  const fall = Number(p["death-causes"]?.["cause-fall"]) || 0;
+  add(fall >= 25, "🪂", "Pechvogel", `${fmtNum(fall)}-mal durch Fallschaden gestorben`, "Stirb mindestens 25-mal durch Fallschaden (gezählt seit dem 8.12.2026).", fall / 25);
+  add(n("dragon") >= 1, "🐉", "Drachentöter", n("dragon") ? `${fmtNum(n("dragon"))}× den Enderdrachen besiegt` : "Drache lebt noch", "Besiege den Enderdrachen.", 0);
+  add(n("wither") >= 1, "🖤", "Wither-Bezwinger", n("wither") ? `${fmtNum(n("wither"))}× den Wither besiegt` : "Wither noch nicht besiegt", "Besiege den Wither.", 0);
+  add(n("face-stolen") >= 3, "🕵️", "Gesichtsloser", `Gesicht ${fmtNum(n("face-stolen"))}-mal gestohlen`, "Dein Gesicht wurde mindestens 3-mal als Maske erbeutet.", n("face-stolen") / 3);
+  const pics = d.galleryCount?.[p.name.toLowerCase()] || 0;
+  add(pics >= 5, "📸", "Fotograf", `${fmtNum(pics)} Bilder in der Galerie`, "Teile mindestens 5 Screenshots im Discord-Kanal #galerie.", pics / 5);
+  add(!!p.bio, "✍️", "Steckbrief", p.bio ? "Steckbrief ausgefüllt" : "Noch kein Steckbrief", "Schreib ingame /steckbrief text <über dich>.", 0);
+  add(n("online-days") >= 30, "🔥", "Treue Seele", `an ${fmtNum(n("online-days"))} Tagen online`, "Sei an mindestens 30 verschiedenen Tagen online (gezählt seit dem 8.12.2026).", n("online-days") / 30);
+  add(wins >= 3, "🥇", "Seriensieger", `${wins}× Spieler der Woche`, "Werde mindestens 3-mal Spieler der Woche.", wins / 3);
+  add(n("nether") >= 10000, "🧭", "Weltenbummler", `${fmtNum(Math.round(n("nether") / 100) / 10)} km im Nether`, "Reise mindestens 10 km durch den Nether (gezählt seit dem 8.12.2026).", n("nether") / 10000);
+  const others = b.filter((x) => x.ok).length;
+  add(others >= 10, "🏆", "Abzeichen-Sammler", `${others} andere Abzeichen`, "Sammle mindestens 10 andere Abzeichen.", others / 10);
   // erreichte zuerst, dann die naechsten am weitesten fortgeschrittenen
   return b.sort((x, y) => (y.ok - x.ok) || (y.prog - x.prog));
 }
@@ -764,6 +791,15 @@ const LB_BOARDS = [
   ["placed", "🧱", "Meiste Blöcke gesetzt", (n) => fmtNum(n)],
 ];
 
+// Ranglisten, die die Webseite aus den Profilen berechnet
+const PROFILE_BOARDS = [
+  ["💎", "Meiste Diamanten", (p) => p.diamonds || 0, (v) => fmtNum(v)],
+  ["⚖️", "Beste K/D (ab 10 Kills)", (p) => (p.kills >= 10 ? p.kills / Math.max(1, p.deaths || 0) : 0), (v) => v.toLocaleString("de-DE", { maximumFractionDigits: 2 })],
+  ["🦅", "Weiteste Elytra-Strecke", (p) => p.elytra || 0, (b) => b >= 10000 ? `${(b / 1000).toLocaleString("de-DE", { maximumFractionDigits: 1 })} km` : `${fmtNum(b)} Blöcke`],
+  ["🐇", "Meiste Sprünge", (p) => p.jumps || 0, (v) => fmtNum(v)],
+  ["🧟", "Meiste Mobs besiegt", (p) => p["mobs-killed"] || 0, (v) => fmtNum(v)],
+];
+
 /** leaderboard.json legt das Server-Plugin alle 30 Minuten ins Repo. */
 async function loadLeaderboard() {
   const grid = $("#lb-grid");
@@ -782,6 +818,19 @@ async function loadLeaderboard() {
         h("span", { class: "lb-name" }, r.name),
         h("span", { class: "lb-value" }, fmt(Number(r.value) || 0)));
     }));
+    grid.append(h("article", { class: "card lb-card" },
+      h("h2", {}, h("span", { class: "lb-icon", "aria-hidden": "true" }, icon), title),
+      rows.length ? list : h("p", { class: "lb-empty" }, "Noch keine Daten.")));
+  }
+  const profs = Object.values(data?.profiles || {}).filter((p) => p && /^[A-Za-z0-9_]{3,16}$/.test(p.name || ""));
+  for (const [icon, title, val, fmt] of PROFILE_BOARDS) {
+    const rows = profs.map((p) => ({ p, v: Number(val(p)) || 0 })).filter((r) => r.v > 0)
+      .sort((a, b) => (b.v - a.v) || a.p.name.localeCompare(b.p.name)).slice(0, 10);
+    const list = h("ol", { class: "lb-list" }, rows.map((r, i) => h("li", { "data-player": r.p.name },
+      h("span", { class: "lb-rank" }, String(i + 1)),
+      h("img", { src: head(r.p, 32), alt: "", width: 32, height: 32, loading: "lazy" }),
+      h("span", { class: "lb-name" }, r.p.name),
+      h("span", { class: "lb-value" }, fmt(r.v)))));
     grid.append(h("article", { class: "card lb-card" },
       h("h2", {}, h("span", { class: "lb-icon", "aria-hidden": "true" }, icon), title),
       rows.length ? list : h("p", { class: "lb-empty" }, "Noch keine Daten.")));

@@ -419,6 +419,34 @@ async function loadLive() {
 }
 
 /** Startseite: Season-Countdown, Spieler der Woche, Masken-Statistik, Server in Zahlen. */
+/** videos.json: neue YouTube-Videos der Creator mit "TwinSMP" in Titel oder Beschreibung (schreibt das Server-Plugin). */
+async function loadVideos() {
+  const grid = $("#videos");
+  if (!grid) return;
+  let list = [];
+  try {
+    const res = await fetch(`videos.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) list = (await res.json()).videos || [];
+  } catch { /* offline oder Datei fehlt */ }
+  list = (Array.isArray(list) ? list : []).filter((v) => v && /^[\w-]{11}$/.test(v.id || "")).slice(0, 8);
+  if (!list.length) {
+    grid.replaceChildren(h("p", { class: "card video-empty" },
+      "Noch keine Videos. Creator: Schreibt „TwinSMP“ in Titel oder Beschreibung eures YouTube-Videos – dann erscheint es hier und im Discord."));
+    return;
+  }
+  const date = new Intl.DateTimeFormat("de-DE", { dateStyle: "medium" });
+  grid.replaceChildren(...list.map((v) => {
+    const url = v.short ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`;
+    return h("a", { class: "card video-card", href: url, target: "_blank", rel: "noopener noreferrer" },
+      h("div", { class: "video-thumb" },
+        h("img", { src: `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`, alt: "", loading: "lazy", width: 320, height: 180 }),
+        v.short ? h("span", { class: "video-tag" }, "Short") : null),
+      h("div", { class: "video-info" },
+        h("h3", {}, String(v.title || "")),
+        h("p", {}, `${v.channel || v.mc || ""}${v.published ? ` · ${date.format(new Date(v.published))}` : ""}`)));
+  }));
+}
+
 async function loadFun() {
   const d = await getSiteData();
   // Countdown
@@ -893,6 +921,8 @@ async function loadStats() {
   loadLive();
   setInterval(loadLive, 120_000);
   loadFun();
+  loadVideos();
+  setInterval(loadVideos, 600_000);
 }
 
 /** Echte Spieler online (Bots zaehlen beim Server-Ping nicht mit). Quelle: mcstatus.io, aktualisiert jede Minute. */

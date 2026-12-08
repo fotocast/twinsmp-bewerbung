@@ -444,3 +444,5 @@ input.invalid, select.invalid, textarea.invalid, .chips.invalid { border-color: 
 .badge-player:hover { background: rgba(255,255,255,.12); }
 .badge-player img { image-rendering: pixelated; border-radius: 3px; }
 .badge-nobody { margin: 10px 0 0; font-size: .82rem; opacity: .8; }
+.badge-who .badge-closest-val { align-self: center; font-size: .82rem; opacity: .85; }
+.badge-closest .achv-prog { margin-top: 8px; }

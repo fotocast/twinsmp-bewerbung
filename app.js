@@ -557,7 +557,7 @@ function badgesFor(p, d) {
   const pics = d.galleryCount?.[p.name.toLowerCase()] || 0;
   add(pics >= 5, "📸", "Fotograf", `${fmtNum(pics)} Bilder in der Galerie`, "Teile mindestens 5 Screenshots im Discord-Kanal #galerie.", pics / 5);
   add(!!p.bio, "✍️", "Steckbrief", p.bio ? "Steckbrief ausgefüllt" : "Noch kein Steckbrief", "Schreib ingame /steckbrief text <über dich>.", 0);
-  add(n("online-days") >= 30, "🔥", "Treue Seele", `an ${fmtNum(n("online-days"))} Tagen online`, "Sei an mindestens 30 verschiedenen Tagen online (gezählt seit dem 8.12.2026).", n("online-days") / 30);
+  add(n("online-days") >= 30, "🔥", "Treue Seele", (n("online-days") === 1 ? "an 1 Tag online" : `an ${fmtNum(n("online-days"))} Tagen online`), "Sei an mindestens 30 verschiedenen Tagen online (gezählt seit dem 8.12.2026).", n("online-days") / 30);
   add(wins >= 3, "🥇", "Seriensieger", `${wins}× Spieler der Woche`, "Werde mindestens 3-mal Spieler der Woche.", wins / 3);
   add(n("nether") >= 10000, "🧭", "Weltenbummler", `${fmtNum(Math.round(n("nether") / 100) / 10)} km im Nether`, "Reise mindestens 10 km durch den Nether (gezählt seit dem 8.12.2026).", n("nether") / 10000);
   const others = b.filter((x) => x.ok).length;
@@ -856,11 +856,13 @@ async function loadLeaderboard() {
   // Alle Abzeichen mit ihren Besitzern: haeufigste zuerst
   const owners = new Map();
   for (const p of profs) for (const b of badgesFor(p, data)) {
-    if (!owners.has(b.name)) owners.set(b.name, { b, who: [] });
-    if (b.ok) owners.get(b.name).who.push(p);
+    if (!owners.has(b.name)) owners.set(b.name, { b, who: [], best: null });
+    const o = owners.get(b.name);
+    if (b.ok) o.who.push(p);
+    else if (b.prog > 0 && (!o.best || b.prog > o.best.prog)) o.best = { p, prog: b.prog, why: b.why };
   }
   const all = [...owners.values()].sort((a, b) => (b.who.length - a.who.length) || a.b.name.localeCompare(b.b.name, "de"));
-  $("#badge-all").replaceChildren(...all.map(({ b, who }) => h("article", { class: `card badge-card${who.length ? "" : " none"}` },
+  $("#badge-all").replaceChildren(...all.map(({ b, who, best }) => h("article", { class: `card badge-card${who.length ? "" : " none"}` },
     h("div", { class: "badge-head" },
       h("span", { class: "badge-icon", "aria-hidden": "true" }, b.icon),
       h("div", {}, h("h3", {}, b.name), h("p", {}, b.req)),
@@ -869,7 +871,15 @@ async function loadLeaderboard() {
       ? h("div", { class: "badge-who" }, who.sort((x, y) => x.name.localeCompare(y.name, "de", { sensitivity: "base" })).map((p) =>
           h("span", { class: "badge-player", "data-player": p.name, title: `Profil von ${p.name}` },
             h("img", { src: head(p, 24), alt: "", width: 24, height: 24, loading: "lazy" }), p.name)))
-      : h("p", { class: "badge-nobody" }, "Noch hat es niemand – sei der Erste!"))));
+      : best
+        ? h("div", { class: "badge-closest" },
+            h("p", { class: "badge-nobody" }, "Noch hat es niemand. Am nächsten dran:"),
+            h("div", { class: "badge-who" },
+              h("span", { class: "badge-player", "data-player": best.p.name, title: `Profil von ${best.p.name}` },
+                h("img", { src: head(best.p, 24), alt: "", width: 24, height: 24, loading: "lazy" }), best.p.name),
+              h("span", { class: "badge-closest-val" }, `${best.why} · ${Math.floor(best.prog * 100)} %`)),
+            h("div", { class: "achv-prog" }, h("i", { style: `width:${Math.floor(best.prog * 100)}%` })))
+        : h("p", { class: "badge-nobody" }, "Noch hat es niemand – sei der Erste!"))));
 }
 
 /** Startseite: Spieler insgesamt (Team + Creator + Spieler, ohne Doppelte) und wer gerade online ist. */

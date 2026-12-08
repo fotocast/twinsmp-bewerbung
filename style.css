@@ -424,3 +424,5 @@ input.invalid, select.invalid, textarea.invalid, .chips.invalid { border-color: 
   .stepper i { width: 28px; }
 }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } html { scroll-behavior: auto; } }
+
+.lb-name .lb-badges { display: block; font-size: .75rem; letter-spacing: 1px; line-height: 1.3; opacity: .9; white-space: normal; }

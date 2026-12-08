@@ -786,6 +786,24 @@ async function loadLeaderboard() {
       h("h2", {}, h("span", { class: "lb-icon", "aria-hidden": "true" }, icon), title),
       rows.length ? list : h("p", { class: "lb-empty" }, "Noch keine Daten.")));
   }
+  // Abzeichen-Rangliste: aus den Profilen berechnet, gleiche Regeln wie im Profil
+  const ranked = Object.values(data?.profiles || {})
+    .filter((p) => p && /^[A-Za-z0-9_]{3,16}$/.test(p.name || ""))
+    .map((p) => { const b = badgesFor(p, data); return { p, got: b.filter((x) => x.ok), total: b.length, prog: b.reduce((s, x) => s + x.prog, 0) }; })
+    .filter((r) => r.got.length > 0)
+    .sort((a, b) => (b.got.length - a.got.length) || (b.prog - a.prog))
+    .slice(0, 10);
+  const list = h("ol", { class: "lb-list" }, ranked.map((r, i) => {
+    const id = /^[0-9a-f]{32}$/i.test(r.p.uuid || "") ? r.p.uuid : r.p.name;
+    return h("li", { "data-player": r.p.name, title: r.got.map((x) => x.name).join(", ") },
+      h("span", { class: "lb-rank" }, String(i + 1)),
+      h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32`, alt: "", width: 32, height: 32, loading: "lazy" }),
+      h("span", { class: "lb-name" }, r.p.name, h("small", { class: "lb-badges", "aria-hidden": "true" }, r.got.map((x) => x.icon).join(""))),
+      h("span", { class: "lb-value" }, `${r.got.length} / ${r.total}`));
+  }));
+  grid.prepend(h("article", { class: "card lb-card" },
+    h("h2", {}, h("span", { class: "lb-icon", "aria-hidden": "true" }, "🏅"), "Meiste Abzeichen"),
+    ranked.length ? list : h("p", { class: "lb-empty" }, "Noch keine Daten.")));
 }
 
 /** Startseite: Spieler insgesamt (Team + Creator + Spieler, ohne Doppelte) und wer gerade online ist. */

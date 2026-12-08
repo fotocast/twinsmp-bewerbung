@@ -41,9 +41,10 @@ Der anon-Key darf öffentlich sein. Geschützt wird alles über die Regeln in `s
 Repository anlegen, Dateien hochladen und unter **Settings → Pages** als Quelle `main` / `/ (root)` wählen. Die Seite liegt dann unter `https://<name>.github.io/<repo>/`.
 
 ## Fragen im Bewerbungsbogen
+0. Art der Bewerbung: Mitspieler, Creator (YouTube oder Twitch Pflicht) oder Teamler (Zusatzfrage „Warum ins Team“)
 1. Minecraft-Name, Discord-Name und/oder E-Mail, Alter
 2. Spielzeit pro Woche, Discord-Aktivität, Spielstil (Mehrfachauswahl), Edition und Version
-3. Umgang mit Verrat (Masken-Szenario), Einstellung zu PvP, optionale erste Nachricht
+3. Umgang mit Verrat (Masken-Szenario), Einstellung zu PvP, optionales Bewerbungsvideo (Link oder Datei bis 10 MB, wird an den Discord-Webhook angehängt), optionale erste Nachricht
 
 Fragen ändern: `index.html` (Formular) und `LABELS` in `app.js` (Anzeige im Chat und im Admin-Bereich). Die Antworten werden flexibel als JSON gespeichert, am Datenbank-Schema muss dafür nichts geändert werden.
 

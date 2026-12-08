@@ -28,6 +28,9 @@ function h(tag, attrs = {}, ...children) {
 }
 
 const LABELS = {
+  bewerbung_als: "Bewerbung als",
+  team_grund: "Warum ins Team",
+  video_link: "Bewerbungsvideo",
   alter: "Alter",
   spielzeit: "Spielzeit pro Woche",
   discord_aktiv: "Discord-Aktivität",
@@ -129,6 +132,7 @@ function discordApi() {
       if (Date.now() - last < COOLDOWN_MS) throw new Error("Du hast dich gerade schon beworben. Bitte warte ein paar Minuten.");
       const a = d.answers;
       const fields = [
+        [LABELS.bewerbung_als, a.bewerbung_als, false],
         ["Minecraft", d.mc_name, true],
         ["Discord", d.discord, true],
         ["E-Mail", d.email, true],
@@ -143,13 +147,16 @@ function discordApi() {
         [LABELS.verrat, a.verrat, false],
         [LABELS.pvp, a.pvp, false],
       ];
+      if (a.team_grund) fields.push([LABELS.team_grund, a.team_grund, false]);
+      if (a.video_link) fields.push([LABELS.video_link, a.video_link, false]);
+      else if (d.video_file) fields.push([LABELS.video_link, "📎 als Datei angehängt", false]);
       if (d.first_message) fields.push(["Nachricht", d.first_message, false]);
       const body = {
         username: "Twin SMP Bewerbungen",
         avatar_url: new URL("assets/favicon.png", location.href).href,
         allowed_mentions: { parse: [] }, // keine @everyone/@here-Pings aus Eingaben
         embeds: [{
-          title: cut(`Neue Bewerbung: ${d.mc_name}`, 256),
+          title: cut(`Neue Bewerbung (${a.bewerbung_als}): ${d.mc_name}`, 256),
           color: 0xf3c851,
           thumbnail: { url: `https://mc-heads.net/avatar/${encodeURIComponent(d.mc_name)}/64` },
           fields: fields.map(([name, value, inline]) => ({ name, value: cut(value), inline })),
@@ -157,9 +164,18 @@ function discordApi() {
           timestamp: new Date().toISOString(),
         }],
       };
-      const res = await fetch(CFG.discordWebhook + "?wait=true", {
-        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
-      });
+      let res;
+      if (d.video_file) {
+        const fd = new FormData();
+        fd.append("payload_json", JSON.stringify(body));
+        fd.append("files[0]", d.video_file, d.video_file.name.replace(/[^\w.\-]+/g, "_") || "video.mp4");
+        res = await fetch(CFG.discordWebhook + "?wait=true", { method: "POST", body: fd });
+        if (res.status === 413) throw new Error("Das Video ist zu groß. Bitte lade es z. B. auf YouTube (nicht gelistet) hoch und schick den Link.");
+      } else {
+        res = await fetch(CFG.discordWebhook + "?wait=true", {
+          method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+        });
+      }
       if (!res.ok) throw new Error("Senden fehlgeschlagen. Bitte versuch es später noch einmal.");
       try { localStorage.setItem(COOLDOWN_KEY, String(Date.now())); } catch { /* egal */ }
       return null;
@@ -292,6 +308,7 @@ async function main() {
   }
   setupChat();
   loadCreators();
+  loadPlayers();
   window.addEventListener("hashchange", route);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) route(); });
   route();
@@ -323,7 +340,7 @@ function route() {
     history.replaceState(null, "", "#chat");
     return route();
   }
-  let view = ["start", "team", "creator", "bewerben", "chat", "admin", "danke", "impressum"].includes(hash) ? hash : "start";
+  let view = ["start", "team", "creator", "spieler", "bewerben", "chat", "admin", "danke", "impressum"].includes(hash) ? hash : "start";
   if (DISCORD && (view === "chat" || view === "admin")) view = "start";
   showView(view);
   if (view === "impressum") fillImpressum();
@@ -350,6 +367,31 @@ function socialUrl(platform, raw) {
 }
 
 const CREATOR_LINK = /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be|twitch\.tv)\/\S+$/i;
+
+/** players.json: Spieler ohne YouTube/Twitch (Team und Creator stehen auf ihren eigenen Seiten). */
+async function loadPlayers() {
+  let list = [];
+  try {
+    const res = await fetch(`players.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) list = await res.json();
+  } catch { /* offline oder Datei fehlt */ }
+  list = (Array.isArray(list) ? list : [])
+    .filter((p) => p && /^[A-Za-z0-9_]{3,16}$/.test(p.name || ""))
+    .sort((a, b) => a.name.localeCompare(b.name, "de", { sensitivity: "base" }));
+  const grid = $(".player-grid");
+  if (!grid) return;
+  grid.replaceChildren();
+  if (!list.length) {
+    grid.append(h("div", { class: "card creator-empty" }, h("p", {}, "Hier stehen bald unsere Spieler.")));
+    return;
+  }
+  for (const p of list) {
+    const id = /^[0-9a-f]{32}$/i.test(p.uuid || "") ? p.uuid : p.name;
+    grid.append(h("article", { class: "card member player" },
+      h("img", { class: "avatar", src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/96`, alt: `Minecraft-Kopf von ${p.name}`, width: 96, height: 96, loading: "lazy" }),
+      h("h3", {}, p.name)));
+  }
+}
 
 /** creators.json traegt der Discord-Bot beim Annehmen ein. */
 async function loadCreators() {
@@ -405,6 +447,32 @@ function setupForm() {
   }));
   form.addEventListener("input", (e) => e.target.classList?.remove("invalid"));
 
+  const role = () => form.elements.bewerbung_als.value;
+  function applyRole() {
+    const r = role();
+    $$('[data-for="creator-links"]', form).forEach((x) => (x.hidden = r === "Mitspieler"));
+    $$("[data-opt]", form).forEach((x) => (x.textContent = r === "Creator" ? "(YouTube oder Twitch)" : "(optional)"));
+    $("#creator-hint").textContent = r === "Creator"
+      ? "Trag mindestens einen Kanal ein. Wirst du angenommen, erscheint er auf unserer Seite unter „Creator“."
+      : "Wenn du Videos machst oder streamst: Trag deinen Kanal ein. Wirst du angenommen, erscheint er auf unserer Seite unter „Creator“.";
+    $$('[data-for="team"]', form).forEach((x) => (x.hidden = r !== "Teamler"));
+  }
+  function setRole(r) {
+    form.elements.bewerbung_als.value = r;
+    $$("#role-cards .role-card").forEach((c) => c.setAttribute("aria-checked", String(c.dataset.role === r)));
+    $("#role-cards").classList.remove("invalid");
+    applyRole();
+  }
+  $$("#role-cards .role-card").forEach((c) => c.addEventListener("click", () => { setRole(c.dataset.role); errBox.hidden = true; }));
+  const MAX_VIDEO = 10 * 1024 * 1024;
+  const videoFile = () => form.elements.video_file?.files?.[0] || null;
+  const videoLink = () => {
+    const v = val("video_link");
+    if (!v) return "";
+    const u = /^https?:\/\//i.test(v) ? v : "https://" + v;
+    try { const x = new URL(u); return /\./.test(x.hostname) ? x.href : null; } catch { return null; }
+  };
+
   const val = (n) => (form.elements[n]?.value || "").trim();
   const playstyle = () => $$("#playstyle .chip.active").map((c) => c.dataset.value);
 
@@ -412,21 +480,30 @@ function setupForm() {
     const bad = [];
     const mark = (name, msg) => { const el = form.elements[name]; if (el) el.classList.add("invalid"); bad.push(msg); };
     if (s === 1) {
+      if (!role()) { $("#role-cards").classList.add("invalid"); bad.push("Wähle aus, als was du dich bewirbst."); }
+    }
+    if (s === 2) {
       if (!/^[A-Za-z0-9_]{3,16}$/.test(val("mc_name"))) mark("mc_name", "Minecraft-Name: 3–16 Zeichen, nur Buchstaben, Zahlen und _.");
       if (!val("discord") && !val("email")) { mark("discord"); mark("email", "Gib deinen Discord-Namen oder deine E-Mail an."); }
       if (val("youtube") && !socialUrl("youtube", val("youtube"))) mark("youtube", "YouTube: Bitte gib den Link oder @Namen deines Kanals an (kein einzelnes Video).");
       if (val("twitch") && !socialUrl("twitch", val("twitch"))) mark("twitch", "Twitch: Bitte gib deinen Twitch-Namen oder -Link an.");
+      if (role() === "Creator" && !val("youtube") && !val("twitch")) { mark("youtube"); mark("twitch", "Als Creator: Gib deinen YouTube- oder Twitch-Kanal an."); }
       if (val("email") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email"))) mark("email", "Die E-Mail-Adresse sieht nicht richtig aus.");
       const a = Number(val("alter"));
       if (!val("alter") || !Number.isInteger(a) || a < 6 || a > 99) mark("alter", "Bitte gib dein Alter an.");
     }
-    if (s === 2) {
+    if (s === 3) {
       if (!val("spielzeit")) mark("spielzeit", "Wie viel Zeit hast du pro Woche?");
       if (!val("discord_aktiv")) mark("discord_aktiv", "Bist du auf Discord aktiv?");
       if (!playstyle().length) { $("#playstyle").classList.add("invalid"); bad.push("Wähle mindestens einen Spielstil."); }
       if (!val("edition")) mark("edition", "Java oder Bedrock?");
     }
-    if (s === 3) {
+    if (s === 4) {
+      if (role() === "Teamler" && val("team_grund").length < 10) mark("team_grund", "Erzähl uns, warum du ins Team willst (mind. 10 Zeichen).");
+      if (val("video_link") && !videoLink()) mark("video_link", "Der Video-Link sieht nicht richtig aus.");
+      const f = videoFile();
+      if (f && f.size > MAX_VIDEO) mark("video_file", "Das Video ist größer als 10 MB. Bitte lade es z. B. auf YouTube (nicht gelistet) hoch und gib den Link an.");
+      if (f && !/^video\//.test(f.type)) mark("video_file", "Bitte wähle eine Videodatei aus.");
       if (val("verrat").length < 10) mark("verrat", "Erzähl uns etwas mehr, wie du mit Verrat umgehst (mind. 10 Zeichen).");
       if (val("pvp").length < 10) mark("pvp", "Erzähl uns etwas mehr über deine Einstellung zu PvP (mind. 10 Zeichen).");
     }
@@ -445,10 +522,10 @@ function setupForm() {
       d.classList.toggle("done", n < s);
     });
     $("#btn-back").hidden = s === 1;
-    $("#btn-next").hidden = s === 3;
-    $("#btn-submit").hidden = s !== 3;
+    $("#btn-next").hidden = s === steps.length;
+    $("#btn-submit").hidden = s !== steps.length;
     errBox.hidden = true;
-    steps[s - 1].querySelector("input, select, textarea")?.focus({ preventScroll: true });
+    if (s > 1) steps[s - 1].querySelector("input:not([type=hidden]), select, textarea")?.focus({ preventScroll: true });
   }
 
   $("#btn-next").addEventListener("click", () => { if (check(step)) show(step + 1); });
@@ -457,7 +534,7 @@ function setupForm() {
   const openedAt = Date.now();
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    if (!check(3)) return;
+    for (let i = 1; i <= steps.length; i++) if (!check(i)) { show(i); check(i); return; }
     if (val("website")) return; // Bot-Falle ausgefuellt
     if (Date.now() - openedAt < 8000) {
       errBox.hidden = false;
@@ -468,7 +545,11 @@ function setupForm() {
     btn.disabled = true;
     btn.textContent = "Wird gesendet …";
     try {
+      const r = role();
       const answers = {
+        bewerbung_als: r,
+        ...(r === "Teamler" ? { team_grund: val("team_grund") } : {}),
+        ...(videoLink() ? { video_link: videoLink() } : {}),
         alter: Number(val("alter")),
         spielzeit: val("spielzeit"),
         discord_aktiv: val("discord_aktiv"),
@@ -480,12 +561,15 @@ function setupForm() {
       };
       const creds = await api.submit({
         mc_name: val("mc_name"), discord: val("discord"), email: val("email"),
-        youtube: socialUrl("youtube", val("youtube")), twitch: socialUrl("twitch", val("twitch")), answers, first_message: val("first_message"),
+        youtube: r === "Mitspieler" ? null : socialUrl("youtube", val("youtube")),
+        twitch: r === "Mitspieler" ? null : socialUrl("twitch", val("twitch")),
+        answers, first_message: val("first_message"), video_file: videoFile(),
       });
       if (creds) setCreds(creds);
       form.reset();
       $$(".invalid", document).forEach((x) => x.classList.remove("invalid"));
       $$("#playstyle .chip").forEach((c) => c.classList.remove("active"));
+      setRole("");
       show(1);
       if (DISCORD) {
         location.hash = "#danke";
@@ -501,6 +585,7 @@ function setupForm() {
       btn.textContent = "Bewerbung absenden";
     }
   });
+  applyRole();
   show(1);
 }
 

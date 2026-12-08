@@ -23,6 +23,7 @@
       <a href="#start" data-nav="start">Server</a>
       <a href="#team" data-nav="team">Team</a>
       <a href="#creator" data-nav="creator">Creator</a>
+      <a href="#spieler" data-nav="spieler">Spieler</a>
       <a href="#bewerben" data-nav="bewerben">Bewerben</a>
       <a href="#impressum" data-nav="impressum">Impressum</a>
       <a href="#chat" data-nav="chat" id="nav-chat" hidden>Meine Bewerbung</a>
@@ -150,19 +151,53 @@
       <div class="team-cta"><a class="btn btn-gold" href="#bewerben">Selbst bewerben</a></div>
     </section>
 
+    <!-- ================================================= Spieler -->
+    <section class="view" data-view="spieler" hidden>
+      <div class="team-intro">
+        <h1>Unsere Spieler</h1>
+        <p>Diese Spieler sind auch auf dem Twin SMP unterwegs. Team und Creator findest du auf ihren eigenen Seiten.</p>
+      </div>
+      <div class="player-grid"></div>
+      <div class="team-cta"><a class="btn btn-gold" href="#bewerben">Selbst bewerben</a></div>
+    </section>
+
     <!-- ================================================= Bewerbung -->
     <section class="view" data-view="bewerben" hidden>
       <div class="card form-card">
         <div class="stepper" aria-hidden="true">
           <span class="step-dot" data-dot="1">1</span><i></i>
           <span class="step-dot" data-dot="2">2</span><i></i>
-          <span class="step-dot" data-dot="3">3</span>
+          <span class="step-dot" data-dot="3">3</span><i></i>
+          <span class="step-dot" data-dot="4">4</span>
         </div>
         <form id="apply-form" novalidate>
           <!-- Falle fuer Bots: fuer Menschen unsichtbar -->
           <div class="hp" aria-hidden="true"><label>Webseite <input name="website" tabindex="-1" autocomplete="off"></label></div>
-          <!-- Schritt 1 -->
+          <!-- Schritt 1: Art der Bewerbung -->
           <fieldset data-step="1">
+            <legend>Als was bewirbst du dich?</legend>
+            <div class="role-cards" id="role-cards" role="radiogroup" aria-label="Art der Bewerbung">
+              <button type="button" class="role-card" role="radio" aria-checked="false" data-role="Mitspieler">
+                <span class="role-icon" aria-hidden="true">⛏️</span>
+                <strong>Mitspieler</strong>
+                <span>Du willst einfach mitspielen und machst keinen Content.</span>
+              </button>
+              <button type="button" class="role-card" role="radio" aria-checked="false" data-role="Creator">
+                <span class="role-icon" aria-hidden="true">🎥</span>
+                <strong>Creator</strong>
+                <span>Du machst Videos auf YouTube oder streamst auf Twitch.</span>
+              </button>
+              <button type="button" class="role-card" role="radio" aria-checked="false" data-role="Teamler">
+                <span class="role-icon" aria-hidden="true">🛡️</span>
+                <strong>Teamler</strong>
+                <span>Du willst im Team mithelfen, z. B. bei Bewerbungen, Regeln und Problemen.</span>
+              </button>
+            </div>
+            <input type="hidden" name="bewerbung_als">
+          </fieldset>
+
+          <!-- Schritt 2 -->
+          <fieldset data-step="2" hidden>
             <legend>Über dich</legend>
             <label><span class="lt">Minecraft-Name <span class="req">*</span></span>
               <input name="mc_name" autocomplete="nickname" maxlength="16" placeholder="z. B. Steve_123" required>
@@ -179,19 +214,19 @@
             <label><span class="lt">Alter <span class="req">*</span></span>
               <input name="alter" type="number" min="6" max="99" inputmode="numeric" required>
             </label>
-            <div class="row">
-              <label>YouTube <span class="muted">(optional)</span>
+            <div class="row" data-for="creator-links">
+              <label>YouTube <span class="muted" data-opt>(optional)</span>
                 <input name="youtube" maxlength="120" placeholder="@kanal oder youtube.com/@kanal">
               </label>
-              <label>Twitch <span class="muted">(optional)</span>
+              <label>Twitch <span class="muted" data-opt>(optional)</span>
                 <input name="twitch" maxlength="120" placeholder="Name oder twitch.tv/name">
               </label>
             </div>
-            <p class="hint">Wenn du Videos machst oder streamst: Trag deinen Kanal ein. Wirst du angenommen, erscheint er auf unserer Seite unter „Creator“.</p>
+            <p class="hint" data-for="creator-links" id="creator-hint">Wenn du Videos machst oder streamst: Trag deinen Kanal ein. Wirst du angenommen, erscheint er auf unserer Seite unter „Creator“.</p>
           </fieldset>
 
-          <!-- Schritt 2 -->
-          <fieldset data-step="2" hidden>
+          <!-- Schritt 3 -->
+          <fieldset data-step="3" hidden>
             <legend>Wie du spielst</legend>
             <label><span class="lt">Wie viele Stunden pro Woche kannst du spielen? <span class="req">*</span></span>
               <select name="spielzeit" required>
@@ -235,8 +270,8 @@
             </div>
           </fieldset>
 
-          <!-- Schritt 3 -->
-          <fieldset data-step="3" hidden>
+          <!-- Schritt 4 -->
+          <fieldset data-step="4" hidden>
             <legend>Ein paar Situationen</legend>
             <label><span class="lt">Jemand trägt deine Maske, gewinnt dein Vertrauen und legt dich rein. Was machst du? <span class="req">*</span></span>
               <textarea name="verrat" rows="4" maxlength="1500" required></textarea>
@@ -244,6 +279,17 @@
             <label><span class="lt">Wie stehst du zu PvP und Kämpfen zwischen Spielern? <span class="req">*</span></span>
               <textarea name="pvp" rows="4" maxlength="1500" required></textarea>
             </label>
+            <label data-for="team"><span class="lt">Warum willst du ins Team, und was bringst du mit? <span class="req">*</span></span>
+              <textarea name="team_grund" rows="4" maxlength="1500"></textarea>
+            </label>
+            <div class="label-like video-box">
+              <span class="lt">Bewerbungsvideo <span class="muted">(optional)</span></span>
+              <input name="video_link" maxlength="300" placeholder="Link, z. B. YouTube (auch „nicht gelistet“), Google Drive, Medal">
+              <label class="file-label">… oder Datei hochladen (max. 10 MB)
+                <input name="video_file" type="file" accept="video/*">
+              </label>
+              <p class="hint">Erzähl kurz, wer du bist und warum du aufs Twin SMP willst. Größere Videos bitte als Link.</p>
+            </div>
             <label>Möchtest du dem Team noch etwas sagen?
               <textarea name="first_message" rows="3" maxlength="2000" placeholder="Optional"></textarea>
             </label>

@@ -158,6 +158,9 @@ body[data-mode="discord"] .only-chat, body:not([data-mode="discord"]) .only-disc
 .btn-twitch { color: #fff; background: #9146ff; box-shadow: inset 0 -4px 0 #5c2bb0, inset 0 var(--px) 0 rgba(255, 255, 255, .15), 4px 4px 0 var(--line); }
 .creator-links { display: flex; flex-direction: column; align-items: center; gap: .5rem; width: 100%; }
 .creator-links .btn { width: min(140px, 100%); padding: .55rem .6rem; font-size: .78rem; }
+.player-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 20px; margin-bottom: 32px; }
+.player-grid > .member { padding: 18px 10px; }
+.player-grid .avatar { width: 96px; height: 96px; }
 .creator-empty { grid-column: 1 / -1; text-align: center; display: grid; justify-items: center; gap: .6rem; }
 .creator-empty p { margin: 0; color: var(--muted); }
 .role-youtube { background: #e0302b; color: #fff; box-shadow: inset 0 -3px 0 #9e1d19; }
@@ -202,6 +205,20 @@ input.invalid, select.invalid, textarea.invalid, .chips.invalid { border-color: 
 }
 .chip:hover { background: var(--jade-3); }
 .chip.active { background: var(--jade); color: #06110c; box-shadow: inset 0 -4px 0 var(--jade-3), 3px 3px 0 var(--line); }
+.role-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.role-card {
+  display: grid; gap: .45rem; justify-items: center; text-align: center; cursor: pointer;
+  font: 400 .92rem/1.4 var(--font); color: var(--muted); padding: 1.2rem .9rem;
+  background: var(--panel-2); border: var(--px) solid var(--line); box-shadow: 4px 4px 0 var(--line);
+}
+.role-card strong { font-family: var(--font-pixel); font-size: 1.1rem; color: var(--text); }
+.role-card .role-icon { font-size: 2rem; line-height: 1; }
+.role-card:hover { background: var(--jade-3); }
+.role-card[aria-checked="true"] { background: var(--jade); color: #06110c; box-shadow: inset 0 -4px 0 var(--jade-3), 4px 4px 0 var(--line); }
+.role-card[aria-checked="true"] strong { color: #06110c; }
+.role-cards.invalid { outline: 2px solid var(--red); outline-offset: 4px; }
+.video-box .file-label { font-weight: 400; color: var(--muted); font-size: .92rem; }
+.video-box input[type="file"] { padding: .5rem; }
 .form-error { margin: 1rem 0 0; padding: .7rem .9rem; background: #3a1716; border: var(--px) solid var(--line); color: #ffd7d5; }
 .form-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.6rem; }
 .form-nav #btn-next, .form-nav #btn-submit { margin-left: auto; }
@@ -289,6 +306,7 @@ input.invalid, select.invalid, textarea.invalid, .chips.invalid { border-color: 
 }
 @media (max-width: 560px) {
   .row { grid-template-columns: 1fr; }
+  .role-cards { grid-template-columns: 1fr; }
   .topbar { flex-direction: column; align-items: flex-start; gap: .5rem; }
   .msg { max-width: 92%; }
   .composer { flex-direction: column; align-items: stretch; }

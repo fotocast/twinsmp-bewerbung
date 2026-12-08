@@ -543,6 +543,7 @@ async function loadGallery() {
     if (res.ok) list = (await res.json()).images || [];
   } catch { /* offline */ }
   list = list.filter((x) => /^assets\/galerie\/[\w.-]+\.jpg$/.test(x.src || ""));
+  grid.classList.toggle("is-empty", !list.length);
   if (!list.length) {
     grid.replaceChildren(h("div", { class: "card creator-empty" }, h("p", {}, "Noch keine Bilder. Poste den ersten Screenshot im Discord-Kanal #galerie!")));
     return;

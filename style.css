@@ -169,6 +169,8 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: clamp(2
 .profile-meta { color: var(--muted); font-size: .9rem; margin: 0 0 .8rem; }
 .profile-links { display: flex; gap: 8px; flex-wrap: wrap; }
 .gallery-grid { columns: 3 260px; column-gap: 16px; margin-bottom: 32px; }
+.gallery-grid.is-empty { columns: auto; }
+.gallery-grid .creator-empty { break-inside: avoid; padding: 1.4rem; }
 .gallery-item { break-inside: avoid; margin: 0 0 16px; padding: 0; cursor: zoom-in; background: var(--panel-2); border: var(--px) solid var(--line); box-shadow: 4px 4px 0 var(--line); display: block; width: 100%; text-align: left; color: var(--text); font: inherit; }
 .gallery-item img { display: block; width: 100%; height: auto; }
 .gallery-item figcaption { padding: .5rem .7rem; font-size: .85rem; color: var(--muted); }

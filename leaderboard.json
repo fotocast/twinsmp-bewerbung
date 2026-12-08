@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:43:50.449331Z",
+  "updated": "2026-12-08T15:13:50.486903Z",
   "boards": {
     "walk": [
       {
@@ -10,7 +10,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 202094
+        "value": 203056
       },
       {
         "name": "JCrafter077",
@@ -30,7 +30,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 160498
+        "value": 161255
       },
       {
         "name": "YonDragon_YT",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 249993
+        "value": 251232
       },
       {
         "name": "fotocast_mc",
@@ -181,7 +181,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 197994
+        "value": 198768
       },
       {
         "name": "SilasHDx",
@@ -206,7 +206,7 @@
       {
         "name": "McAffe13",
         "uuid": "ca82c64011854c4f850bf90050a47684",
-        "value": 59594
+        "value": 59603
       }
     ],
     "mined": [
@@ -223,12 +223,12 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 29299
+        "value": 29300
       },
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 26489
+        "value": 26490
       },
       {
         "name": "JCrafter077",
@@ -285,7 +285,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 9704
+        "value": 9705
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1599316,
-    "elytra": 1027133,
-    "playtime": 1980033,
+    "walk": 1601035,
+    "elytra": 1028089,
+    "playtime": 1982055,
     "kills": 234,
     "deaths": 370,
-    "mined": 228749,
-    "placed": 112489,
+    "mined": 228751,
+    "placed": 112490,
     "diamonds": 1732,
-    "jumps": 549145
+    "jumps": 549616
   },
   "profiles": {
     "troadd": {
@@ -778,46 +778,46 @@
     },
     "butterflycreeper": {
       "name": "ButterflyCreeper",
-      "playtime": 197994,
-      "walk": 160498,
+      "playtime": 198768,
+      "walk": 161255,
       "kills": 45,
       "deaths": 11,
-      "mined": 26489,
-      "placed": 9704,
+      "mined": 26490,
+      "placed": 9705,
       "diamonds": 171,
       "fav-block": "netherrack",
       "fav-count": 1717,
       "first-joined": 1791216306620,
       "last-seen": 1796738400000,
       "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-      "elytra": 119600,
-      "jumps": 64618,
-      "eaten": 1298,
+      "elytra": 120556,
+      "jumps": 64915,
+      "eaten": 1300,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "trident",
-      "tool-count": 10952,
+      "tool-count": 10954,
       "mob": "creeper",
-      "mob-count": 1298,
-      "mobs-killed": 3495,
+      "mob-count": 1303,
+      "mobs-killed": 3500,
       "killed-by": "player",
       "killed-by-count": 15,
       "move": {
-        "laufen": 77008,
-        "sprinten": 83490,
-        "schwimmen": 192457,
-        "elytra": 119600,
+        "laufen": 77199,
+        "sprinten": 84055,
+        "schwimmen": 192501,
+        "elytra": 120556,
         "boot": 14964,
         "reiten": 8178,
         "lore": 1089,
         "klettern": 3640
       },
-      "tracked-minutes": 27,
+      "tracked-minutes": 39,
       "night-minutes": 0,
       "activity": {
-        "2026-12-08": 27
+        "2026-12-08": 39
       },
       "online-days": 1,
       "nether": 0,
@@ -931,21 +931,21 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 249993,
-      "walk": 202094,
+      "playtime": 251232,
+      "walk": 203056,
       "kills": 33,
       "deaths": 15,
-      "mined": 29299,
+      "mined": 29300,
       "placed": 10630,
       "diamonds": 187,
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1796738400000,
+      "last-seen": 1796742000000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 188288,
-      "jumps": 62597,
-      "eaten": 1072,
+      "jumps": 62770,
+      "eaten": 1074,
       "bred": 0,
       "fish": 0,
       "dragon": 2,
@@ -958,19 +958,19 @@
       "killed-by": "player",
       "killed-by-count": 52,
       "move": {
-        "laufen": 108209,
-        "sprinten": 93885,
-        "schwimmen": 68463,
+        "laufen": 108405,
+        "sprinten": 94650,
+        "schwimmen": 68468,
         "elytra": 188288,
         "boot": 24671,
         "reiten": 904,
         "lore": 287,
         "klettern": 5415
       },
-      "tracked-minutes": 15,
+      "tracked-minutes": 39,
       "night-minutes": 0,
       "activity": {
-        "2026-12-08": 15
+        "2026-12-08": 39
       },
       "online-days": 1,
       "nether": 0,
@@ -1339,7 +1339,7 @@
     },
     "mcaffe13": {
       "name": "McAffe13",
-      "playtime": 59594,
+      "playtime": 59603,
       "walk": 41402,
       "kills": 2,
       "deaths": 13,
@@ -1349,10 +1349,10 @@
       "fav-block": "netherrack",
       "fav-count": 726,
       "first-joined": 1794154196852,
-      "last-seen": 1795971600000,
+      "last-seen": 1796742000000,
       "uuid": "ca82c64011854c4f850bf90050a47684",
       "elytra": 0,
-      "jumps": 11311,
+      "jumps": 11312,
       "eaten": 167,
       "bred": 0,
       "fish": 0,
@@ -1573,7 +1573,7 @@
     "current": {
       "name": "ButterflyCreeper",
       "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-      "value": 1589,
+      "value": 2363,
       "kills": 0
     }
   },

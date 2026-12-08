@@ -1,542 +1,689 @@
 {
- "updated": "2026-12-08T10:34:06.244019+00:00",
- "boards": {
-  "walk": [
-   {
-    "name": "JoControl",
-    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-    "value": 206225
-   },
-   {
-    "name": "ReferesXP",
-    "uuid": "c11396429c674aae8c16d36765d2c1de",
-    "value": 201023
-   },
-   {
-    "name": "JCrafter077",
-    "uuid": "79df5d4e987c48039b04221b6b90cb84",
-    "value": 187501
-   },
-   {
-    "name": "Fotocast_MC",
-    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-    "value": 163362
-   },
-   {
-    "name": "SilasHDx",
-    "uuid": "46f89403c81e4deab7d6215751eb9c43",
-    "value": 161265
-   },
-   {
-    "name": "ButterflyCreeper",
-    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-    "value": 160026
-   },
-   {
-    "name": "YonDragon_YT",
-    "uuid": "b70c0d38e976443eaab0b8a470716dec",
-    "value": 123215
-   },
-   {
-    "name": "Wild_AleXXX",
-    "uuid": "da13bae295a549d68cd57d9d0eb96daa",
-    "value": 69902
-   },
-   {
-    "name": "LOLXXX11",
-    "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
-    "value": 61233
-   },
-   {
-    "name": "Nosh_Game",
-    "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
-    "value": 59402
-   }
-  ],
-  "kills": [
-   {
-    "name": "Fotocast_MC",
-    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-    "value": 283
-   },
-   {
-    "name": "ButterflyCreeper",
-    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-    "value": 124
-   },
-   {
-    "name": "JoControl",
-    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-    "value": 100
-   },
-   {
-    "name": "Dr_Joshi",
-    "uuid": "300e66ae31c44c73927a8781e68943b6",
-    "value": 84
-   },
-   {
-    "name": "JCrafter077",
-    "uuid": "79df5d4e987c48039b04221b6b90cb84",
-    "value": 65
-   },
-   {
-    "name": "ReferesXP",
-    "uuid": "c11396429c674aae8c16d36765d2c1de",
-    "value": 39
-   },
-   {
-    "name": "SilasHDx",
-    "uuid": "46f89403c81e4deab7d6215751eb9c43",
-    "value": 24
-   },
-   {
-    "name": "Wild_AleXXX",
-    "uuid": "da13bae295a549d68cd57d9d0eb96daa",
-    "value": 13
-   },
-   {
-    "name": "AsianDari",
-    "uuid": "d06d3ee1784941e2b44c90a51420741a",
-    "value": 9
-   },
-   {
-    "name": "YonDragon_YT",
-    "uuid": "b70c0d38e976443eaab0b8a470716dec",
-    "value": 8
-   }
-  ],
-  "deaths": [
-   {
-    "name": "Fotocast_MC",
-    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-    "value": 3999
-   },
-   {
-    "name": "JCrafter077",
-    "uuid": "79df5d4e987c48039b04221b6b90cb84",
-    "value": 1357
-   },
-   {
-    "name": "JoControl",
-    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-    "value": 287
-   },
-   {
-    "name": "Dr_Joshi",
-    "uuid": "300e66ae31c44c73927a8781e68943b6",
-    "value": 184
-   },
-   {
-    "name": "ButterflyCreeper",
-    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-    "value": 118
-   },
-   {
-    "name": "ReferesXP",
-    "uuid": "c11396429c674aae8c16d36765d2c1de",
-    "value": 67
-   },
-   {
-    "name": "McAffe13",
-    "uuid": "ca82c64011854c4f850bf90050a47684",
-    "value": 59
-   },
-   {
-    "name": "AsianDari",
-    "uuid": "d06d3ee1784941e2b44c90a51420741a",
-    "value": 43
-   },
-   {
-    "name": "NicoCreate",
-    "uuid": "356e55ffad1f4d1ca949045a17319de2",
-    "value": 41
-   },
-   {
-    "name": "SilasHDx",
-    "uuid": "46f89403c81e4deab7d6215751eb9c43",
-    "value": 34
-   }
-  ],
-  "playtime": [
-   {
-    "name": "ReferesXP",
-    "uuid": "c11396429c674aae8c16d36765d2c1de",
-    "value": 249155
-   },
-   {
-    "name": "YonDragon_YT",
-    "uuid": "b70c0d38e976443eaab0b8a470716dec",
-    "value": 236352
-   },
-   {
-    "name": "Fotocast_MC",
-    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-    "value": 235507
-   },
-   {
-    "name": "JoControl",
-    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-    "value": 211629
-   },
-   {
-    "name": "ButterflyCreeper",
-    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-    "value": 196405
-   },
-   {
-    "name": "SilasHDx",
-    "uuid": "46f89403c81e4deab7d6215751eb9c43",
-    "value": 183405
-   },
-   {
-    "name": "JCrafter077",
-    "uuid": "79df5d4e987c48039b04221b6b90cb84",
-    "value": 182925
-   },
-   {
-    "name": "Nosh_Game",
-    "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
-    "value": 75424
-   },
-   {
-    "name": "Wild_AleXXX",
-    "uuid": "da13bae295a549d68cd57d9d0eb96daa",
-    "value": 68967
-   },
-   {
-    "name": "McAffe13",
-    "uuid": "ca82c64011854c4f850bf90050a47684",
-    "value": 59594
-   }
-  ],
-  "mined": [
-   {
-    "name": "JoControl",
-    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-    "value": 31833
-   },
-   {
-    "name": "SilasHDx",
-    "uuid": "46f89403c81e4deab7d6215751eb9c43",
-    "value": 29701
-   },
-   {
-    "name": "ReferesXP",
-    "uuid": "c11396429c674aae8c16d36765d2c1de",
-    "value": 29299
-   },
-   {
-    "name": "ButterflyCreeper",
-    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-    "value": 26456
-   },
-   {
-    "name": "JCrafter077",
-    "uuid": "79df5d4e987c48039b04221b6b90cb84",
-    "value": 17844
-   },
-   {
-    "name": "Nosh_Game",
-    "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
-    "value": 14449
-   },
-   {
-    "name": "YonDragon_YT",
-    "uuid": "b70c0d38e976443eaab0b8a470716dec",
-    "value": 13464
-   },
-   {
-    "name": "Fotocast_MC",
-    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-    "value": 10748
-   },
-   {
-    "name": "LOLXXX11",
-    "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
-    "value": 9104
-   },
-   {
-    "name": "Jonah893",
-    "uuid": "5808f15c18264dadb11df7ca9fd5f399",
-    "value": 9094
-   }
-  ],
-  "placed": []
- },
- "totals": {
-  "walk": 1596959,
-  "elytra": 1022399,
-  "playtime": 1976377,
-  "kills": 773,
-  "deaths": 6332,
-  "mined": 228566,
-  "placed": 0,
-  "diamonds": 1732,
-  "jumps": 548050,
-  "players": 25
- },
- "profiles": {
-  "troadd": {
-   "name": "Troadd",
-   "playtime": 1299,
-   "walk": 645,
-   "kills": 0,
-   "deaths": 6,
-   "mined": 5,
-   "placed": 0,
-   "diamonds": 0
+  "updated": "2026-12-08T10:38:39.831742Z",
+  "boards": {
+    "walk": [
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 206225
+      },
+      {
+        "name": "ReferesXP",
+        "uuid": "c11396429c674aae8c16d36765d2c1de",
+        "value": 201023
+      },
+      {
+        "name": "JCrafter077",
+        "uuid": "79df5d4e987c48039b04221b6b90cb84",
+        "value": 187501
+      },
+      {
+        "name": "fotocast_mc",
+        "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+        "value": 163362
+      },
+      {
+        "name": "SilasHDx",
+        "uuid": "46f89403c81e4deab7d6215751eb9c43",
+        "value": 161265
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 160026
+      },
+      {
+        "name": "YonDragon_YT",
+        "uuid": "b70c0d38e976443eaab0b8a470716dec",
+        "value": 123215
+      },
+      {
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+        "value": 69902
+      },
+      {
+        "name": "LOLXXX11",
+        "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+        "value": 61233
+      },
+      {
+        "name": "Nosh_Game",
+        "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+        "value": 59402
+      }
+    ],
+    "kills": [
+      {
+        "name": "fotocast_mc",
+        "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+        "value": 283
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 124
+      },
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 100
+      },
+      {
+        "name": "Dr_Joshi",
+        "uuid": "300e66ae31c44c73927a8781e68943b6",
+        "value": 84
+      },
+      {
+        "name": "JCrafter077",
+        "uuid": "79df5d4e987c48039b04221b6b90cb84",
+        "value": 65
+      },
+      {
+        "name": "ReferesXP",
+        "uuid": "c11396429c674aae8c16d36765d2c1de",
+        "value": 39
+      },
+      {
+        "name": "SilasHDx",
+        "uuid": "46f89403c81e4deab7d6215751eb9c43",
+        "value": 24
+      },
+      {
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+        "value": 13
+      },
+      {
+        "name": "AsianDari",
+        "uuid": "d06d3ee1784941e2b44c90a51420741a",
+        "value": 9
+      },
+      {
+        "name": "Nosh_Game",
+        "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+        "value": 8
+      }
+    ],
+    "deaths": [
+      {
+        "name": "fotocast_mc",
+        "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+        "value": 3999
+      },
+      {
+        "name": "JCrafter077",
+        "uuid": "79df5d4e987c48039b04221b6b90cb84",
+        "value": 1357
+      },
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 287
+      },
+      {
+        "name": "Dr_Joshi",
+        "uuid": "300e66ae31c44c73927a8781e68943b6",
+        "value": 184
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 118
+      },
+      {
+        "name": "ReferesXP",
+        "uuid": "c11396429c674aae8c16d36765d2c1de",
+        "value": 67
+      },
+      {
+        "name": "McAffe13",
+        "uuid": "ca82c64011854c4f850bf90050a47684",
+        "value": 59
+      },
+      {
+        "name": "AsianDari",
+        "uuid": "d06d3ee1784941e2b44c90a51420741a",
+        "value": 43
+      },
+      {
+        "name": "NicoCreate",
+        "uuid": "356e55ffad1f4d1ca949045a17319de2",
+        "value": 41
+      },
+      {
+        "name": "SilasHDx",
+        "uuid": "46f89403c81e4deab7d6215751eb9c43",
+        "value": 34
+      }
+    ],
+    "playtime": [
+      {
+        "name": "ReferesXP",
+        "uuid": "c11396429c674aae8c16d36765d2c1de",
+        "value": 249155
+      },
+      {
+        "name": "YonDragon_YT",
+        "uuid": "b70c0d38e976443eaab0b8a470716dec",
+        "value": 236352
+      },
+      {
+        "name": "fotocast_mc",
+        "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+        "value": 235507
+      },
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 211629
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 196405
+      },
+      {
+        "name": "SilasHDx",
+        "uuid": "46f89403c81e4deab7d6215751eb9c43",
+        "value": 183405
+      },
+      {
+        "name": "JCrafter077",
+        "uuid": "79df5d4e987c48039b04221b6b90cb84",
+        "value": 182925
+      },
+      {
+        "name": "Nosh_Game",
+        "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+        "value": 75424
+      },
+      {
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+        "value": 68967
+      },
+      {
+        "name": "McAffe13",
+        "uuid": "ca82c64011854c4f850bf90050a47684",
+        "value": 59594
+      }
+    ],
+    "mined": [
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 31833
+      },
+      {
+        "name": "SilasHDx",
+        "uuid": "46f89403c81e4deab7d6215751eb9c43",
+        "value": 29701
+      },
+      {
+        "name": "ReferesXP",
+        "uuid": "c11396429c674aae8c16d36765d2c1de",
+        "value": 29299
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 26456
+      },
+      {
+        "name": "JCrafter077",
+        "uuid": "79df5d4e987c48039b04221b6b90cb84",
+        "value": 17844
+      },
+      {
+        "name": "Nosh_Game",
+        "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+        "value": 14449
+      },
+      {
+        "name": "YonDragon_YT",
+        "uuid": "b70c0d38e976443eaab0b8a470716dec",
+        "value": 13464
+      },
+      {
+        "name": "fotocast_mc",
+        "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+        "value": 10748
+      },
+      {
+        "name": "LOLXXX11",
+        "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+        "value": 9104
+      },
+      {
+        "name": "Jonah893",
+        "uuid": "5808f15c18264dadb11df7ca9fd5f399",
+        "value": 9094
+      }
+    ],
+    "placed": [
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 21076
+      },
+      {
+        "name": "SilasHDx",
+        "uuid": "46f89403c81e4deab7d6215751eb9c43",
+        "value": 16283
+      },
+      {
+        "name": "JCrafter077",
+        "uuid": "79df5d4e987c48039b04221b6b90cb84",
+        "value": 12130
+      },
+      {
+        "name": "ReferesXP",
+        "uuid": "c11396429c674aae8c16d36765d2c1de",
+        "value": 10628
+      },
+      {
+        "name": "ButterflyCreeper",
+        "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+        "value": 9686
+      },
+      {
+        "name": "fotocast_mc",
+        "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+        "value": 9252
+      },
+      {
+        "name": "YonDragon_YT",
+        "uuid": "b70c0d38e976443eaab0b8a470716dec",
+        "value": 5737
+      },
+      {
+        "name": "LOLXXX11",
+        "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+        "value": 5674
+      },
+      {
+        "name": "Nosh_Game",
+        "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+        "value": 5131
+      },
+      {
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+        "value": 3783
+      }
+    ]
   },
-  "dr_joshi": {
-   "name": "Dr_Joshi",
-   "playtime": 13577,
-   "walk": 6833,
-   "kills": 84,
-   "deaths": 184,
-   "mined": 34,
-   "placed": 0,
-   "diamonds": 0
+  "totals": {
+    "players": 25,
+    "walk": 1596959,
+    "elytra": 1022399,
+    "playtime": 1976377,
+    "kills": 773,
+    "deaths": 6332,
+    "mined": 228566,
+    "placed": 112463,
+    "diamonds": 1732,
+    "jumps": 548050
   },
-  "silashdx": {
-   "name": "SilasHDx",
-   "playtime": 183405,
-   "walk": 161265,
-   "kills": 24,
-   "deaths": 34,
-   "mined": 29701,
-   "placed": 0,
-   "diamonds": 386
+  "profiles": {
+    "troadd": {
+      "name": "Troadd",
+      "playtime": 1299,
+      "walk": 645,
+      "kills": 0,
+      "deaths": 6,
+      "mined": 5,
+      "placed": 298,
+      "diamonds": 0,
+      "fav-block": "white_terracotta",
+      "fav-count": 93,
+      "first-joined": 1794245420396,
+      "last-seen": 1796583600000
+    },
+    "dr_joshi": {
+      "name": "Dr_Joshi",
+      "playtime": 13577,
+      "walk": 6833,
+      "kills": 84,
+      "deaths": 184,
+      "mined": 34,
+      "placed": 1081,
+      "diamonds": 0,
+      "fav-block": "spruce_leaves",
+      "fav-count": 301,
+      "first-joined": 1791215891685,
+      "last-seen": 1794330000000
+    },
+    "silashdx": {
+      "name": "SilasHDx",
+      "playtime": 183405,
+      "walk": 161265,
+      "kills": 24,
+      "deaths": 34,
+      "mined": 29701,
+      "placed": 16283,
+      "diamonds": 386,
+      "fav-block": "stone_bricks",
+      "fav-count": 2570,
+      "first-joined": 1794154350558,
+      "last-seen": 1796670000000
+    },
+    "yondragon_yt": {
+      "name": "YonDragon_YT",
+      "playtime": 236352,
+      "walk": 123215,
+      "kills": 8,
+      "deaths": 4,
+      "mined": 13464,
+      "placed": 5737,
+      "diamonds": 15,
+      "fav-block": "deepslate_bricks",
+      "fav-count": 1201,
+      "first-joined": 1795345554191,
+      "last-seen": 1796673600000
+    },
+    "wild_alexxx": {
+      "name": "Wild_AleXXX",
+      "playtime": 68967,
+      "walk": 69902,
+      "kills": 13,
+      "deaths": 31,
+      "mined": 6735,
+      "placed": 3783,
+      "diamonds": 95,
+      "fav-block": "quartz_block",
+      "fav-count": 618,
+      "first-joined": 1795191622841,
+      "last-seen": 1795885200000
+    },
+    "dangerlouigi": {
+      "name": "DangerLouigi",
+      "playtime": 7829,
+      "walk": 135,
+      "kills": 0,
+      "deaths": 2,
+      "mined": 0,
+      "placed": 0,
+      "diamonds": 0,
+      "first-joined": 1794154313380,
+      "last-seen": 1796670000000
+    },
+    "fotocast_mc": {
+      "name": "fotocast_mc",
+      "playtime": 235507,
+      "walk": 163362,
+      "kills": 283,
+      "deaths": 3999,
+      "mined": 10748,
+      "placed": 9252,
+      "diamonds": 83,
+      "fav-block": "netherrack",
+      "fav-count": 926,
+      "first-joined": 1791211757447,
+      "last-seen": 1796662800000
+    },
+    "lqzu": {
+      "name": "Lqzu",
+      "playtime": 64,
+      "walk": 35,
+      "kills": 0,
+      "deaths": 1,
+      "mined": 0,
+      "placed": 0,
+      "diamonds": 0,
+      "first-joined": 1795181953534,
+      "last-seen": 1795194000000
+    },
+    "ducksk8": {
+      "name": "DuckSk8",
+      "playtime": 8116,
+      "walk": 5868,
+      "kills": 0,
+      "deaths": 5,
+      "mined": 1054,
+      "placed": 487,
+      "diamonds": 25,
+      "fav-block": "cobbled_deepslate",
+      "fav-count": 144,
+      "first-joined": 1795287907255,
+      "last-seen": 1795881600000
+    },
+    "butterflycreeper": {
+      "name": "ButterflyCreeper",
+      "playtime": 196405,
+      "walk": 160026,
+      "kills": 124,
+      "deaths": 118,
+      "mined": 26456,
+      "placed": 9686,
+      "diamonds": 171,
+      "fav-block": "netherrack",
+      "fav-count": 1717,
+      "first-joined": 1791216306620,
+      "last-seen": 1796673600000
+    },
+    "troad13": {
+      "name": "Troad13",
+      "playtime": 24051,
+      "walk": 19709,
+      "kills": 5,
+      "deaths": 30,
+      "mined": 1927,
+      "placed": 1210,
+      "diamonds": 58,
+      "fav-block": "end_stone",
+      "fav-count": 355,
+      "first-joined": 1794155527831,
+      "last-seen": 1796583600000
+    },
+    "jonah893": {
+      "name": "Jonah893",
+      "playtime": 27014,
+      "walk": 26355,
+      "kills": 0,
+      "deaths": 0,
+      "mined": 9094,
+      "placed": 1308,
+      "diamonds": 70,
+      "fav-block": "netherrack",
+      "fav-count": 638,
+      "first-joined": 1796241248838,
+      "last-seen": 1796644800000
+    },
+    "referesxp": {
+      "name": "ReferesXP",
+      "playtime": 249155,
+      "walk": 201023,
+      "kills": 39,
+      "deaths": 67,
+      "mined": 29299,
+      "placed": 10628,
+      "diamonds": 187,
+      "fav-block": "deepslate_bricks",
+      "fav-count": 903,
+      "first-joined": 1794154305602,
+      "last-seen": 1796677200000
+    },
+    "itsfoox": {
+      "name": "ItsFoox",
+      "playtime": 185,
+      "walk": 103,
+      "kills": 0,
+      "deaths": 0,
+      "mined": 1,
+      "placed": 1,
+      "diamonds": 0,
+      "fav-block": "spruce_log",
+      "fav-count": 1,
+      "first-joined": 1794154249579,
+      "last-seen": 1794157200000
+    },
+    "lolxxx11": {
+      "name": "LOLXXX11",
+      "playtime": 58238,
+      "walk": 61233,
+      "kills": 1,
+      "deaths": 32,
+      "mined": 9104,
+      "placed": 5674,
+      "diamonds": 119,
+      "fav-block": "netherrack",
+      "fav-count": 729,
+      "first-joined": 1795262462001,
+      "last-seen": 1796050800000
+    },
+    "jocontrol": {
+      "name": "JoControl",
+      "playtime": 211629,
+      "walk": 206225,
+      "kills": 100,
+      "deaths": 287,
+      "mined": 31833,
+      "placed": 21076,
+      "diamonds": 149,
+      "fav-block": "dirt",
+      "fav-count": 4623,
+      "first-joined": 1791212474130,
+      "last-seen": 1796659200000
+    },
+    "jcrafter077": {
+      "name": "JCrafter077",
+      "playtime": 182925,
+      "walk": 187501,
+      "kills": 65,
+      "deaths": 1357,
+      "mined": 17844,
+      "placed": 12130,
+      "diamonds": 170,
+      "fav-block": "netherrack",
+      "fav-count": 3262,
+      "first-joined": 1791297207866,
+      "last-seen": 1796652000000
+    },
+    "asiandari": {
+      "name": "AsianDari",
+      "playtime": 57876,
+      "walk": 50491,
+      "kills": 9,
+      "deaths": 43,
+      "mined": 8358,
+      "placed": 2843,
+      "diamonds": 65,
+      "fav-block": "netherrack",
+      "fav-count": 830,
+      "first-joined": 1794154232525,
+      "last-seen": 1795964400000
+    },
+    "n3xq1": {
+      "name": "N3xq1",
+      "playtime": 4444,
+      "walk": 4532,
+      "kills": 0,
+      "deaths": 7,
+      "mined": 472,
+      "placed": 192,
+      "diamonds": 1,
+      "fav-block": "cobblestone",
+      "fav-count": 72,
+      "first-joined": 1795539504257,
+      "last-seen": 1795626000000
+    },
+    "nosh_game": {
+      "name": "Nosh_Game",
+      "playtime": 75424,
+      "walk": 59402,
+      "kills": 8,
+      "deaths": 12,
+      "mined": 14449,
+      "placed": 5131,
+      "diamonds": 128,
+      "fav-block": "netherrack",
+      "fav-count": 1836,
+      "first-joined": 1794154267471,
+      "last-seen": 1796479200000
+    },
+    "mcaffe13": {
+      "name": "McAffe13",
+      "playtime": 59594,
+      "walk": 41402,
+      "kills": 7,
+      "deaths": 59,
+      "mined": 8725,
+      "placed": 1943,
+      "diamonds": 5,
+      "fav-block": "netherrack",
+      "fav-count": 726,
+      "first-joined": 1794154196852,
+      "last-seen": 1795971600000
+    },
+    "eincreeperkopf": {
+      "name": "EinCreeperkopf",
+      "playtime": 56471,
+      "walk": 38610,
+      "kills": 0,
+      "deaths": 12,
+      "mined": 8609,
+      "placed": 3182,
+      "diamonds": 5,
+      "fav-block": "oak_log",
+      "fav-count": 757,
+      "first-joined": 1794315802323,
+      "last-seen": 1796569200000
+    },
+    "nicocreate": {
+      "name": "NicoCreate",
+      "playtime": 14465,
+      "walk": 6919,
+      "kills": 3,
+      "deaths": 41,
+      "mined": 171,
+      "placed": 241,
+      "diamonds": 0,
+      "fav-block": "spruce_leaves",
+      "fav-count": 62,
+      "first-joined": 1791475618745,
+      "last-seen": 1795276800000
+    },
+    "zero_152": {
+      "name": "Zero_152",
+      "playtime": 3267,
+      "walk": 2081,
+      "kills": 0,
+      "deaths": 1,
+      "mined": 481,
+      "placed": 297,
+      "diamonds": 0,
+      "fav-block": "jungle_planks",
+      "fav-count": 117,
+      "first-joined": 1795275271020,
+      "last-seen": 1795276800000
+    },
+    "ramonpvp": {
+      "name": "RamonPvP",
+      "playtime": 118,
+      "walk": 87,
+      "kills": 0,
+      "deaths": 0,
+      "mined": 2,
+      "placed": 0,
+      "diamonds": 0,
+      "first-joined": 1794165109749,
+      "last-seen": 1795788000000
+    }
   },
-  "wild_alexxx": {
-   "name": "Wild_AleXXX",
-   "playtime": 68967,
-   "walk": 69902,
-   "kills": 13,
-   "deaths": 31,
-   "mined": 6735,
-   "placed": 0,
-   "diamonds": 95
+  "weekly": {
+    "week-start": 1796598000000
   },
-  "yondragon_yt": {
-   "name": "YonDragon_YT",
-   "playtime": 236352,
-   "walk": 123215,
-   "kills": 8,
-   "deaths": 4,
-   "mined": 13464,
-   "placed": 0,
-   "diamonds": 15
+  "masks": {
+    "captured": 39,
+    "worn-hours": 2.6287511111111113,
+    "top-face": "fotocast_mc",
+    "top-face-count": 5,
+    "masked-kills": 10,
+    "reveals": 5
   },
-  "fotocast_mc": {
-   "name": "Fotocast_MC",
-   "playtime": 235507,
-   "walk": 163362,
-   "kills": 283,
-   "deaths": 3999,
-   "mined": 10748,
-   "placed": 0,
-   "diamonds": 83
-  },
-  "dangerlouigi": {
-   "name": "DangerLouigi",
-   "playtime": 7829,
-   "walk": 135,
-   "kills": 0,
-   "deaths": 2,
-   "mined": 0,
-   "placed": 0,
-   "diamonds": 0
-  },
-  "lqzu": {
-   "name": "Lqzu",
-   "playtime": 64,
-   "walk": 35,
-   "kills": 0,
-   "deaths": 1,
-   "mined": 0,
-   "placed": 0,
-   "diamonds": 0
-  },
-  "ducksk8": {
-   "name": "DuckSk8",
-   "playtime": 8116,
-   "walk": 5868,
-   "kills": 0,
-   "deaths": 5,
-   "mined": 1054,
-   "placed": 0,
-   "diamonds": 25
-  },
-  "butterflycreeper": {
-   "name": "ButterflyCreeper",
-   "playtime": 196405,
-   "walk": 160026,
-   "kills": 124,
-   "deaths": 118,
-   "mined": 26456,
-   "placed": 0,
-   "diamonds": 171
-  },
-  "troad13": {
-   "name": "Troad13",
-   "playtime": 24051,
-   "walk": 19709,
-   "kills": 5,
-   "deaths": 30,
-   "mined": 1927,
-   "placed": 0,
-   "diamonds": 58
-  },
-  "jonah893": {
-   "name": "Jonah893",
-   "playtime": 27014,
-   "walk": 26355,
-   "kills": 0,
-   "deaths": 0,
-   "mined": 9094,
-   "placed": 0,
-   "diamonds": 70
-  },
-  "referesxp": {
-   "name": "ReferesXP",
-   "playtime": 249155,
-   "walk": 201023,
-   "kills": 39,
-   "deaths": 67,
-   "mined": 29299,
-   "placed": 0,
-   "diamonds": 187
-  },
-  "itsfoox": {
-   "name": "ItsFoox",
-   "playtime": 185,
-   "walk": 103,
-   "kills": 0,
-   "deaths": 0,
-   "mined": 1,
-   "placed": 0,
-   "diamonds": 0
-  },
-  "lolxxx11": {
-   "name": "LOLXXX11",
-   "playtime": 58238,
-   "walk": 61233,
-   "kills": 1,
-   "deaths": 32,
-   "mined": 9104,
-   "placed": 0,
-   "diamonds": 119
-  },
-  "jocontrol": {
-   "name": "JoControl",
-   "playtime": 211629,
-   "walk": 206225,
-   "kills": 100,
-   "deaths": 287,
-   "mined": 31833,
-   "placed": 0,
-   "diamonds": 149
-  },
-  "jcrafter077": {
-   "name": "JCrafter077",
-   "playtime": 182925,
-   "walk": 187501,
-   "kills": 65,
-   "deaths": 1357,
-   "mined": 17844,
-   "placed": 0,
-   "diamonds": 170
-  },
-  "asiandari": {
-   "name": "AsianDari",
-   "playtime": 57876,
-   "walk": 50491,
-   "kills": 9,
-   "deaths": 43,
-   "mined": 8358,
-   "placed": 0,
-   "diamonds": 65
-  },
-  "n3xq1": {
-   "name": "N3xq1",
-   "playtime": 4444,
-   "walk": 4532,
-   "kills": 0,
-   "deaths": 7,
-   "mined": 472,
-   "placed": 0,
-   "diamonds": 1
-  },
-  "nosh_game": {
-   "name": "Nosh_Game",
-   "playtime": 75424,
-   "walk": 59402,
-   "kills": 8,
-   "deaths": 12,
-   "mined": 14449,
-   "placed": 0,
-   "diamonds": 128
-  },
-  "mcaffe13": {
-   "name": "McAffe13",
-   "playtime": 59594,
-   "walk": 41402,
-   "kills": 7,
-   "deaths": 59,
-   "mined": 8725,
-   "placed": 0,
-   "diamonds": 5
-  },
-  "eincreeperkopf": {
-   "name": "EinCreeperkopf",
-   "playtime": 56471,
-   "walk": 38610,
-   "kills": 0,
-   "deaths": 12,
-   "mined": 8609,
-   "placed": 0,
-   "diamonds": 5
-  },
-  "nicocreate": {
-   "name": "NicoCreate",
-   "playtime": 14465,
-   "walk": 6919,
-   "kills": 3,
-   "deaths": 41,
-   "mined": 171,
-   "placed": 0,
-   "diamonds": 0
-  },
-  "zero_152": {
-   "name": "Zero_152",
-   "playtime": 3267,
-   "walk": 2081,
-   "kills": 0,
-   "deaths": 1,
-   "mined": 481,
-   "placed": 0,
-   "diamonds": 0
-  },
-  "ramonpvp": {
-   "name": "RamonPvP",
-   "playtime": 118,
-   "walk": 87,
-   "kills": 0,
-   "deaths": 0,
-   "mined": 2,
-   "placed": 0,
-   "diamonds": 0
+  "season": {
+    "next-text": "Season 2 startet in einigen Wochen"
   }
- },
- "weekly": {},
- "masks": {
-  "captured": 39,
-  "worn-hours": 2.6287511111111113,
-  "top-face": "fotocast_mc",
-  "top-face-count": 5,
-  "masked-kills": 10,
-  "reveals": 5
- },
- "season": {
-  "next-text": "Season 2 startet in einigen Wochen"
- }
 }

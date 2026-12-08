@@ -334,6 +334,12 @@ function fillImpressum() {
 function route() {
   clearInterval(pollTimer);
   const hash = location.hash.replace(/^#/, "") || "start";
+  if (hash.startsWith("spieler/")) {
+    const who = decodeURIComponent(hash.slice(8));
+    showView("spieler");
+    if (/^[A-Za-z0-9_]{3,16}$/.test(who)) openProfile(who);
+    return;
+  }
   if (hash.startsWith("chat/")) {
     const [id, token] = hash.slice(5).split(".");
     if (id && token) setCreds({ id, token });
@@ -480,43 +486,199 @@ async function loadFun() {
 
 // ----------------------------------------------------------------------- Spieler-Profil
 
+const DE_NAMES = {
+  zombie: "Zombie", husk: "Wüstenzombie", drowned: "Ertrunkener", zombie_villager: "Zombie-Dorfbewohner", skeleton: "Skelett", stray: "Eiswanderer",
+  bogged: "Sumpfskelett", creeper: "Creeper", spider: "Spinne", cave_spider: "Höhlenspinne", enderman: "Enderman", witch: "Hexe", slime: "Schleim",
+  magma_cube: "Magmawürfel", blaze: "Lohe", ghast: "Ghast", piglin: "Piglin", piglin_brute: "Piglin-Barbar", zombified_piglin: "Zombifizierter Piglin",
+  hoglin: "Hoglin", zoglin: "Zoglin", wither_skeleton: "Witherskelett", wither: "Wither", ender_dragon: "Enderdrache", warden: "Wärter",
+  guardian: "Wächter", elder_guardian: "Großer Wächter", pillager: "Plünderer", vindicator: "Diener", evoker: "Magier", ravager: "Verwüster",
+  vex: "Plagegeist", phantom: "Phantom", silverfish: "Silberfischchen", endermite: "Endermite", shulker: "Shulker", breeze: "Böe",
+  player: "Spieler", iron_golem: "Eisengolem", wolf: "Wolf", bee: "Biene", llama: "Lama", polar_bear: "Eisbär", goat: "Ziege", tnt: "TNT",
+  cow: "Kuh", pig: "Schwein", sheep: "Schaf", chicken: "Huhn", villager: "Dorfbewohner", squid: "Tintenfisch", rabbit: "Kaninchen", horse: "Pferd",
+  fox: "Fuchs", cod: "Kabeljau", salmon: "Lachs", bat: "Fledermaus", turtle: "Schildkröte", end_crystal: "Endkristall", firework_rocket: "Feuerwerk",
+  arrow: "Pfeil", trident: "Dreizack", creaking: "Knarz", mace: "Streitkolben",
+};
+const DE_CAUSES = {
+  fall: "Fallschaden", drowning: "Ertrunken", lava: "Lava", fire: "Feuer", fire_tick: "Verbrannt", void: "Ins Void gefallen", suffocation: "Erstickt",
+  starvation: "Verhungert", entity_explosion: "Explosion", block_explosion: "Explosion", magic: "Magie", wither: "Verdorrt", lightning: "Vom Blitz getroffen",
+  freeze: "Erfroren", contact: "Kaktus oder Beerenstrauch", kill: "/kill", cramming: "Zerquetscht", fly_into_wall: "Gegen die Wand geflogen",
+  hot_floor: "Magmablock", falling_block: "Von einem Block erschlagen", sonic_boom: "Schallwelle des Wärters", thorns: "Dornen", poison: "Gift",
+  dragon_breath: "Drachenatem", campfire: "Lagerfeuer", unknown: "Unbekannt", custom: "Unbekannt",
+};
+const niceId = (id) => DE_NAMES[id] || prettyBlock(id);
+const causeText = (key) => {
+  const [kind, id] = String(key).split(/-(.+)/);
+  return kind === "entity" ? `von ${id === "player" ? "Spielern" : niceId(id)} getötet` : (DE_CAUSES[id] || prettyBlock(id));
+};
+const MOVE = [["laufen", "Laufen", "#7bc67e"], ["sprinten", "Sprinten", "#f3c851"], ["schwimmen", "Schwimmen", "#4fa3e0"], ["elytra", "Elytra", "#b48ade"],
+  ["boot", "Boot", "#c98b55"], ["reiten", "Reiten", "#e07b4f"], ["lore", "Lore", "#9aa5ad"], ["klettern", "Klettern", "#5fc4b5"]];
+
+/** Abzeichen aus den Profil-Daten. */
+function badgesFor(p, d) {
+  const b = [];
+  const add = (ok, icon, name, why) => { if (ok) b.push({ icon, name, why }); };
+  const wins = d.weekly?.winners?.[p.name.toLowerCase()] || 0;
+  add(wins > 0, "👑", "Spieler der Woche", `${wins}× gewonnen`);
+  add(p.diamonds >= 100, "💎", "Diamantenjäger", `${fmtNum(p.diamonds)} Diamanten`);
+  add(p.deaths >= 100, "🪦", "Stammgast im Jenseits", `${fmtNum(p.deaths)} Tode`);
+  add(p.walk >= 100000, "🏃", "Marathon", "100 km gelaufen");
+  add((p.elytra || 0) >= 500000, "🦅", "Vielflieger", "500 km mit der Elytra");
+  add((p["masks-owned"] || 0) >= 5, "🎭", "Meister der Masken", `${p["masks-owned"]} Masken erbeutet`);
+  add(p.placed >= 50000, "🧱", "Baumeister", `${fmtNum(p.placed)} Blöcke gesetzt`);
+  add(p.mined >= 50000, "⛏️", "Bergarbeiter", `${fmtNum(p.mined)} Blöcke abgebaut`);
+  add(p.kills >= 50, "⚔️", "Kämpfer", `${fmtNum(p.kills)} Kills`);
+  add(p.playtime >= 100 * 3600, "⏱️", "Dauerzocker", "100 Stunden gespielt");
+  add((p["tracked-minutes"] || 0) >= 600 && (p["night-minutes"] || 0) / p["tracked-minutes"] >= 0.3, "🌙", "Nachteule", "oft zwischen 22 und 6 Uhr online");
+  add((p["mobs-killed"] || 0) >= 5000, "🧟", "Monsterjäger", `${fmtNum(p["mobs-killed"])} Mobs besiegt`);
+  add((p.jumps || 0) >= 50000, "🐇", "Hüpfer", `${fmtNum(p.jumps)} Sprünge`);
+  return b;
+}
+
+/** Platzierungen in allen Kategorien. */
+function ranksFor(name, d) {
+  const all = Object.values(d.profiles || {});
+  const cats = [["playtime", "Spielzeit"], ["walk", "Laufstrecke"], ["kills", "Kills"], ["deaths", "Tode"], ["mined", "abgebaut"], ["placed", "gesetzt"], ["diamonds", "Diamanten"]];
+  return cats.map(([k, l]) => {
+    const sorted = [...all].sort((a, b) => (b[k] || 0) - (a[k] || 0));
+    const i = sorted.findIndex((x) => x.name.toLowerCase() === name.toLowerCase());
+    return { k, l, rank: i + 1, of: sorted.length, avg: all.reduce((s, x) => s + (x[k] || 0), 0) / (all.length || 1) };
+  }).filter((r) => r.rank > 0);
+}
+
+function kdText(k, d) {
+  const r = d ? k / d : k;
+  const label = r >= 2 ? "Kampfmaschine" : r >= 1 ? "Gefährlich" : r >= 0.5 ? "Ausgeglichen" : r >= 0.3 ? "Lernt noch" : "Kanonenfutter";
+  return [r.toLocaleString("de-DE", { maximumFractionDigits: 2 }), label];
+}
+
+function activityCalendar(act) {
+  const days = 26 * 7;
+  const today = new Date();
+  const start = new Date(today);
+  start.setDate(start.getDate() - days + 1);
+  start.setDate(start.getDate() - ((start.getDay() + 6) % 7)); // Montag
+  const cells = [];
+  for (let dt = new Date(start); dt <= today; dt.setDate(dt.getDate() + 1)) {
+    const key = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
+    const m = act?.[key] || 0;
+    const lvl = m === 0 ? 0 : m < 30 ? 1 : m < 90 ? 2 : m < 180 ? 3 : 4;
+    cells.push(h("i", { class: `lvl${lvl}`, title: `${new Intl.DateTimeFormat("de-DE", { dateStyle: "medium" }).format(dt)}: ${m ? `${Math.floor(m / 60)} Std. ${m % 60} Min.` : "nicht online"}` }));
+  }
+  return h("div", { class: "cal" }, cells);
+}
+
+let galleryCache = null;
+async function galleryFor(name) {
+  if (!galleryCache) {
+    try {
+      const res = await fetch(`galerie.json?t=${Date.now()}`, { cache: "no-store" });
+      galleryCache = res.ok ? (await res.json()).images || [] : [];
+    } catch { galleryCache = []; }
+  }
+  return galleryCache.filter((x) => (x.mc || "").toLowerCase() === name.toLowerCase() && /^assets\/galerie\/[\w.-]+\.jpg$/.test(x.src || ""));
+}
+
 async function openProfile(name) {
   const d = await getSiteData();
   const p = d.profiles?.[name.toLowerCase()];
   const dlg = $("#profile");
-  const badges = [];
-  if ($$(".team-grid .member h3").some((x) => x.textContent.toLowerCase() === name.toLowerCase())) badges.push("Team");
+  const roles = [];
+  if ($$(".team-grid .member h3").some((x) => x.textContent.toLowerCase() === name.toLowerCase())) roles.push("Team");
   const creator = creatorList.find((c) => c.name.toLowerCase() === name.toLowerCase());
-  if (creator) badges.push("Creator");
-  if (!badges.length) badges.push("Spieler");
+  if (creator) roles.push("Creator");
+  if (!roles.length) roles.push("Spieler");
   const links = creator ? ((Array.isArray(creator.links) && creator.links.length ? creator.links : [{ link: creator.link }])
     .filter((l) => CREATOR_LINK.test(l.link || ""))) : [];
-  const id = p ? null : name;
-  const uuidFromBoards = Object.values(d.boards || {}).flat().find((r) => r.name?.toLowerCase() === name.toLowerCase())?.uuid;
-  const bodyId = uuidFromBoards || creator?.uuid || id || name;
-  const stat = (l, v) => h("div", {}, h("dt", {}, l), h("dd", {}, v));
+  const bodyId = p?.uuid || creator?.uuid || name;
+  const realName = p?.name || name;
+  const stat = (l, v, sub) => h("div", {}, h("dt", {}, l), h("dd", {}, v), sub ? h("small", {}, sub) : null);
   const date = (ms) => new Intl.DateTimeFormat("de-DE", { dateStyle: "long" }).format(new Date(ms));
-  fill($("#profile-body"), 
-    h("div", { class: "profile-head" },
-      h("img", { src: `https://mc-heads.net/body/${encodeURIComponent(bodyId)}/96`, alt: `Skin von ${name}` }),
-      h("div", {}, h("h2", { id: "profile-name" }, p?.name || name), h("div", { class: "profile-badges" }, badges.map((b) => h("span", {}, b))))),
-    p ? h("dl", { class: "profile-stats" },
-      stat("Spielzeit", `${fmtNum(hours(p.playtime))} Std.`),
-      stat("Gelaufen", `${fmtNum(Math.round(p.walk / 100) / 10)} km`),
-      stat("Kills", fmtNum(p.kills)),
-      stat("Tode", fmtNum(p.deaths)),
-      stat("Blöcke abgebaut", fmtNum(p.mined)),
-      stat("Blöcke gesetzt", fmtNum(p.placed)),
-      stat("Diamanten", fmtNum(p.diamonds)),
-      stat("Lieblingsblock", p["fav-block"] ? `${prettyBlock(p["fav-block"])} (${fmtNum(p["fav-count"])}×)` : "–"))
-      : h("p", { class: "profile-meta" }, "Für diesen Spieler gibt es noch keine Statistik."),
-    p?.["first-joined"] ? h("p", { class: "profile-meta" }, `Dabei seit ${date(p["first-joined"])}`
-      + (p["last-seen"] ? ` · zuletzt online am ${date(p["last-seen"])}` : "")) : null,
-    links.length ? h("div", { class: "profile-links" }, links.map((l) => {
-      const tw = /twitch\.tv/i.test(l.link);
-      return h("a", { class: `btn btn-small btn-${tw ? "twitch" : "youtube"}`, href: l.link, target: "_blank", rel: "noopener noreferrer" }, tw ? "Twitch" : "YouTube");
-    })) : null);
+  const section = (title, ...kids) => h("section", { class: "profile-sec" }, h("h3", {}, title), ...kids);
+
+  const kids = [];
+  const ranks = p ? ranksFor(realName, d) : [];
+  const topRanks = ranks.filter((r) => r.rank <= 3).sort((a, b) => a.rank - b.rank);
+  kids.push(h("div", { class: "profile-head" },
+    h("img", { src: `https://mc-heads.net/body/${encodeURIComponent(bodyId)}/96`, alt: `Skin von ${realName}` }),
+    h("div", {},
+      h("h2", { id: "profile-name" }, realName),
+      h("div", { class: "profile-badges" }, roles.map((b) => h("span", {}, b))),
+      topRanks.length ? h("p", { class: "profile-ranks" }, topRanks.map((r) => `${["🥇", "🥈", "🥉"][r.rank - 1]} #${r.rank} ${r.l}`).join("  ")) : null)));
+
+  if (p?.bio || p?.base) kids.push(h("div", { class: "profile-bio" },
+    p.bio ? h("p", {}, `„${p.bio}“`) : null,
+    p.base ? h("p", { class: "muted" }, `🏠 Base: ${p.base}`) : null));
+
+  if (!p) {
+    kids.push(h("p", { class: "profile-meta" }, "Für diesen Spieler gibt es noch keine Statistik."));
+  } else {
+    const badges = badgesFor(p, d);
+    if (badges.length) kids.push(h("div", { class: "achievements" }, badges.map((b) => h("span", { class: "achv", title: `${b.name}: ${b.why}` }, h("b", {}, b.icon), b.name))));
+
+    const [kd, kdLabel] = kdText(p.kills, p.deaths);
+    const avg = (k) => { const r = ranks.find((x) => x.k === k); if (!r || !r.avg) return null; const pct = Math.round(((p[k] || 0) / r.avg - 1) * 100); return `${pct >= 0 ? "+" : ""}${pct} % zum Schnitt · #${r.rank}`; };
+    kids.push(h("dl", { class: "profile-stats" },
+      stat("Spielzeit", `${fmtNum(hours(p.playtime))} Std.`, avg("playtime")),
+      stat("Gelaufen", `${fmtNum(Math.round(p.walk / 100) / 10)} km`, avg("walk")),
+      stat("Kills", fmtNum(p.kills), avg("kills")),
+      stat("Tode", fmtNum(p.deaths), avg("deaths")),
+      stat("K/D", kd, kdLabel),
+      stat("Diamanten", fmtNum(p.diamonds), avg("diamonds")),
+      stat("Blöcke abgebaut", fmtNum(p.mined), avg("mined")),
+      stat("Blöcke gesetzt", fmtNum(p.placed), avg("placed"))));
+
+    // Lustige Fakten
+    const facts = [];
+    const causes = Object.entries(p["death-causes"] || {}).sort((a, b) => b[1] - a[1]);
+    if (causes.length) facts.push(["💀", "Häufigste Todesursache", `${causeText(causes[0][0])} (${causes[0][1]}×)`]);
+    else if (p["killed-by"]) facts.push(["💀", "Am häufigsten getötet von", `${niceId(p["killed-by"])} (${fmtNum(p["killed-by-count"])}×)`]);
+    if (p.victim) facts.push(["🎯", "Lieblings-Opfer", `${p.victim.name} (${p.victim.count}× besiegt)`]);
+    if (p.nemesis) facts.push(["😈", "Erzfeind", `${p.nemesis.name} (${p.nemesis.count}× von ihm besiegt)`]);
+    if (p.mob) facts.push(["🧟", "Meistbesiegtes Mob", `${niceId(p.mob)} (${fmtNum(p["mob-count"])}×)`]);
+    if (p.tool) facts.push(["🛠️", "Lieblingswerkzeug", `${prettyBlock(p.tool)} (${fmtNum(p["tool-count"])}×)`]);
+    if (p["fav-block"]) facts.push(["🧱", "Lieblingsblock", `${prettyBlock(p["fav-block"])} (${fmtNum(p["fav-count"])}×)`]);
+    if (p["masks-owned"]) facts.push(["🎭", "Masken erbeutet", fmtNum(p["masks-owned"])]);
+    if (p["face-stolen"]) facts.push(["🫥", "Eigenes Gesicht geklaut", `${p["face-stolen"]}× als Maske erbeutet`]);
+    if (facts.length) kids.push(section("Steckbrief in Zahlen", h("ul", { class: "facts" }, facts.map(([i, l, v]) => h("li", {}, h("b", {}, i), h("span", {}, l), h("strong", {}, v))))));
+
+    // Fortbewegung
+    const mv = MOVE.map(([k, l, c]) => [l, c, p.move?.[k] || 0]).filter((x) => x[2] > 0);
+    const total = mv.reduce((s, x) => s + x[2], 0);
+    if (total > 0) kids.push(section(`So ist ${realName} unterwegs`,
+      h("div", { class: "move-bar" }, mv.map(([l, c, v]) => h("i", { style: `flex:${v};background:${c}`, title: `${l}: ${fmtNum(Math.round(v / 1000))} km` }))),
+      h("div", { class: "move-legend" }, mv.filter((x) => x[2] / total >= 0.01).map(([l, c, v]) =>
+        h("span", {}, h("i", { style: `background:${c}` }), `${l} ${Math.round((v / total) * 100)} %`)))));
+
+    // Aktivitaet
+    if (p.activity && Object.keys(p.activity).length) {
+      kids.push(section("Online in den letzten 6 Monaten", activityCalendar(p.activity),
+        h("p", { class: "muted small" }, "Gezählt seit dem 8.12.2026. Je grüner, desto länger online.")));
+    }
+    if (p["first-joined"]) kids.push(h("p", { class: "profile-meta" }, `Dabei seit ${date(p["first-joined"])}`
+      + (p["last-seen"] ? ` · zuletzt online am ${date(p["last-seen"])}` : "")));
+  }
+
+  const pics = await galleryFor(realName);
+  if (pics.length) kids.push(section("Screenshots", h("div", { class: "profile-pics" }, pics.slice(0, 6).map((x) => {
+    const img = h("img", { src: x.src, alt: x.caption || "", loading: "lazy" });
+    img.addEventListener("click", () => { $("#lightbox-img").src = x.src; $("#lightbox-cap").textContent = x.caption || ""; $("#lightbox").showModal(); });
+    return img;
+  }))));
+
+  const share = h("button", { type: "button", class: "btn btn-small btn-ghost" }, "🔗 Link kopieren");
+  share.addEventListener("click", async () => {
+    const url = `${location.origin}${location.pathname}#spieler/${encodeURIComponent(realName)}`;
+    try { await navigator.clipboard.writeText(url); share.textContent = "✅ Kopiert"; }
+    catch { prompt("Link zum Profil:", url); }
+  });
+  kids.push(h("div", { class: "profile-links" }, links.map((l) => {
+    const tw = /twitch\.tv/i.test(l.link);
+    return h("a", { class: `btn btn-small btn-${tw ? "twitch" : "youtube"}`, href: l.link, target: "_blank", rel: "noopener noreferrer" }, tw ? "Twitch" : "YouTube");
+  }), share));
+
+  fill($("#profile-body"), kids);
   if (!dlg.open) dlg.showModal();
+  $("#profile").scrollTop = 0;
 }
 
 function setupProfiles() {

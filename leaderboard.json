@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:50:24.758711Z",
+  "updated": "2026-12-08T12:50:24.931528Z",
   "boards": {
     "walk": [
       {
@@ -10,7 +10,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 201023
+        "value": 201415
       },
       {
         "name": "JCrafter077",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 249155
+        "value": 249455
       },
       {
         "name": "YonDragon_YT",
@@ -280,7 +280,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 10628
+        "value": 10630
       },
       {
         "name": "ButterflyCreeper",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1597133,
+    "walk": 1597525,
     "elytra": 1022563,
-    "playtime": 1976850,
+    "playtime": 1977150,
     "kills": 234,
     "deaths": 370,
     "mined": 228589,
-    "placed": 112473,
+    "placed": 112475,
     "diamonds": 1732,
-    "jumps": 548151
+    "jumps": 548205
   },
   "profiles": {
     "troadd": {
@@ -927,21 +927,21 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 249155,
-      "walk": 201023,
+      "playtime": 249455,
+      "walk": 201415,
       "kills": 33,
       "deaths": 15,
       "mined": 29299,
-      "placed": 10628,
+      "placed": 10630,
       "diamonds": 187,
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1796677200000,
+      "last-seen": 1796731200000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 188288,
-      "jumps": 62425,
-      "eaten": 1070,
+      "jumps": 62479,
+      "eaten": 1071,
       "bred": 0,
       "fish": 0,
       "dragon": 2,
@@ -954,8 +954,8 @@
       "killed-by": "player",
       "killed-by-count": 52,
       "move": {
-        "laufen": 108067,
-        "sprinten": 92955,
+        "laufen": 108141,
+        "sprinten": 93274,
         "schwimmen": 68463,
         "elytra": 188288,
         "boot": 24671,
@@ -963,10 +963,12 @@
         "lore": 287,
         "klettern": 5415
       },
-      "tracked-minutes": 0,
+      "tracked-minutes": 7,
       "night-minutes": 0,
-      "activity": {},
-      "online-days": 0,
+      "activity": {
+        "2026-12-08": 7
+      },
+      "online-days": 1,
       "nether": 0,
       "death-causes": {},
       "victim": {

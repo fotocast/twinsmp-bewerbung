@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:13:50.816154Z",
+  "updated": "2026-12-08T14:43:50.449331Z",
   "boards": {
     "walk": [
       {
@@ -10,7 +10,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 201778
+        "value": 202094
       },
       {
         "name": "JCrafter077",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 249693
+        "value": 249993
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1599000,
+    "walk": 1599316,
     "elytra": 1027133,
-    "playtime": 1979733,
+    "playtime": 1980033,
     "kills": 234,
     "deaths": 370,
     "mined": 228749,
     "placed": 112489,
     "diamonds": 1732,
-    "jumps": 549116
+    "jumps": 549145
   },
   "profiles": {
     "troadd": {
@@ -931,8 +931,8 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 249693,
-      "walk": 201778,
+      "playtime": 249993,
+      "walk": 202094,
       "kills": 33,
       "deaths": 15,
       "mined": 29299,
@@ -941,10 +941,10 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1796731200000,
+      "last-seen": 1796738400000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 188288,
-      "jumps": 62568,
+      "jumps": 62597,
       "eaten": 1072,
       "bred": 0,
       "fish": 0,
@@ -958,8 +958,8 @@
       "killed-by": "player",
       "killed-by-count": 52,
       "move": {
-        "laufen": 108168,
-        "sprinten": 93609,
+        "laufen": 108209,
+        "sprinten": 93885,
         "schwimmen": 68463,
         "elytra": 188288,
         "boot": 24671,
@@ -967,10 +967,10 @@
         "lore": 287,
         "klettern": 5415
       },
-      "tracked-minutes": 9,
+      "tracked-minutes": 15,
       "night-minutes": 0,
       "activity": {
-        "2026-12-08": 9
+        "2026-12-08": 15
       },
       "online-days": 1,
       "nether": 0,

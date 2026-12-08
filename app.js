@@ -339,10 +339,11 @@ function route() {
     history.replaceState(null, "", "#chat");
     return route();
   }
-  let view = ["start", "team", "creator", "spieler", "bewerben", "chat", "admin", "danke", "impressum"].includes(hash) ? hash : "start";
+  let view = ["start", "team", "creator", "spieler", "bestenliste", "bewerben", "chat", "admin", "danke", "impressum"].includes(hash) ? hash : "start";
   if (DISCORD && (view === "chat" || view === "admin")) view = "start";
   showView(view);
   if (view === "impressum") fillImpressum();
+  if (view === "bestenliste") loadLeaderboard();
   if (view === "chat") openChat();
   if (view === "admin") openAdmin();
   window.scrollTo({ top: 0 });
@@ -366,6 +367,45 @@ function socialUrl(platform, raw) {
 }
 
 const CREATOR_LINK = /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be|twitch\.tv)\/\S+$/i;
+
+// ----------------------------------------------------------------------- Bestenliste
+
+const fmtNum = (n) => new Intl.NumberFormat("de-DE").format(n);
+const LB_BOARDS = [
+  ["playtime", "⏱️", "Meiste Spielzeit", (s) => { const h = Math.floor(s / 3600); return h >= 1 ? `${fmtNum(h)} Std.` : `${Math.floor(s / 60)} Min.`; }],
+  ["walk", "🥾", "Am weitesten gelaufen", (b) => b >= 10000 ? `${(b / 1000).toLocaleString("de-DE", { maximumFractionDigits: 1 })} km` : `${fmtNum(b)} Blöcke`],
+  ["kills", "⚔️", "Meiste Kills", (n) => fmtNum(n)],
+  ["deaths", "💀", "Meiste Tode", (n) => fmtNum(n)],
+  ["mined", "⛏️", "Meiste Blöcke abgebaut", (n) => fmtNum(n)],
+  ["placed", "🧱", "Meiste Blöcke gesetzt", (n) => fmtNum(n)],
+];
+
+/** leaderboard.json legt das Server-Plugin alle 30 Minuten ins Repo. */
+async function loadLeaderboard() {
+  const grid = $("#lb-grid");
+  let data = null;
+  try {
+    const res = await fetch(`leaderboard.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) data = await res.json();
+  } catch { /* offline */ }
+  grid.replaceChildren();
+  const boards = data?.boards || {};
+  $("#lb-updated").textContent = data?.updated ? `Stand: ${fmtTime(data.updated)} Uhr` : "";
+  for (const [key, icon, title, fmt] of LB_BOARDS) {
+    const rows = (Array.isArray(boards[key]) ? boards[key] : []).filter((r) => r && /^[A-Za-z0-9_]{3,16}$/.test(r.name || ""));
+    const list = h("ol", { class: "lb-list" }, rows.map((r, i) => {
+      const id = /^[0-9a-f]{32}$/i.test(r.uuid || "") ? r.uuid : r.name;
+      return h("li", {},
+        h("span", { class: "lb-rank" }, String(i + 1)),
+        h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32`, alt: "", width: 32, height: 32, loading: "lazy" }),
+        h("span", { class: "lb-name" }, r.name),
+        h("span", { class: "lb-value" }, fmt(Number(r.value) || 0)));
+    }));
+    grid.append(h("article", { class: "card lb-card" },
+      h("h2", {}, h("span", { class: "lb-icon", "aria-hidden": "true" }, icon), title),
+      rows.length ? list : h("p", { class: "lb-empty" }, "Noch keine Daten.")));
+  }
+}
 
 /** Startseite: Spieler insgesamt (Team + Creator + Spieler, ohne Doppelte) und wer gerade online ist. */
 async function loadStats() {

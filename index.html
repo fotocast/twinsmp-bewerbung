@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
   <div class="demo-banner" id="demo-banner" hidden>Demo-Modus – noch nicht mit Supabase verbunden. Daten bleiben nur in diesem Browser. Admin-Passwort: <b>demo</b></div>
@@ -24,6 +24,7 @@
       <a href="#team" data-nav="team">Team</a>
       <a href="#creator" data-nav="creator">Creator</a>
       <a href="#spieler" data-nav="spieler">Spieler</a>
+      <a href="#bestenliste" data-nav="bestenliste">Bestenliste</a>
       <a href="#bewerben" data-nav="bewerben">Bewerben</a>
       <a href="#impressum" data-nav="impressum">Impressum</a>
       <a href="#chat" data-nav="chat" id="nav-chat" hidden>Meine Bewerbung</a>
@@ -163,6 +164,15 @@
       </div>
       <div class="player-grid"></div>
       <div class="team-cta"><a class="btn btn-gold" href="#bewerben">Selbst bewerben</a></div>
+    </section>
+
+    <!-- ================================================= Bestenliste -->
+    <section class="view" data-view="bestenliste" hidden>
+      <div class="team-intro">
+        <h1>Bestenliste</h1>
+        <p>Wer läuft am weitesten, wer kämpft am meisten? <span class="muted" id="lb-updated"></span></p>
+      </div>
+      <div class="lb-grid" id="lb-grid"></div>
     </section>
 
     <!-- ================================================= Bewerbung -->
@@ -414,7 +424,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" hidden></div>
-  <script src="config.js?v=19"></script>
-  <script type="module" src="app.js?v=19"></script>
+  <script src="config.js?v=20"></script>
+  <script type="module" src="app.js?v=20"></script>
 </body>
 </html>

@@ -1,0 +1,266 @@
+{
+ "updated": "2026-12-08T10:22:51.485939Z",
+ "boards": {
+  "walk": [
+   {
+    "name": "JoControl",
+    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+    "value": 206225
+   },
+   {
+    "name": "ReferesXP",
+    "uuid": "c11396429c674aae8c16d36765d2c1de",
+    "value": 201023
+   },
+   {
+    "name": "JCrafter077",
+    "uuid": "79df5d4e987c48039b04221b6b90cb84",
+    "value": 187501
+   },
+   {
+    "name": "Fotocast_MC",
+    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+    "value": 163362
+   },
+   {
+    "name": "SilasHDx",
+    "uuid": "46f89403c81e4deab7d6215751eb9c43",
+    "value": 161265
+   },
+   {
+    "name": "ButterflyCreeper",
+    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+    "value": 160026
+   },
+   {
+    "name": "YonDragon_YT",
+    "uuid": "b70c0d38e976443eaab0b8a470716dec",
+    "value": 123215
+   },
+   {
+    "name": "Wild_AleXXX",
+    "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+    "value": 69902
+   },
+   {
+    "name": "LOLXXX11",
+    "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+    "value": 61233
+   },
+   {
+    "name": "Nosh_Game",
+    "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+    "value": 59402
+   }
+  ],
+  "kills": [
+   {
+    "name": "Fotocast_MC",
+    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+    "value": 283
+   },
+   {
+    "name": "ButterflyCreeper",
+    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+    "value": 124
+   },
+   {
+    "name": "JoControl",
+    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+    "value": 100
+   },
+   {
+    "name": "Dr_Joshi",
+    "uuid": "300e66ae31c44c73927a8781e68943b6",
+    "value": 84
+   },
+   {
+    "name": "JCrafter077",
+    "uuid": "79df5d4e987c48039b04221b6b90cb84",
+    "value": 65
+   },
+   {
+    "name": "ReferesXP",
+    "uuid": "c11396429c674aae8c16d36765d2c1de",
+    "value": 39
+   },
+   {
+    "name": "SilasHDx",
+    "uuid": "46f89403c81e4deab7d6215751eb9c43",
+    "value": 24
+   },
+   {
+    "name": "Wild_AleXXX",
+    "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+    "value": 13
+   },
+   {
+    "name": "AsianDari",
+    "uuid": "d06d3ee1784941e2b44c90a51420741a",
+    "value": 9
+   },
+   {
+    "name": "YonDragon_YT",
+    "uuid": "b70c0d38e976443eaab0b8a470716dec",
+    "value": 8
+   }
+  ],
+  "deaths": [
+   {
+    "name": "Fotocast_MC",
+    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+    "value": 3999
+   },
+   {
+    "name": "JCrafter077",
+    "uuid": "79df5d4e987c48039b04221b6b90cb84",
+    "value": 1357
+   },
+   {
+    "name": "JoControl",
+    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+    "value": 287
+   },
+   {
+    "name": "Dr_Joshi",
+    "uuid": "300e66ae31c44c73927a8781e68943b6",
+    "value": 184
+   },
+   {
+    "name": "ButterflyCreeper",
+    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+    "value": 118
+   },
+   {
+    "name": "ReferesXP",
+    "uuid": "c11396429c674aae8c16d36765d2c1de",
+    "value": 67
+   },
+   {
+    "name": "McAffe13",
+    "uuid": "ca82c64011854c4f850bf90050a47684",
+    "value": 59
+   },
+   {
+    "name": "AsianDari",
+    "uuid": "d06d3ee1784941e2b44c90a51420741a",
+    "value": 43
+   },
+   {
+    "name": "NicoCreate",
+    "uuid": "356e55ffad1f4d1ca949045a17319de2",
+    "value": 41
+   },
+   {
+    "name": "SilasHDx",
+    "uuid": "46f89403c81e4deab7d6215751eb9c43",
+    "value": 34
+   }
+  ],
+  "playtime": [
+   {
+    "name": "ReferesXP",
+    "uuid": "c11396429c674aae8c16d36765d2c1de",
+    "value": 249155
+   },
+   {
+    "name": "YonDragon_YT",
+    "uuid": "b70c0d38e976443eaab0b8a470716dec",
+    "value": 236352
+   },
+   {
+    "name": "Fotocast_MC",
+    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+    "value": 235507
+   },
+   {
+    "name": "JoControl",
+    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+    "value": 211629
+   },
+   {
+    "name": "ButterflyCreeper",
+    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+    "value": 196405
+   },
+   {
+    "name": "SilasHDx",
+    "uuid": "46f89403c81e4deab7d6215751eb9c43",
+    "value": 183405
+   },
+   {
+    "name": "JCrafter077",
+    "uuid": "79df5d4e987c48039b04221b6b90cb84",
+    "value": 182925
+   },
+   {
+    "name": "Nosh_Game",
+    "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+    "value": 75424
+   },
+   {
+    "name": "Wild_AleXXX",
+    "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+    "value": 68967
+   },
+   {
+    "name": "McAffe13",
+    "uuid": "ca82c64011854c4f850bf90050a47684",
+    "value": 59594
+   }
+  ],
+  "mined": [
+   {
+    "name": "JoControl",
+    "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+    "value": 31833
+   },
+   {
+    "name": "SilasHDx",
+    "uuid": "46f89403c81e4deab7d6215751eb9c43",
+    "value": 29701
+   },
+   {
+    "name": "ReferesXP",
+    "uuid": "c11396429c674aae8c16d36765d2c1de",
+    "value": 29299
+   },
+   {
+    "name": "ButterflyCreeper",
+    "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+    "value": 26456
+   },
+   {
+    "name": "JCrafter077",
+    "uuid": "79df5d4e987c48039b04221b6b90cb84",
+    "value": 17844
+   },
+   {
+    "name": "Nosh_Game",
+    "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+    "value": 14449
+   },
+   {
+    "name": "YonDragon_YT",
+    "uuid": "b70c0d38e976443eaab0b8a470716dec",
+    "value": 13464
+   },
+   {
+    "name": "Fotocast_MC",
+    "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+    "value": 10748
+   },
+   {
+    "name": "LOLXXX11",
+    "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+    "value": 9104
+   },
+   {
+    "name": "Jonah893",
+    "uuid": "5808f15c18264dadb11df7ca9fd5f399",
+    "value": 9094
+   }
+  ],
+  "placed": []
+ }
+}

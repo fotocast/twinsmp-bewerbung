@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:01:59.692309Z",
+  "updated": "2026-12-08T21:31:59.602296Z",
   "boards": {
     "walk": [
       {
@@ -25,7 +25,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 164170
+        "value": 164221
       },
       {
         "name": "SilasHDx",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 236571
+        "value": 236624
       },
       {
         "name": "JoControl",
@@ -248,7 +248,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 10898
+        "value": 10900
       },
       {
         "name": "LOLXXX11",
@@ -290,7 +290,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 9258
+        "value": 9262
       },
       {
         "name": "YonDragon_YT",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1623234,
+    "walk": 1623285,
     "elytra": 1078050,
-    "playtime": 2013023,
+    "playtime": 2013076,
     "kills": 252,
     "deaths": 390,
-    "mined": 229661,
-    "placed": 113245,
+    "mined": 229663,
+    "placed": 113249,
     "diamonds": 1732,
-    "jumps": 558848
+    "jumps": 558868
   },
   "profiles": {
     "troadd": {
@@ -648,21 +648,21 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 236571,
-      "walk": 164170,
+      "playtime": 236624,
+      "walk": 164221,
       "kills": 60,
       "deaths": 82,
-      "mined": 10898,
-      "placed": 9258,
+      "mined": 10900,
+      "placed": 9262,
       "diamonds": 83,
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1796738400000,
+      "last-seen": 1796763600000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 177280,
-      "jumps": 68589,
-      "eaten": 2178,
+      "jumps": 68609,
+      "eaten": 2179,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
@@ -675,8 +675,8 @@
       "killed-by": "player",
       "killed-by-count": 180,
       "move": {
-        "laufen": 73920,
-        "sprinten": 90250,
+        "laufen": 73933,
+        "sprinten": 90287,
         "schwimmen": 16521,
         "elytra": 177280,
         "boot": 6377,
@@ -684,10 +684,10 @@
         "lore": 1696,
         "klettern": 3127
       },
-      "tracked-minutes": 17,
-      "night-minutes": 0,
+      "tracked-minutes": 18,
+      "night-minutes": 1,
       "activity": {
-        "2026-12-08": 17
+        "2026-12-08": 18
       },
       "online-days": 1,
       "nether": 0,

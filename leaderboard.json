@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:38:39.831742Z",
+  "updated": "2026-12-08T10:49:56.287831Z",
   "boards": {
     "walk": [
       {
@@ -339,7 +339,33 @@
       "fav-block": "white_terracotta",
       "fav-count": 93,
       "first-joined": 1794245420396,
-      "last-seen": 1796583600000
+      "last-seen": 1796583600000,
+      "uuid": "38cd6a81191f4cdca3b12d86d1aa33ae",
+      "elytra": 0,
+      "jumps": 594,
+      "tool": "snowball",
+      "tool-count": 324,
+      "mob": "zombie",
+      "mob-count": 1,
+      "mobs-killed": 2,
+      "killed-by": "player",
+      "killed-by-count": 5,
+      "move": {
+        "laufen": 335,
+        "sprinten": 310,
+        "schwimmen": 0,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 1
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "dr_joshi": {
       "name": "Dr_Joshi",
@@ -353,7 +379,33 @@
       "fav-block": "spruce_leaves",
       "fav-count": 301,
       "first-joined": 1791215891685,
-      "last-seen": 1794330000000
+      "last-seen": 1794330000000,
+      "uuid": "300e66ae31c44c73927a8781e68943b6",
+      "elytra": 1282,
+      "jumps": 2550,
+      "tool": "netherite_sword",
+      "tool-count": 553,
+      "mob": "zombie",
+      "mob-count": 5,
+      "mobs-killed": 19,
+      "killed-by": "player",
+      "killed-by-count": 51,
+      "move": {
+        "laufen": 4784,
+        "sprinten": 2048,
+        "schwimmen": 160,
+        "elytra": 1282,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 24
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 1,
+      "face-stolen": 0
     },
     "silashdx": {
       "name": "SilasHDx",
@@ -367,7 +419,41 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1796670000000
+      "last-seen": 1796670000000,
+      "uuid": "46f89403c81e4deab7d6215751eb9c43",
+      "elytra": 52629,
+      "jumps": 52508,
+      "tool": "netherite_pickaxe",
+      "tool-count": 10771,
+      "mob": "zombie",
+      "mob-count": 284,
+      "mobs-killed": 1753,
+      "killed-by": "player",
+      "killed-by-count": 21,
+      "move": {
+        "laufen": 78302,
+        "sprinten": 82963,
+        "schwimmen": 104243,
+        "elytra": 52629,
+        "boot": 36842,
+        "reiten": 1001,
+        "lore": 305,
+        "klettern": 4197
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "fotocast_mc",
+        "count": 4
+      },
+      "nemesis": {
+        "name": "JCrafter077",
+        "count": 1
+      },
+      "masks-owned": 5,
+      "face-stolen": 2
     },
     "yondragon_yt": {
       "name": "YonDragon_YT",
@@ -381,7 +467,41 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 1201,
       "first-joined": 1795345554191,
-      "last-seen": 1796673600000
+      "last-seen": 1796673600000,
+      "uuid": "b70c0d38e976443eaab0b8a470716dec",
+      "elytra": 61262,
+      "jumps": 19212,
+      "tool": "diamond_pickaxe",
+      "tool-count": 4059,
+      "mob": "creeper",
+      "mob-count": 123,
+      "mobs-killed": 243,
+      "killed-by": "player",
+      "killed-by-count": 3,
+      "move": {
+        "laufen": 77182,
+        "sprinten": 46032,
+        "schwimmen": 6254,
+        "elytra": 61262,
+        "boot": 12838,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 4341
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "bot3",
+        "count": 1
+      },
+      "nemesis": {
+        "name": "ReferesXP",
+        "count": 2
+      },
+      "masks-owned": 1,
+      "face-stolen": 0
     },
     "wild_alexxx": {
       "name": "Wild_AleXXX",
@@ -395,7 +515,41 @@
       "fav-block": "quartz_block",
       "fav-count": 618,
       "first-joined": 1795191622841,
-      "last-seen": 1795885200000
+      "last-seen": 1795885200000,
+      "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+      "elytra": 0,
+      "jumps": 19883,
+      "tool": "diamond_pickaxe",
+      "tool-count": 4740,
+      "mob": "zombie",
+      "mob-count": 43,
+      "mobs-killed": 170,
+      "killed-by": "player",
+      "killed-by-count": 17,
+      "move": {
+        "laufen": 46292,
+        "sprinten": 23609,
+        "schwimmen": 7442,
+        "elytra": 0,
+        "boot": 18764,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 290
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "fotocast_mc",
+        "count": 1
+      },
+      "nemesis": {
+        "name": "fotocast_mc",
+        "count": 3
+      },
+      "masks-owned": 1,
+      "face-stolen": 5
     },
     "dangerlouigi": {
       "name": "DangerLouigi",
@@ -407,7 +561,33 @@
       "placed": 0,
       "diamonds": 0,
       "first-joined": 1794154313380,
-      "last-seen": 1796670000000
+      "last-seen": 1796670000000,
+      "uuid": "db6d99109eb94b7da0a754b9e415b741",
+      "elytra": 0,
+      "jumps": 75,
+      "mobs-killed": 0,
+      "killed-by": "player",
+      "killed-by-count": 1,
+      "move": {
+        "laufen": 26,
+        "sprinten": 109,
+        "schwimmen": 0,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "nemesis": {
+        "name": "YonDragon_YT",
+        "count": 1
+      },
+      "masks-owned": 0,
+      "face-stolen": 1
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
@@ -421,7 +601,41 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1796662800000
+      "last-seen": 1796662800000,
+      "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
+      "elytra": 175508,
+      "jumps": 68079,
+      "tool": "firework_rocket",
+      "tool-count": 11890,
+      "mob": "skeleton",
+      "mob-count": 253,
+      "mobs-killed": 1476,
+      "killed-by": "player",
+      "killed-by-count": 180,
+      "move": {
+        "laufen": 73563,
+        "sprinten": 89799,
+        "schwimmen": 16421,
+        "elytra": 175508,
+        "boot": 6377,
+        "reiten": 1085,
+        "lore": 1696,
+        "klettern": 3106
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "JoControl",
+        "count": 27
+      },
+      "nemesis": {
+        "name": "JCrafter077",
+        "count": 14
+      },
+      "masks-owned": 5,
+      "face-stolen": 6
     },
     "lqzu": {
       "name": "Lqzu",
@@ -433,7 +647,27 @@
       "placed": 0,
       "diamonds": 0,
       "first-joined": 1795181953534,
-      "last-seen": 1795194000000
+      "last-seen": 1795194000000,
+      "uuid": "75348ef9745f41e6ade1e3f119c4b03f",
+      "elytra": 0,
+      "jumps": 14,
+      "mobs-killed": 0,
+      "move": {
+        "laufen": 14,
+        "sprinten": 21,
+        "schwimmen": 0,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "ducksk8": {
       "name": "DuckSk8",
@@ -447,7 +681,33 @@
       "fav-block": "cobbled_deepslate",
       "fav-count": 144,
       "first-joined": 1795287907255,
-      "last-seen": 1795881600000
+      "last-seen": 1795881600000,
+      "uuid": "5e3d83b8a6a94b8eae519575d455ea1d",
+      "elytra": 0,
+      "jumps": 1930,
+      "tool": "diamond_pickaxe",
+      "tool-count": 513,
+      "mob": "zombie",
+      "mob-count": 11,
+      "mobs-killed": 27,
+      "killed-by": "player",
+      "killed-by-count": 5,
+      "move": {
+        "laufen": 2777,
+        "sprinten": 3090,
+        "schwimmen": 945,
+        "elytra": 0,
+        "boot": 6522,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 663
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 2
     },
     "butterflycreeper": {
       "name": "ButterflyCreeper",
@@ -461,7 +721,41 @@
       "fav-block": "netherrack",
       "fav-count": 1717,
       "first-joined": 1791216306620,
-      "last-seen": 1796673600000
+      "last-seen": 1796673600000,
+      "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
+      "elytra": 116638,
+      "jumps": 64205,
+      "tool": "trident",
+      "tool-count": 10952,
+      "mob": "creeper",
+      "mob-count": 1295,
+      "mobs-killed": 3479,
+      "killed-by": "player",
+      "killed-by-count": 15,
+      "move": {
+        "laufen": 76853,
+        "sprinten": 83173,
+        "schwimmen": 192456,
+        "elytra": 116638,
+        "boot": 14964,
+        "reiten": 8178,
+        "lore": 1089,
+        "klettern": 3640
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "bot",
+        "count": 10
+      },
+      "nemesis": {
+        "name": "ReferesXP",
+        "count": 2
+      },
+      "masks-owned": 9,
+      "face-stolen": 1
     },
     "troad13": {
       "name": "Troad13",
@@ -475,7 +769,37 @@
       "fav-block": "end_stone",
       "fav-count": 355,
       "first-joined": 1794155527831,
-      "last-seen": 1796583600000
+      "last-seen": 1796583600000,
+      "uuid": "c477a22fe00d4591aed3cb3e80888d75",
+      "elytra": 10401,
+      "jumps": 9891,
+      "tool": "experience_bottle",
+      "tool-count": 1587,
+      "mob": "pig",
+      "mob-count": 10,
+      "mobs-killed": 38,
+      "killed-by": "player",
+      "killed-by-count": 26,
+      "move": {
+        "laufen": 6812,
+        "sprinten": 12896,
+        "schwimmen": 2476,
+        "elytra": 10401,
+        "boot": 11264,
+        "reiten": 1018,
+        "lore": 0,
+        "klettern": 346
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "nemesis": {
+        "name": "ReferesXP",
+        "count": 3
+      },
+      "masks-owned": 0,
+      "face-stolen": 2
     },
     "jonah893": {
       "name": "Jonah893",
@@ -489,7 +813,31 @@
       "fav-block": "netherrack",
       "fav-count": 638,
       "first-joined": 1796241248838,
-      "last-seen": 1796644800000
+      "last-seen": 1796644800000,
+      "uuid": "5808f15c18264dadb11df7ca9fd5f399",
+      "elytra": 0,
+      "jumps": 13034,
+      "tool": "diamond_pickaxe",
+      "tool-count": 8245,
+      "mob": "husk",
+      "mob-count": 52,
+      "mobs-killed": 276,
+      "move": {
+        "laufen": 7882,
+        "sprinten": 18473,
+        "schwimmen": 1987,
+        "elytra": 0,
+        "boot": 1115,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 190
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "referesxp": {
       "name": "ReferesXP",
@@ -503,7 +851,41 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1796677200000
+      "last-seen": 1796677200000,
+      "uuid": "c11396429c674aae8c16d36765d2c1de",
+      "elytra": 188288,
+      "jumps": 62425,
+      "tool": "netherite_pickaxe",
+      "tool-count": 16546,
+      "mob": "creeper",
+      "mob-count": 1552,
+      "mobs-killed": 2275,
+      "killed-by": "player",
+      "killed-by-count": 52,
+      "move": {
+        "laufen": 108067,
+        "sprinten": 92955,
+        "schwimmen": 68463,
+        "elytra": 188288,
+        "boot": 24671,
+        "reiten": 904,
+        "lore": 287,
+        "klettern": 5415
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "bot",
+        "count": 7
+      },
+      "nemesis": {
+        "name": "ButterflyCreeper",
+        "count": 3
+      },
+      "masks-owned": 5,
+      "face-stolen": 1
     },
     "itsfoox": {
       "name": "ItsFoox",
@@ -517,7 +899,27 @@
       "fav-block": "spruce_log",
       "fav-count": 1,
       "first-joined": 1794154249579,
-      "last-seen": 1794157200000
+      "last-seen": 1794157200000,
+      "uuid": "893121cb56a54334b36ca15d0cb5ae6d",
+      "elytra": 0,
+      "jumps": 13,
+      "mobs-killed": 0,
+      "move": {
+        "laufen": 45,
+        "sprinten": 58,
+        "schwimmen": 0,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "lolxxx11": {
       "name": "LOLXXX11",
@@ -531,7 +933,33 @@
       "fav-block": "netherrack",
       "fav-count": 729,
       "first-joined": 1795262462001,
-      "last-seen": 1796050800000
+      "last-seen": 1796050800000,
+      "uuid": "eb4b51b9f41641e9ab483c4b868c82ee",
+      "elytra": 0,
+      "jumps": 20199,
+      "tool": "diamond_pickaxe",
+      "tool-count": 7223,
+      "mob": "slime",
+      "mob-count": 85,
+      "mobs-killed": 186,
+      "killed-by": "player",
+      "killed-by-count": 12,
+      "move": {
+        "laufen": 31126,
+        "sprinten": 30107,
+        "schwimmen": 6490,
+        "elytra": 0,
+        "boot": 6269,
+        "reiten": 11570,
+        "lore": 0,
+        "klettern": 203
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 3
     },
     "jocontrol": {
       "name": "JoControl",
@@ -545,7 +973,41 @@
       "fav-block": "dirt",
       "fav-count": 4623,
       "first-joined": 1791212474130,
-      "last-seen": 1796659200000
+      "last-seen": 1796659200000,
+      "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+      "elytra": 213697,
+      "jumps": 59013,
+      "tool": "diamond_pickaxe",
+      "tool-count": 16011,
+      "mob": "zombie",
+      "mob-count": 163,
+      "mobs-killed": 571,
+      "killed-by": "player",
+      "killed-by-count": 169,
+      "move": {
+        "laufen": 77808,
+        "sprinten": 128417,
+        "schwimmen": 19353,
+        "elytra": 213697,
+        "boot": 3830,
+        "reiten": 32772,
+        "lore": 4010,
+        "klettern": 1953
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "Fotocast_MC",
+        "count": 4
+      },
+      "nemesis": {
+        "name": "Fotocast_MC",
+        "count": 23
+      },
+      "masks-owned": 1,
+      "face-stolen": 2
     },
     "jcrafter077": {
       "name": "JCrafter077",
@@ -559,7 +1021,41 @@
       "fav-block": "netherrack",
       "fav-count": 3262,
       "first-joined": 1791297207866,
-      "last-seen": 1796652000000
+      "last-seen": 1796652000000,
+      "uuid": "79df5d4e987c48039b04221b6b90cb84",
+      "elytra": 202204,
+      "jumps": 71230,
+      "tool": "diamond_pickaxe",
+      "tool-count": 9594,
+      "mob": "skeleton",
+      "mob-count": 212,
+      "mobs-killed": 1140,
+      "killed-by": "player",
+      "killed-by-count": 63,
+      "move": {
+        "laufen": 71363,
+        "sprinten": 116138,
+        "schwimmen": 9904,
+        "elytra": 202204,
+        "boot": 1826,
+        "reiten": 0,
+        "lore": 330,
+        "klettern": 2101
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "JoControl",
+        "count": 12
+      },
+      "nemesis": {
+        "name": "ButterflyCreeper",
+        "count": 8
+      },
+      "masks-owned": 4,
+      "face-stolen": 2
     },
     "asiandari": {
       "name": "AsianDari",
@@ -573,7 +1069,41 @@
       "fav-block": "netherrack",
       "fav-count": 830,
       "first-joined": 1794154232525,
-      "last-seen": 1795964400000
+      "last-seen": 1795964400000,
+      "uuid": "d06d3ee1784941e2b44c90a51420741a",
+      "elytra": 0,
+      "jumps": 31584,
+      "tool": "diamond_pickaxe",
+      "tool-count": 5465,
+      "mob": "skeleton",
+      "mob-count": 344,
+      "mobs-killed": 757,
+      "killed-by": "player",
+      "killed-by-count": 30,
+      "move": {
+        "laufen": 15818,
+        "sprinten": 34673,
+        "schwimmen": 7538,
+        "elytra": 0,
+        "boot": 22405,
+        "reiten": 3210,
+        "lore": 0,
+        "klettern": 877
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "Wild_AleXXX",
+        "count": 2
+      },
+      "nemesis": {
+        "name": "SilasHDx",
+        "count": 1
+      },
+      "masks-owned": 2,
+      "face-stolen": 2
     },
     "n3xq1": {
       "name": "N3xq1",
@@ -587,7 +1117,33 @@
       "fav-block": "cobblestone",
       "fav-count": 72,
       "first-joined": 1795539504257,
-      "last-seen": 1795626000000
+      "last-seen": 1795626000000,
+      "uuid": "6037403e7a564daaa62c25d9eecdf47b",
+      "elytra": 0,
+      "jumps": 2024,
+      "tool": "stone_pickaxe",
+      "tool-count": 151,
+      "mob": "zombie",
+      "mob-count": 12,
+      "mobs-killed": 51,
+      "killed-by": "skeleton",
+      "killed-by-count": 2,
+      "move": {
+        "laufen": 1555,
+        "sprinten": 2977,
+        "schwimmen": 543,
+        "elytra": 0,
+        "boot": 1201,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "nosh_game": {
       "name": "Nosh_Game",
@@ -601,7 +1157,37 @@
       "fav-block": "netherrack",
       "fav-count": 1836,
       "first-joined": 1794154267471,
-      "last-seen": 1796479200000
+      "last-seen": 1796479200000,
+      "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+      "elytra": 490,
+      "jumps": 27434,
+      "tool": "diamond_pickaxe",
+      "tool-count": 5435,
+      "mob": "zombie",
+      "mob-count": 112,
+      "mobs-killed": 539,
+      "killed-by": "player",
+      "killed-by-count": 4,
+      "move": {
+        "laufen": 25588,
+        "sprinten": 33813,
+        "schwimmen": 3267,
+        "elytra": 490,
+        "boot": 20000,
+        "reiten": 2,
+        "lore": 0,
+        "klettern": 1003
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "victim": {
+        "name": "Wild_AleXXX",
+        "count": 3
+      },
+      "masks-owned": 2,
+      "face-stolen": 2
     },
     "mcaffe13": {
       "name": "McAffe13",
@@ -615,7 +1201,37 @@
       "fav-block": "netherrack",
       "fav-count": 726,
       "first-joined": 1794154196852,
-      "last-seen": 1795971600000
+      "last-seen": 1795971600000,
+      "uuid": "ca82c64011854c4f850bf90050a47684",
+      "elytra": 0,
+      "jumps": 11311,
+      "tool": "diamond_pickaxe",
+      "tool-count": 6928,
+      "mob": "skeleton",
+      "mob-count": 22,
+      "mobs-killed": 114,
+      "killed-by": "player",
+      "killed-by-count": 36,
+      "move": {
+        "laufen": 20058,
+        "sprinten": 21344,
+        "schwimmen": 2170,
+        "elytra": 0,
+        "boot": 6189,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 875
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "nemesis": {
+        "name": "fotocast_mc",
+        "count": 1
+      },
+      "masks-owned": 1,
+      "face-stolen": 2
     },
     "eincreeperkopf": {
       "name": "EinCreeperkopf",
@@ -629,7 +1245,33 @@
       "fav-block": "oak_log",
       "fav-count": 757,
       "first-joined": 1794315802323,
-      "last-seen": 1796569200000
+      "last-seen": 1796569200000,
+      "uuid": "accef0c3e39d4cec83278a569e112f7a",
+      "elytra": 0,
+      "jumps": 6828,
+      "tool": "diamond_pickaxe",
+      "tool-count": 4104,
+      "mob": "sheep",
+      "mob-count": 42,
+      "mobs-killed": 211,
+      "killed-by": "iron_golem",
+      "killed-by-count": 9,
+      "move": {
+        "laufen": 19637,
+        "sprinten": 18972,
+        "schwimmen": 2342,
+        "elytra": 0,
+        "boot": 22678,
+        "reiten": 0,
+        "lore": 17,
+        "klettern": 4872
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 1
     },
     "nicocreate": {
       "name": "NicoCreate",
@@ -643,7 +1285,33 @@
       "fav-block": "spruce_leaves",
       "fav-count": 62,
       "first-joined": 1791475618745,
-      "last-seen": 1795276800000
+      "last-seen": 1795276800000,
+      "uuid": "356e55ffad1f4d1ca949045a17319de2",
+      "elytra": 0,
+      "jumps": 3186,
+      "tool": "totem_of_undying",
+      "tool-count": 459,
+      "mob": "cow",
+      "mob-count": 9,
+      "mobs-killed": 32,
+      "killed-by": "player",
+      "killed-by-count": 32,
+      "move": {
+        "laufen": 4037,
+        "sprinten": 2881,
+        "schwimmen": 861,
+        "elytra": 0,
+        "boot": 3167,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 9
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "zero_152": {
       "name": "Zero_152",
@@ -657,7 +1325,31 @@
       "fav-block": "jungle_planks",
       "fav-count": 117,
       "first-joined": 1795275271020,
-      "last-seen": 1795276800000
+      "last-seen": 1795276800000,
+      "uuid": "6ceaaaac070d423b8d5b01a22e446bb8",
+      "elytra": 0,
+      "jumps": 752,
+      "tool": "shears",
+      "tool-count": 238,
+      "mob": "sheep",
+      "mob-count": 8,
+      "mobs-killed": 17,
+      "move": {
+        "laufen": 1233,
+        "sprinten": 848,
+        "schwimmen": 446,
+        "elytra": 0,
+        "boot": 312,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 172
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "ramonpvp": {
       "name": "RamonPvP",
@@ -669,11 +1361,32 @@
       "placed": 0,
       "diamonds": 0,
       "first-joined": 1794165109749,
-      "last-seen": 1795788000000
+      "last-seen": 1795788000000,
+      "uuid": "03400e9dbffc413c9a8b1bc5b9018483",
+      "elytra": 0,
+      "jumps": 76,
+      "mobs-killed": 0,
+      "move": {
+        "laufen": 10,
+        "sprinten": 76,
+        "schwimmen": 0,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "death-causes": {},
+      "masks-owned": 0,
+      "face-stolen": 0
     }
   },
   "weekly": {
-    "week-start": 1796598000000
+    "week-start": 1796598000000,
+    "winners": {}
   },
   "masks": {
     "captured": 39,

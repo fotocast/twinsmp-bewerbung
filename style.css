@@ -426,3 +426,21 @@ input.invalid, select.invalid, textarea.invalid, .chips.invalid { border-color: 
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } html { scroll-behavior: auto; } }
 
 .lb-name .lb-badges { display: block; font-size: .75rem; letter-spacing: 1px; line-height: 1.3; opacity: .9; white-space: normal; }
+
+.badge-all-title { margin: 8px 0 4px; }
+.badge-all-sub { margin: 0 0 18px; }
+.badge-all { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-bottom: 32px; }
+.badge-card { padding: 14px 16px; }
+.badge-card.none { opacity: .6; }
+.badge-head { display: flex; align-items: flex-start; gap: 12px; }
+.badge-head h3 { margin: 0 0 2px; font-size: 1rem; }
+.badge-head p { margin: 0; font-size: .82rem; opacity: .8; }
+.badge-icon { font-size: 1.8rem; line-height: 1; }
+.badge-card.none .badge-icon { filter: grayscale(1); }
+.badge-num { margin-left: auto; white-space: nowrap; font-size: .8rem; font-weight: 700; color: var(--gold, #f3c851); }
+.badge-who { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.badge-player { appearance: none; -webkit-appearance: none; display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px 3px 3px;
+  border: 1px solid rgba(255,255,255,.12); border-radius: 6px; background: rgba(255,255,255,.05); color: inherit; font: inherit; font-size: .82rem; cursor: pointer; }
+.badge-player:hover { background: rgba(255,255,255,.12); }
+.badge-player img { image-rendering: pixelated; border-radius: 3px; }
+.badge-nobody { margin: 10px 0 0; font-size: .82rem; opacity: .8; }

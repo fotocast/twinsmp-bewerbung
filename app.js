@@ -853,6 +853,23 @@ async function loadLeaderboard() {
   grid.prepend(h("article", { class: "card lb-card" },
     h("h2", {}, h("span", { class: "lb-icon", "aria-hidden": "true" }, "🏅"), "Meiste Abzeichen"),
     ranked.length ? list : h("p", { class: "lb-empty" }, "Noch keine Daten.")));
+  // Alle Abzeichen mit ihren Besitzern: haeufigste zuerst
+  const owners = new Map();
+  for (const p of profs) for (const b of badgesFor(p, data)) {
+    if (!owners.has(b.name)) owners.set(b.name, { b, who: [] });
+    if (b.ok) owners.get(b.name).who.push(p);
+  }
+  const all = [...owners.values()].sort((a, b) => (b.who.length - a.who.length) || a.b.name.localeCompare(b.b.name, "de"));
+  $("#badge-all").replaceChildren(...all.map(({ b, who }) => h("article", { class: `card badge-card${who.length ? "" : " none"}` },
+    h("div", { class: "badge-head" },
+      h("span", { class: "badge-icon", "aria-hidden": "true" }, b.icon),
+      h("div", {}, h("h3", {}, b.name), h("p", {}, b.req)),
+      h("span", { class: "badge-num" }, who.length === 1 ? "1 Spieler" : `${who.length} Spieler`)),
+    who.length
+      ? h("div", { class: "badge-who" }, who.sort((x, y) => x.name.localeCompare(y.name, "de", { sensitivity: "base" })).map((p) =>
+          h("span", { class: "badge-player", "data-player": p.name, title: `Profil von ${p.name}` },
+            h("img", { src: head(p, 24), alt: "", width: 24, height: 24, loading: "lazy" }), p.name)))
+      : h("p", { class: "badge-nobody" }, "Noch hat es niemand – sei der Erste!"))));
 }
 
 /** Startseite: Spieler insgesamt (Team + Creator + Spieler, ohne Doppelte) und wer gerade online ist. */

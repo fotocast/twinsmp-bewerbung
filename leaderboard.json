@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:22:51.485939Z",
+ "updated": "2026-12-08T10:34:06.244019+00:00",
  "boards": {
   "walk": [
    {
@@ -262,5 +262,281 @@
    }
   ],
   "placed": []
+ },
+ "totals": {
+  "walk": 1596959,
+  "elytra": 1022399,
+  "playtime": 1976377,
+  "kills": 773,
+  "deaths": 6332,
+  "mined": 228566,
+  "placed": 0,
+  "diamonds": 1732,
+  "jumps": 548050,
+  "players": 25
+ },
+ "profiles": {
+  "troadd": {
+   "name": "Troadd",
+   "playtime": 1299,
+   "walk": 645,
+   "kills": 0,
+   "deaths": 6,
+   "mined": 5,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "dr_joshi": {
+   "name": "Dr_Joshi",
+   "playtime": 13577,
+   "walk": 6833,
+   "kills": 84,
+   "deaths": 184,
+   "mined": 34,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "silashdx": {
+   "name": "SilasHDx",
+   "playtime": 183405,
+   "walk": 161265,
+   "kills": 24,
+   "deaths": 34,
+   "mined": 29701,
+   "placed": 0,
+   "diamonds": 386
+  },
+  "wild_alexxx": {
+   "name": "Wild_AleXXX",
+   "playtime": 68967,
+   "walk": 69902,
+   "kills": 13,
+   "deaths": 31,
+   "mined": 6735,
+   "placed": 0,
+   "diamonds": 95
+  },
+  "yondragon_yt": {
+   "name": "YonDragon_YT",
+   "playtime": 236352,
+   "walk": 123215,
+   "kills": 8,
+   "deaths": 4,
+   "mined": 13464,
+   "placed": 0,
+   "diamonds": 15
+  },
+  "fotocast_mc": {
+   "name": "Fotocast_MC",
+   "playtime": 235507,
+   "walk": 163362,
+   "kills": 283,
+   "deaths": 3999,
+   "mined": 10748,
+   "placed": 0,
+   "diamonds": 83
+  },
+  "dangerlouigi": {
+   "name": "DangerLouigi",
+   "playtime": 7829,
+   "walk": 135,
+   "kills": 0,
+   "deaths": 2,
+   "mined": 0,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "lqzu": {
+   "name": "Lqzu",
+   "playtime": 64,
+   "walk": 35,
+   "kills": 0,
+   "deaths": 1,
+   "mined": 0,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "ducksk8": {
+   "name": "DuckSk8",
+   "playtime": 8116,
+   "walk": 5868,
+   "kills": 0,
+   "deaths": 5,
+   "mined": 1054,
+   "placed": 0,
+   "diamonds": 25
+  },
+  "butterflycreeper": {
+   "name": "ButterflyCreeper",
+   "playtime": 196405,
+   "walk": 160026,
+   "kills": 124,
+   "deaths": 118,
+   "mined": 26456,
+   "placed": 0,
+   "diamonds": 171
+  },
+  "troad13": {
+   "name": "Troad13",
+   "playtime": 24051,
+   "walk": 19709,
+   "kills": 5,
+   "deaths": 30,
+   "mined": 1927,
+   "placed": 0,
+   "diamonds": 58
+  },
+  "jonah893": {
+   "name": "Jonah893",
+   "playtime": 27014,
+   "walk": 26355,
+   "kills": 0,
+   "deaths": 0,
+   "mined": 9094,
+   "placed": 0,
+   "diamonds": 70
+  },
+  "referesxp": {
+   "name": "ReferesXP",
+   "playtime": 249155,
+   "walk": 201023,
+   "kills": 39,
+   "deaths": 67,
+   "mined": 29299,
+   "placed": 0,
+   "diamonds": 187
+  },
+  "itsfoox": {
+   "name": "ItsFoox",
+   "playtime": 185,
+   "walk": 103,
+   "kills": 0,
+   "deaths": 0,
+   "mined": 1,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "lolxxx11": {
+   "name": "LOLXXX11",
+   "playtime": 58238,
+   "walk": 61233,
+   "kills": 1,
+   "deaths": 32,
+   "mined": 9104,
+   "placed": 0,
+   "diamonds": 119
+  },
+  "jocontrol": {
+   "name": "JoControl",
+   "playtime": 211629,
+   "walk": 206225,
+   "kills": 100,
+   "deaths": 287,
+   "mined": 31833,
+   "placed": 0,
+   "diamonds": 149
+  },
+  "jcrafter077": {
+   "name": "JCrafter077",
+   "playtime": 182925,
+   "walk": 187501,
+   "kills": 65,
+   "deaths": 1357,
+   "mined": 17844,
+   "placed": 0,
+   "diamonds": 170
+  },
+  "asiandari": {
+   "name": "AsianDari",
+   "playtime": 57876,
+   "walk": 50491,
+   "kills": 9,
+   "deaths": 43,
+   "mined": 8358,
+   "placed": 0,
+   "diamonds": 65
+  },
+  "n3xq1": {
+   "name": "N3xq1",
+   "playtime": 4444,
+   "walk": 4532,
+   "kills": 0,
+   "deaths": 7,
+   "mined": 472,
+   "placed": 0,
+   "diamonds": 1
+  },
+  "nosh_game": {
+   "name": "Nosh_Game",
+   "playtime": 75424,
+   "walk": 59402,
+   "kills": 8,
+   "deaths": 12,
+   "mined": 14449,
+   "placed": 0,
+   "diamonds": 128
+  },
+  "mcaffe13": {
+   "name": "McAffe13",
+   "playtime": 59594,
+   "walk": 41402,
+   "kills": 7,
+   "deaths": 59,
+   "mined": 8725,
+   "placed": 0,
+   "diamonds": 5
+  },
+  "eincreeperkopf": {
+   "name": "EinCreeperkopf",
+   "playtime": 56471,
+   "walk": 38610,
+   "kills": 0,
+   "deaths": 12,
+   "mined": 8609,
+   "placed": 0,
+   "diamonds": 5
+  },
+  "nicocreate": {
+   "name": "NicoCreate",
+   "playtime": 14465,
+   "walk": 6919,
+   "kills": 3,
+   "deaths": 41,
+   "mined": 171,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "zero_152": {
+   "name": "Zero_152",
+   "playtime": 3267,
+   "walk": 2081,
+   "kills": 0,
+   "deaths": 1,
+   "mined": 481,
+   "placed": 0,
+   "diamonds": 0
+  },
+  "ramonpvp": {
+   "name": "RamonPvP",
+   "playtime": 118,
+   "walk": 87,
+   "kills": 0,
+   "deaths": 0,
+   "mined": 2,
+   "placed": 0,
+   "diamonds": 0
+  }
+ },
+ "weekly": {},
+ "masks": {
+  "captured": 39,
+  "worn-hours": 2.6287511111111113,
+  "top-face": "fotocast_mc",
+  "top-face-count": 5,
+  "masked-kills": 10,
+  "reveals": 5
+ },
+ "season": {
+  "next-text": "Season 2 startet in einigen Wochen"
  }
 }

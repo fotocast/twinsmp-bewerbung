@@ -307,6 +307,7 @@ async function main() {
     if (!DISCORD) setupAdmin();
   }
   setupChat();
+  setupProfiles();
   loadStats();
   window.addEventListener("hashchange", route);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) route(); });
@@ -339,11 +340,12 @@ function route() {
     history.replaceState(null, "", "#chat");
     return route();
   }
-  let view = ["start", "team", "creator", "spieler", "bestenliste", "bewerben", "chat", "admin", "danke", "impressum"].includes(hash) ? hash : "start";
+  let view = ["start", "team", "creator", "spieler", "bestenliste", "galerie", "bewerben", "chat", "admin", "danke", "impressum"].includes(hash) ? hash : "start";
   if (DISCORD && (view === "chat" || view === "admin")) view = "start";
   showView(view);
   if (view === "impressum") fillImpressum();
   if (view === "bestenliste") loadLeaderboard();
+  if (view === "galerie") loadGallery();
   if (view === "chat") openChat();
   if (view === "admin") openAdmin();
   window.scrollTo({ top: 0 });
@@ -368,6 +370,199 @@ function socialUrl(platform, raw) {
 
 const CREATOR_LINK = /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be|twitch\.tv)\/\S+$/i;
 
+// ----------------------------------------------------------------------- Daten vom Server-Plugin
+
+/** Wie replaceChildren, laesst aber null/false weg. */
+const fill = (el, ...kids) => el.replaceChildren(...kids.flat().filter((c) => c != null && c !== false));
+let siteData = null;
+async function getSiteData() {
+  if (siteData) return siteData;
+  try {
+    const res = await fetch(`leaderboard.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) siteData = await res.json();
+  } catch { /* offline */ }
+  return siteData || {};
+}
+let creatorList = [];
+const head = (p, size) => `https://mc-heads.net/avatar/${encodeURIComponent(/^[0-9a-f]{32}$/i.test(p?.uuid || "") ? p.uuid : p?.name || "MHF_Steve")}/${size}`;
+const hours = (s) => Math.round(s / 3600);
+const prettyBlock = (id) => String(id || "").replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+
+/** Startseite: wer gerade live ist (live.json legt das Plugin bei jeder Aenderung ab). */
+async function loadLive() {
+  const box = $("#live-banner");
+  let list = [];
+  try {
+    const res = await fetch(`live.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) list = (await res.json()).live || [];
+  } catch { /* offline */ }
+  list = list.filter((l) => /^https:\/\/(www\.)?(twitch\.tv|youtube\.com)\//i.test(l.url || ""));
+  box.replaceChildren(...list.map((l) => h("a", { class: "live-pill", href: l.url, target: "_blank", rel: "noopener noreferrer" },
+    h("b", {}, "LIVE"),
+    l.mc ? h("img", { src: head({ name: l.mc }, 24), alt: "" }) : null,
+    h("span", {}, `${l.name || l.mc} auf ${/twitch/i.test(l.platform) ? "Twitch" : "YouTube"}${l.title ? ": " + l.title : ""}`))));
+  box.hidden = !list.length;
+}
+
+/** Startseite: Season-Countdown, Spieler der Woche, Masken-Statistik, Server in Zahlen. */
+async function loadFun() {
+  const d = await getSiteData();
+  // Countdown
+  const cd = $("#season-countdown");
+  const s = d.season || {};
+  clearInterval(loadFun.timer);
+  if (s.start && s.start > Date.now()) {
+    const units = h("div", { class: "cd-units" });
+    const tick = () => {
+      let r = Math.max(0, Math.floor((s.start - Date.now()) / 1000));
+      const parts = [[Math.floor(r / 86400), "Tage"], [Math.floor((r % 86400) / 3600), "Std."], [Math.floor((r % 3600) / 60), "Min."], [r % 60, "Sek."]];
+      units.replaceChildren(...parts.map(([v, l]) => h("div", {}, h("strong", {}, String(v).padStart(2, "0")), h("span", {}, l))));
+    };
+    tick();
+    loadFun.timer = setInterval(tick, 1000);
+    fill(cd, h("h3", {}, `⏳ ${s.name || "Nächste Season"}`), units,
+      h("p", {}, `Start: ${new Intl.DateTimeFormat("de-DE", { dateStyle: "full", timeStyle: "short" }).format(new Date(s.start))} Uhr`));
+    cd.hidden = false;
+  } else if (s["next-text"]) {
+    cd.replaceChildren(h("h3", {}, "⏳ Season 2"), h("p", {}, s["next-text"]));
+    cd.hidden = false;
+  }
+  // Spieler der Woche
+  const w = d.weekly || {};
+  const wc = $("#week-card");
+  const winner = w.last || w.current;
+  if (winner) {
+    fill(wc, 
+      h("h2", {}, "👑 Spieler der Woche"),
+      h("div", { class: "week-row", "data-player": winner.name },
+        h("img", { src: head(winner, 64), alt: "" }),
+        h("div", {}, h("strong", {}, winner.name),
+          h("span", { class: "muted" }, `${hours(winner.value)} Std. gespielt${winner.kills ? `, ${winner.kills} Kills` : ""}${w.last ? " (letzte Woche)" : " (diese Woche bisher)"}`))),
+      w.last && w.current ? h("p", {}, `Diese Woche führt gerade ${w.current.name} mit ${hours(w.current.value)} Std.`) : null);
+    wc.hidden = false;
+  }
+  // Masken
+  const m = d.masks;
+  const mc = $("#mask-card");
+  if (m && (m.captured || m["masked-kills"])) {
+    const cell = (v, l) => h("div", {}, h("strong", {}, v), h("span", {}, l));
+    fill(mc, h("h2", {}, "🎭 Masken"),
+      h("div", { class: "mask-stats" },
+        cell(fmtNum(m.captured || 0), "Masken erbeutet"),
+        cell(`${fmtNum(Math.round(m["worn-hours"] || 0))} Std.`, "mit fremdem Gesicht unterwegs"),
+        cell(fmtNum(m["masked-kills"] || 0), "Kills unter Maske"),
+        cell(fmtNum(m.reveals || 0), "Maskierte entlarvt")),
+      m["top-face"] ? h("p", {}, `Das beliebteste Gesicht: ${m["top-face"]} (${m["top-face-count"]}× als Maske erbeutet)`) : null);
+    mc.hidden = false;
+  }
+  $("#fun").hidden = wc.hidden && mc.hidden;
+  // Server in Zahlen
+  const t = d.totals;
+  const tg = $("#totals");
+  if (t) {
+    const km = Math.round((t.walk || 0) / 1000);
+    const trips = [[9000, "einmal um die halbe Erde"], [3000, "von Berlin nach Moskau und zurück"], [1600, "von Berlin nach Moskau"], [600, "von Berlin nach München"], [100, "von Berlin nach Potsdam und zurück"]];
+    const trip = trips.find(([d]) => km >= d);
+    const cell = (v, l, extra) => h("div", {}, h("strong", {}, v), h("span", {}, l), extra ? h("em", {}, extra) : null);
+    fill(tg, 
+      cell(`${fmtNum(km)} km`, "zusammen gelaufen", trip ? `so weit wie ${trip[1]}` : null),
+      cell(`${fmtNum(Math.round((t.elytra || 0) / 1000))} km`, "mit der Elytra geflogen"),
+      cell(`${fmtNum(hours(t.playtime || 0))} Std.`, "zusammen gespielt", `das sind ${fmtNum(Math.round((t.playtime || 0) / 86400))} Tage`),
+      cell(fmtNum(t.kills || 0), "Spieler besiegt"),
+      cell(fmtNum(t.deaths || 0), "Tode"),
+      cell(fmtNum(t.diamonds || 0), "Diamanten abgebaut"),
+      cell(fmtNum(t.mined || 0), "Blöcke abgebaut"),
+      cell(fmtNum(t.placed || 0), "Blöcke gesetzt"),
+      cell(fmtNum(t.jumps || 0), "Sprünge"));
+    $("#totals-head").hidden = false;
+  }
+}
+
+// ----------------------------------------------------------------------- Spieler-Profil
+
+async function openProfile(name) {
+  const d = await getSiteData();
+  const p = d.profiles?.[name.toLowerCase()];
+  const dlg = $("#profile");
+  const badges = [];
+  if ($$(".team-grid .member h3").some((x) => x.textContent.toLowerCase() === name.toLowerCase())) badges.push("Team");
+  const creator = creatorList.find((c) => c.name.toLowerCase() === name.toLowerCase());
+  if (creator) badges.push("Creator");
+  if (!badges.length) badges.push("Spieler");
+  const links = creator ? ((Array.isArray(creator.links) && creator.links.length ? creator.links : [{ link: creator.link }])
+    .filter((l) => CREATOR_LINK.test(l.link || ""))) : [];
+  const id = p ? null : name;
+  const uuidFromBoards = Object.values(d.boards || {}).flat().find((r) => r.name?.toLowerCase() === name.toLowerCase())?.uuid;
+  const bodyId = uuidFromBoards || creator?.uuid || id || name;
+  const stat = (l, v) => h("div", {}, h("dt", {}, l), h("dd", {}, v));
+  const date = (ms) => new Intl.DateTimeFormat("de-DE", { dateStyle: "long" }).format(new Date(ms));
+  fill($("#profile-body"), 
+    h("div", { class: "profile-head" },
+      h("img", { src: `https://mc-heads.net/body/${encodeURIComponent(bodyId)}/96`, alt: `Skin von ${name}` }),
+      h("div", {}, h("h2", { id: "profile-name" }, p?.name || name), h("div", { class: "profile-badges" }, badges.map((b) => h("span", {}, b))))),
+    p ? h("dl", { class: "profile-stats" },
+      stat("Spielzeit", `${fmtNum(hours(p.playtime))} Std.`),
+      stat("Gelaufen", `${fmtNum(Math.round(p.walk / 100) / 10)} km`),
+      stat("Kills", fmtNum(p.kills)),
+      stat("Tode", fmtNum(p.deaths)),
+      stat("Blöcke abgebaut", fmtNum(p.mined)),
+      stat("Blöcke gesetzt", fmtNum(p.placed)),
+      stat("Diamanten", fmtNum(p.diamonds)),
+      stat("Lieblingsblock", p["fav-block"] ? `${prettyBlock(p["fav-block"])} (${fmtNum(p["fav-count"])}×)` : "–"))
+      : h("p", { class: "profile-meta" }, "Für diesen Spieler gibt es noch keine Statistik."),
+    p?.["first-joined"] ? h("p", { class: "profile-meta" }, `Dabei seit ${date(p["first-joined"])}`
+      + (p["last-seen"] ? ` · zuletzt online am ${date(p["last-seen"])}` : "")) : null,
+    links.length ? h("div", { class: "profile-links" }, links.map((l) => {
+      const tw = /twitch\.tv/i.test(l.link);
+      return h("a", { class: `btn btn-small btn-${tw ? "twitch" : "youtube"}`, href: l.link, target: "_blank", rel: "noopener noreferrer" }, tw ? "Twitch" : "YouTube");
+    })) : null);
+  if (!dlg.open) dlg.showModal();
+}
+
+function setupProfiles() {
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("a, button")) return;
+    const el = e.target.closest("[data-player], .team-grid .member");
+    if (!el) return;
+    const name = el.dataset.player || el.querySelector("h3")?.textContent;
+    if (name) openProfile(name.trim());
+  });
+  for (const [btn, dlg] of [["#profile-close", "#profile"], ["#lightbox-close", "#lightbox"]]) {
+    $(btn).addEventListener("click", () => $(dlg).close());
+    $(dlg).addEventListener("click", (e) => { if (e.target === $(dlg)) $(dlg).close(); });
+  }
+}
+
+// ----------------------------------------------------------------------- Galerie
+
+async function loadGallery() {
+  const grid = $("#gallery-grid");
+  let list = [];
+  try {
+    const res = await fetch(`galerie.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) list = (await res.json()).images || [];
+  } catch { /* offline */ }
+  list = list.filter((x) => /^assets\/galerie\/[\w.-]+\.jpg$/.test(x.src || ""));
+  if (!list.length) {
+    grid.replaceChildren(h("div", { class: "card creator-empty" }, h("p", {}, "Noch keine Bilder. Poste den ersten Screenshot im Discord-Kanal #galerie!")));
+    return;
+  }
+  grid.replaceChildren(...list.map((x) => {
+    const when = x.time ? new Intl.DateTimeFormat("de-DE", { dateStyle: "medium" }).format(new Date(x.time)) : "";
+    const btn = h("button", { type: "button", class: "gallery-item" },
+      h("figure", { style: "margin:0" },
+        h("img", { src: x.src, alt: x.caption || `Screenshot von ${x.author}`, loading: "lazy" }),
+        h("figcaption", {}, h("b", {}, x.author || ""), when ? ` · ${when}` : "", x.caption ? h("div", {}, x.caption) : null)));
+    btn.addEventListener("click", () => {
+      $("#lightbox-img").src = x.src;
+      $("#lightbox-img").alt = x.caption || "";
+      $("#lightbox-cap").textContent = [x.author, x.caption].filter(Boolean).join(": ");
+      $("#lightbox").showModal();
+    });
+    return btn;
+  }));
+}
+
 // ----------------------------------------------------------------------- Bestenliste
 
 const fmtNum = (n) => new Intl.NumberFormat("de-DE").format(n);
@@ -383,11 +578,8 @@ const LB_BOARDS = [
 /** leaderboard.json legt das Server-Plugin alle 30 Minuten ins Repo. */
 async function loadLeaderboard() {
   const grid = $("#lb-grid");
-  let data = null;
-  try {
-    const res = await fetch(`leaderboard.json?t=${Date.now()}`, { cache: "no-store" });
-    if (res.ok) data = await res.json();
-  } catch { /* offline */ }
+  siteData = null;
+  const data = await getSiteData();
   grid.replaceChildren();
   const boards = data?.boards || {};
   $("#lb-updated").textContent = data?.updated ? `Stand: ${fmtTime(data.updated)} Uhr` : "";
@@ -395,7 +587,7 @@ async function loadLeaderboard() {
     const rows = (Array.isArray(boards[key]) ? boards[key] : []).filter((r) => r && /^[A-Za-z0-9_]{3,16}$/.test(r.name || ""));
     const list = h("ol", { class: "lb-list" }, rows.map((r, i) => {
       const id = /^[0-9a-f]{32}$/i.test(r.uuid || "") ? r.uuid : r.name;
-      return h("li", {},
+      return h("li", { "data-player": r.name },
         h("span", { class: "lb-rank" }, String(i + 1)),
         h("img", { src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/32`, alt: "", width: 32, height: 32, loading: "lazy" }),
         h("span", { class: "lb-name" }, r.name),
@@ -415,6 +607,9 @@ async function loadStats() {
   $("#stat-total").textContent = String(names.size);
   updateOnline();
   setInterval(updateOnline, 60_000);
+  loadLive();
+  setInterval(loadLive, 120_000);
+  loadFun();
 }
 
 /** Echte Spieler online (Bots zaehlen beim Server-Ping nicht mit). Quelle: mcstatus.io, aktualisiert jede Minute. */
@@ -452,7 +647,7 @@ async function loadPlayers() {
   }
   for (const p of list) {
     const id = /^[0-9a-f]{32}$/i.test(p.uuid || "") ? p.uuid : p.name;
-    grid.append(h("article", { class: "card member player" },
+    grid.append(h("article", { class: "card member player", "data-player": p.name },
       h("img", { class: "avatar", src: `https://mc-heads.net/avatar/${encodeURIComponent(id)}/96`, alt: `Minecraft-Kopf von ${p.name}`, width: 96, height: 96, loading: "lazy" }),
       h("h3", {}, p.name)));
   }
@@ -487,7 +682,7 @@ async function loadCreators() {
       // Zuerst der eigene, aktuelle Kopf aus assets/team (Team-Mitglieder), sonst mc-heads.net
       const img = h("img", { class: "avatar", src: `assets/team/${c.name.toLowerCase()}.png?v=2`, alt: `Minecraft-Kopf von ${c.name}`, width: 128, height: 128, loading: "lazy" });
       img.addEventListener("error", () => { img.src = `https://mc-heads.net/avatar/${encodeURIComponent(id)}/128`; }, { once: true });
-      grid.append(h("article", { class: "card member creator" },
+      grid.append(h("article", { class: "card member creator", "data-player": c.name },
         img,
         h("h3", {}, c.name),
         h("div", { class: "creator-links" }, links.map((l) => h("a", {
@@ -496,6 +691,7 @@ async function loadCreators() {
         }, l.twitch ? "Twitch" : "YouTube")))));
     }
   }
+  creatorList = list;
   return list.map((c) => c.name);
 }
 

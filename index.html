@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
   <div class="demo-banner" id="demo-banner" hidden>Demo-Modus – noch nicht mit Supabase verbunden. Daten bleiben nur in diesem Browser. Admin-Passwort: <b>demo</b></div>
@@ -25,6 +25,7 @@
       <a href="#creator" data-nav="creator">Creator</a>
       <a href="#spieler" data-nav="spieler">Spieler</a>
       <a href="#bestenliste" data-nav="bestenliste">Bestenliste</a>
+      <a href="#galerie" data-nav="galerie">Galerie</a>
       <a href="#bewerben" data-nav="bewerben">Bewerben</a>
       <a href="#impressum" data-nav="impressum">Impressum</a>
       <a href="#chat" data-nav="chat" id="nav-chat" hidden>Meine Bewerbung</a>
@@ -35,12 +36,14 @@
     <!-- ================================================= Start -->
     <section class="view" data-view="start">
       <div class="hero">
+        <div class="live-banner" id="live-banner" hidden></div>
         <img class="hero-logo" src="assets/logo.png" alt="Twin SMP" width="448" height="254">
         <p class="hero-claim">Der Minecraft-Server, auf dem du nie weißt, <em>wer wirklich vor dir steht.</em></p>
         <div class="server-stats" aria-live="polite">
           <a class="stat card" href="#spieler"><strong id="stat-total">–</strong><span>Spieler insgesamt</span></a>
           <div class="stat card"><strong><i class="dot" id="stat-dot" aria-hidden="true"></i><span id="stat-online">–</span></strong><span id="stat-online-label">gerade online</span></div>
         </div>
+        <div class="season-countdown card" id="season-countdown" hidden></div>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#bewerben">Jetzt bewerben</a>
           <a class="btn btn-ghost" href="#chat" id="hero-chat" hidden>Zu meiner Bewerbung</a>
@@ -94,6 +97,15 @@
             <span class="role role-admin">Team</span>
           </article>
         </div>
+      <div class="fun-grid" id="fun" hidden>
+        <article class="card fun-card week-card" id="week-card" hidden></article>
+        <article class="card fun-card mask-card" id="mask-card" hidden></article>
+      </div>
+      <div class="section-head" id="totals-head" hidden>
+        <h2>Der Server in Zahlen</h2>
+        <a href="#bestenliste">Zur Bestenliste →</a>
+      </div>
+      <div class="totals-grid" id="totals"></div>
       <div class="section-head">
         <h2>Unsere Creator</h2>
         <a href="#creator">Alle ansehen →</a>
@@ -173,6 +185,15 @@
         <p>Wer läuft am weitesten, wer kämpft am meisten? <span class="muted" id="lb-updated"></span></p>
       </div>
       <div class="lb-grid" id="lb-grid"></div>
+    </section>
+
+    <!-- ================================================= Galerie -->
+    <section class="view" data-view="galerie" hidden>
+      <div class="team-intro">
+        <h1>Galerie</h1>
+        <p>Screenshots vom Twin SMP. Eigene Bilder einfach im Discord-Kanal <b>#galerie</b> posten.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid"></div>
     </section>
 
     <!-- ================================================= Bewerbung -->
@@ -424,7 +445,17 @@
   </footer>
 
   <div class="toast" id="toast" role="status" hidden></div>
-  <script src="config.js?v=20"></script>
-  <script type="module" src="app.js?v=20"></script>
+  <dialog class="profile card" id="profile" aria-labelledby="profile-name">
+    <button type="button" class="profile-close" id="profile-close" aria-label="Schließen">✕</button>
+    <div id="profile-body"></div>
+  </dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Bild">
+    <button type="button" class="profile-close" id="lightbox-close" aria-label="Schließen">✕</button>
+    <img id="lightbox-img" alt="">
+    <p id="lightbox-cap"></p>
+  </dialog>
+
+  <script src="config.js?v=21"></script>
+  <script type="module" src="app.js?v=21"></script>
 </body>
 </html>

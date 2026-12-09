@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:38:35.626467Z",
+  "updated": "2026-12-09T17:08:35.765177Z",
   "boards": {
     "walk": [
       {
@@ -253,7 +253,7 @@
       {
         "name": "Jonah893",
         "uuid": "5808f15c18264dadb11df7ca9fd5f399",
-        "value": 9112
+        "value": 9128
       },
       {
         "name": "LOLXXX11",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1638212,
+    "walk": 1638401,
     "elytra": 1132986,
-    "playtime": 2033066,
-    "kills": 262,
+    "playtime": 2033435,
+    "kills": 266,
     "deaths": 408,
-    "mined": 230930,
-    "placed": 113987,
+    "mined": 230946,
+    "placed": 113996,
     "diamonds": 1739,
-    "jumps": 565058
+    "jumps": 565187
   },
   "profiles": {
     "troadd": {
@@ -910,33 +910,33 @@
     },
     "jonah893": {
       "name": "Jonah893",
-      "playtime": 27782,
-      "walk": 27073,
-      "kills": 0,
+      "playtime": 28151,
+      "walk": 27262,
+      "kills": 4,
       "deaths": 0,
-      "mined": 9112,
-      "placed": 1318,
+      "mined": 9128,
+      "placed": 1327,
       "diamonds": 70,
       "fav-block": "netherrack",
       "fav-count": 638,
       "first-joined": 1796241248838,
-      "last-seen": 1796832000000,
+      "last-seen": 1796835600000,
       "uuid": "5808f15c18264dadb11df7ca9fd5f399",
       "elytra": 751,
-      "jumps": 13443,
-      "eaten": 297,
+      "jumps": 13572,
+      "eaten": 305,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 8255,
+      "tool-count": 8264,
       "mob": "husk",
       "mob-count": 52,
-      "mobs-killed": 303,
+      "mobs-killed": 307,
       "move": {
-        "laufen": 8203,
-        "sprinten": 18870,
+        "laufen": 8271,
+        "sprinten": 18990,
         "schwimmen": 2098,
         "elytra": 751,
         "boot": 1115,
@@ -944,14 +944,18 @@
         "lore": 0,
         "klettern": 190
       },
-      "tracked-minutes": 13,
+      "tracked-minutes": 20,
       "night-minutes": 0,
       "activity": {
-        "2026-12-09": 13
+        "2026-12-09": 20
       },
       "online-days": 1,
       "nether": 0,
       "death-causes": {},
+      "victim": {
+        "name": "bot3",
+        "count": 4
+      },
       "masks-owned": 0,
       "face-stolen": 0
     },

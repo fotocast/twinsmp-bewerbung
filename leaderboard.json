@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:38:46.003582Z",
+  "updated": "2026-12-10T13:08:52.710799Z",
   "boards": {
     "walk": [
       {
@@ -253,7 +253,7 @@
       {
         "name": "Jonah893",
         "uuid": "5808f15c18264dadb11df7ca9fd5f399",
-        "value": 9128
+        "value": 9187
       },
       {
         "name": "LOLXXX11",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1641887,
+    "walk": 1642151,
     "elytra": 1139253,
-    "playtime": 2037987,
+    "playtime": 2038243,
     "kills": 266,
     "deaths": 408,
-    "mined": 232841,
-    "placed": 114057,
-    "diamonds": 1739,
-    "jumps": 565795
+    "mined": 232900,
+    "placed": 114063,
+    "diamonds": 1755,
+    "jumps": 565993
   },
   "profiles": {
     "troadd": {
@@ -910,46 +910,47 @@
     },
     "jonah893": {
       "name": "Jonah893",
-      "playtime": 28151,
-      "walk": 27262,
+      "playtime": 28407,
+      "walk": 27526,
       "kills": 4,
       "deaths": 0,
-      "mined": 9128,
-      "placed": 1327,
-      "diamonds": 70,
+      "mined": 9187,
+      "placed": 1333,
+      "diamonds": 86,
       "fav-block": "netherrack",
       "fav-count": 638,
       "first-joined": 1796241248838,
-      "last-seen": 1796835600000,
+      "last-seen": 1796904000000,
       "uuid": "5808f15c18264dadb11df7ca9fd5f399",
       "elytra": 751,
-      "jumps": 13572,
-      "eaten": 305,
+      "jumps": 13770,
+      "eaten": 310,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 8264,
+      "tool-count": 8323,
       "mob": "husk",
       "mob-count": 52,
-      "mobs-killed": 307,
+      "mobs-killed": 318,
       "move": {
-        "laufen": 8271,
-        "sprinten": 18990,
-        "schwimmen": 2098,
+        "laufen": 8375,
+        "sprinten": 19151,
+        "schwimmen": 2114,
         "elytra": 751,
         "boot": 1115,
         "reiten": 0,
         "lore": 0,
         "klettern": 190
       },
-      "tracked-minutes": 20,
+      "tracked-minutes": 24,
       "night-minutes": 0,
       "activity": {
-        "2026-12-09": 20
+        "2026-12-09": 20,
+        "2026-12-10": 4
       },
-      "online-days": 1,
+      "online-days": 2,
       "nether": 0,
       "death-causes": {},
       "victim": {

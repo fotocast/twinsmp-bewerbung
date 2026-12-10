@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:08:57.087409Z",
+  "updated": "2026-12-10T16:38:58.857720Z",
   "boards": {
     "walk": [
       {
@@ -15,7 +15,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 194307
+        "value": 194349
       },
       {
         "name": "ButterflyCreeper",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 264928
+        "value": 265667
       },
       {
         "name": "YonDragon_YT",
@@ -186,7 +186,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 191302
+        "value": 191332
       },
       {
         "name": "SilasHDx",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1642871,
-    "elytra": 1152234,
-    "playtime": 2040242,
+    "walk": 1642913,
+    "elytra": 1152251,
+    "playtime": 2041011,
     "kills": 266,
     "deaths": 408,
     "mined": 232911,
     "placed": 114068,
     "diamonds": 1755,
-    "jumps": 566308
+    "jumps": 566323
   },
   "profiles": {
     "troadd": {
@@ -962,7 +962,7 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 264928,
+      "playtime": 265667,
       "walk": 211562,
       "kills": 37,
       "deaths": 18,
@@ -998,12 +998,12 @@
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 267,
+      "tracked-minutes": 276,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
-        "2026-12-10": 37
+        "2026-12-10": 46
       },
       "online-days": 3,
       "nether": 0,
@@ -1174,8 +1174,8 @@
     },
     "jcrafter077": {
       "name": "JCrafter077",
-      "playtime": 191302,
-      "walk": 194307,
+      "playtime": 191332,
+      "walk": 194349,
       "kills": 46,
       "deaths": 40,
       "mined": 18179,
@@ -1184,10 +1184,10 @@
       "fav-block": "netherrack",
       "fav-count": 3271,
       "first-joined": 1791297207866,
-      "last-seen": 1796824800000,
+      "last-seen": 1796918400000,
       "uuid": "79df5d4e987c48039b04221b6b90cb84",
-      "elytra": 226853,
-      "jumps": 73913,
+      "elytra": 226870,
+      "jumps": 73928,
       "eaten": 2144,
       "bred": 20,
       "fish": 0,
@@ -1201,22 +1201,23 @@
       "killed-by": "player",
       "killed-by-count": 63,
       "move": {
-        "laufen": 74233,
-        "sprinten": 120073,
+        "laufen": 74250,
+        "sprinten": 120098,
         "schwimmen": 10644,
-        "elytra": 226853,
+        "elytra": 226870,
         "boot": 1826,
         "reiten": 0,
         "lore": 330,
         "klettern": 2134
       },
-      "tracked-minutes": 140,
+      "tracked-minutes": 141,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 9,
-        "2026-12-09": 131
+        "2026-12-09": 131,
+        "2026-12-10": 1
       },
-      "online-days": 2,
+      "online-days": 3,
       "nether": 797,
       "death-causes": {
         "cause-fall": 2,
@@ -1626,7 +1627,7 @@
     "current": {
       "name": "ReferesXP",
       "uuid": "c11396429c674aae8c16d36765d2c1de",
-      "value": 15773,
+      "value": 16512,
       "kills": 0
     }
   },

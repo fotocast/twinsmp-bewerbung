@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:48:02.952395Z",
+  "updated": "2026-12-11T19:18:02.913583Z",
   "boards": {
     "walk": [
       {
@@ -442,7 +442,7 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797004800000,
+      "last-seen": 1797015600000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57002,
       "jumps": 53392,
@@ -992,7 +992,7 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1796997600000,
+      "last-seen": 1797015600000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
       "jumps": 65959,

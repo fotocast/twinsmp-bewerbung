@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:47:28.100877Z",
+  "updated": "2026-12-11T14:17:29.112560Z",
   "boards": {
     "walk": [
       {
@@ -85,6 +85,11 @@
         "value": 16
       },
       {
+        "name": "Jonah893",
+        "uuid": "5808f15c18264dadb11df7ca9fd5f399",
+        "value": 10
+      },
+      {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
         "value": 8
@@ -98,11 +103,6 @@
         "name": "Wild_AleXXX",
         "uuid": "da13bae295a549d68cd57d9d0eb96daa",
         "value": 5
-      },
-      {
-        "name": "AsianDari",
-        "uuid": "d06d3ee1784941e2b44c90a51420741a",
-        "value": 4
       }
     ],
     "deaths": [
@@ -253,7 +253,7 @@
       {
         "name": "Jonah893",
         "uuid": "5808f15c18264dadb11df7ca9fd5f399",
-        "value": 9187
+        "value": 9234
       },
       {
         "name": "LOLXXX11",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1643020,
+    "walk": 1645661,
     "elytra": 1152251,
-    "playtime": 2041081,
-    "kills": 266,
-    "deaths": 408,
-    "mined": 232918,
-    "placed": 114070,
-    "diamonds": 1755,
-    "jumps": 566333
+    "playtime": 2042704,
+    "kills": 272,
+    "deaths": 415,
+    "mined": 232965,
+    "placed": 114119,
+    "diamonds": 1771,
+    "jumps": 567103
   },
   "profiles": {
     "troadd": {
@@ -911,52 +911,64 @@
     },
     "jonah893": {
       "name": "Jonah893",
-      "playtime": 28446,
-      "walk": 27532,
-      "kills": 4,
-      "deaths": 0,
-      "mined": 9187,
-      "placed": 1333,
-      "diamonds": 86,
+      "playtime": 30069,
+      "walk": 30173,
+      "kills": 10,
+      "deaths": 7,
+      "mined": 9234,
+      "placed": 1382,
+      "diamonds": 102,
       "fav-block": "netherrack",
       "fav-count": 638,
       "first-joined": 1796241248838,
-      "last-seen": 1796990400000,
+      "last-seen": 1796997600000,
       "uuid": "5808f15c18264dadb11df7ca9fd5f399",
       "elytra": 751,
-      "jumps": 13776,
-      "eaten": 310,
+      "jumps": 14546,
+      "eaten": 337,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 8323,
+      "tool-count": 8328,
       "mob": "husk",
       "mob-count": 52,
-      "mobs-killed": 318,
+      "mobs-killed": 319,
+      "killed-by": "player",
+      "killed-by-count": 4,
       "move": {
-        "laufen": 8377,
-        "sprinten": 19155,
-        "schwimmen": 2114,
+        "laufen": 10059,
+        "sprinten": 20113,
+        "schwimmen": 2133,
         "elytra": 751,
         "boot": 1115,
         "reiten": 0,
         "lore": 0,
-        "klettern": 190
+        "klettern": 214
       },
-      "tracked-minutes": 25,
+      "tracked-minutes": 54,
       "night-minutes": 0,
       "activity": {
         "2026-12-09": 20,
         "2026-12-10": 4,
-        "2026-12-11": 1
+        "2026-12-11": 30
       },
       "online-days": 3,
       "nether": 0,
-      "death-causes": {},
+      "death-causes": {
+        "cause-void": 1,
+        "entity-iron_golem": 1,
+        "entity-creeper": 1,
+        "entity-player": 3,
+        "entity-end_crystal": 1
+      },
       "victim": {
-        "name": "bot3",
+        "name": "der_bofrostman",
+        "count": 6
+      },
+      "nemesis": {
+        "name": "der_bofrostman",
         "count": 4
       },
       "masks-owned": 0,
@@ -1635,7 +1647,7 @@
   },
   "masks": {
     "captured": 43,
-    "worn-hours": 2.6287511111111113,
+    "worn-hours": 2.636955,
     "top-face": "fotocast_mc",
     "top-face-count": 5,
     "masked-kills": 10,

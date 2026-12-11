@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:17:53.428973Z",
+  "updated": "2026-12-11T15:47:54.253809Z",
   "boards": {
     "walk": [
       {
@@ -15,7 +15,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 195940
+        "value": 197673
       },
       {
         "name": "ButterflyCreeper",
@@ -30,12 +30,12 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 162387
+        "value": 163916
       },
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 131842
+        "value": 132978
       },
       {
         "name": "Wild_AleXXX",
@@ -67,7 +67,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 47
+        "value": 55
       },
       {
         "name": "ReferesXP",
@@ -77,7 +77,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 19
+        "value": 30
       },
       {
         "name": "JoControl",
@@ -119,7 +119,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 42
+        "value": 51
       },
       {
         "name": "LOLXXX11",
@@ -166,7 +166,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 249061
+        "value": 250861
       },
       {
         "name": "fotocast_mc",
@@ -186,12 +186,12 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 192455
+        "value": 194286
       },
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 185680
+        "value": 187480
       },
       {
         "name": "Nosh_Game",
@@ -218,7 +218,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 29747
+        "value": 29785
       },
       {
         "name": "ReferesXP",
@@ -233,7 +233,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 18189
+        "value": 18215
       },
       {
         "name": "Nosh_Game",
@@ -243,7 +243,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 13802
+        "value": 13816
       },
       {
         "name": "fotocast_mc",
@@ -270,12 +270,12 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 16340
+        "value": 16370
       },
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 12641
+        "value": 12657
       },
       {
         "name": "ReferesXP",
@@ -295,7 +295,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 5967
+        "value": 5975
       },
       {
         "name": "LOLXXX11",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1651742,
-    "elytra": 1164880,
-    "playtime": 2049524,
-    "kills": 277,
-    "deaths": 417,
-    "mined": 233087,
-    "placed": 114213,
+    "walk": 1656140,
+    "elytra": 1172597,
+    "playtime": 2054955,
+    "kills": 296,
+    "deaths": 427,
+    "mined": 233165,
+    "placed": 114267,
     "diamonds": 1771,
-    "jumps": 568187
+    "jumps": 569556
   },
   "profiles": {
     "troadd": {
@@ -432,70 +432,72 @@
     },
     "silashdx": {
       "name": "SilasHDx",
-      "playtime": 185680,
-      "walk": 162387,
-      "kills": 19,
-      "deaths": 10,
-      "mined": 29747,
-      "placed": 16340,
+      "playtime": 187480,
+      "walk": 163916,
+      "kills": 30,
+      "deaths": 11,
+      "mined": 29785,
+      "placed": 16370,
       "diamonds": 386,
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
       "last-seen": 1797001200000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
-      "elytra": 53042,
-      "jumps": 52769,
-      "eaten": 1371,
+      "elytra": 56523,
+      "jumps": 53246,
+      "eaten": 1400,
       "bred": 4,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "netherite_pickaxe",
-      "tool-count": 10804,
+      "tool-count": 10812,
       "mob": "zombie",
-      "mob-count": 284,
-      "mobs-killed": 1753,
+      "mob-count": 285,
+      "mobs-killed": 1760,
       "killed-by": "player",
-      "killed-by-count": 21,
+      "killed-by-count": 22,
       "move": {
-        "laufen": 78829,
-        "sprinten": 83557,
-        "schwimmen": 104582,
-        "elytra": 53042,
+        "laufen": 79816,
+        "sprinten": 84100,
+        "schwimmen": 105222,
+        "elytra": 56523,
         "boot": 36842,
         "reiten": 1001,
         "lore": 305,
         "klettern": 4197
       },
-      "tracked-minutes": 43,
+      "tracked-minutes": 73,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 3,
-        "2026-12-11": 40
+        "2026-12-11": 70
       },
       "online-days": 2,
       "nether": 0,
-      "death-causes": {},
+      "death-causes": {
+        "entity-player": 1
+      },
       "victim": {
         "name": "der_bofrostman",
-        "count": 5
+        "count": 12
       },
       "nemesis": {
         "name": "JCrafter077",
-        "count": 1
+        "count": 2
       },
       "masks-owned": 4,
       "face-stolen": 1
     },
     "yondragon_yt": {
       "name": "YonDragon_YT",
-      "playtime": 249061,
-      "walk": 131842,
+      "playtime": 250861,
+      "walk": 132978,
       "kills": 8,
       "deaths": 6,
-      "mined": 13802,
-      "placed": 5967,
+      "mined": 13816,
+      "placed": 5975,
       "diamonds": 15,
       "fav-block": "deepslate_bricks",
       "fav-count": 1201,
@@ -503,8 +505,8 @@
       "last-seen": 1797001200000,
       "uuid": "b70c0d38e976443eaab0b8a470716dec",
       "elytra": 83341,
-      "jumps": 20722,
-      "eaten": 494,
+      "jumps": 20897,
+      "eaten": 496,
       "bred": 13,
       "fish": 5,
       "dragon": 0,
@@ -517,21 +519,21 @@
       "killed-by": "player",
       "killed-by-count": 5,
       "move": {
-        "laufen": 82066,
-        "sprinten": 49775,
-        "schwimmen": 6357,
+        "laufen": 82379,
+        "sprinten": 50598,
+        "schwimmen": 6362,
         "elytra": 83341,
         "boot": 12838,
         "reiten": 0,
         "lore": 0,
         "klettern": 4341
       },
-      "tracked-minutes": 213,
+      "tracked-minutes": 243,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 158,
         "2026-12-09": 12,
-        "2026-12-11": 43
+        "2026-12-11": 73
       },
       "online-days": 3,
       "nether": 0,
@@ -1193,49 +1195,49 @@
     },
     "jcrafter077": {
       "name": "JCrafter077",
-      "playtime": 192455,
-      "walk": 195940,
-      "kills": 47,
-      "deaths": 42,
-      "mined": 18189,
-      "placed": 12641,
+      "playtime": 194286,
+      "walk": 197673,
+      "kills": 55,
+      "deaths": 51,
+      "mined": 18215,
+      "placed": 12657,
       "diamonds": 170,
       "fav-block": "netherrack",
       "fav-count": 3272,
       "first-joined": 1791297207866,
       "last-seen": 1797001200000,
       "uuid": "79df5d4e987c48039b04221b6b90cb84",
-      "elytra": 228111,
-      "jumps": 74387,
-      "eaten": 2174,
+      "elytra": 232347,
+      "jumps": 75104,
+      "eaten": 2240,
       "bred": 20,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 9792,
+      "tool-count": 9808,
       "mob": "zombie",
-      "mob-count": 232,
-      "mobs-killed": 1215,
+      "mob-count": 241,
+      "mobs-killed": 1229,
       "killed-by": "player",
-      "killed-by-count": 65,
+      "killed-by-count": 74,
       "move": {
-        "laufen": 74793,
-        "sprinten": 121147,
-        "schwimmen": 10731,
-        "elytra": 228111,
+        "laufen": 75633,
+        "sprinten": 122039,
+        "schwimmen": 11732,
+        "elytra": 232347,
         "boot": 1826,
         "reiten": 0,
         "lore": 330,
-        "klettern": 2134
+        "klettern": 2136
       },
-      "tracked-minutes": 162,
+      "tracked-minutes": 190,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 9,
         "2026-12-09": 131,
         "2026-12-10": 1,
-        "2026-12-11": 21
+        "2026-12-11": 49
       },
       "online-days": 4,
       "nether": 797,
@@ -1244,15 +1246,17 @@
         "cause-contact": 1,
         "entity-skeleton": 1,
         "entity-tnt": 1,
-        "entity-player": 1,
-        "cause-block_explosion": 1
+        "entity-player": 4,
+        "cause-block_explosion": 2,
+        "entity-end_crystal": 4,
+        "cause-custom": 1
       },
       "victim": {
         "name": "JoControl",
         "count": 18
       },
       "nemesis": {
-        "name": "ButterflyCreeper",
+        "name": "SilasHDx",
         "count": 8
       },
       "masks-owned": 4,

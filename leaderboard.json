@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:14:51.505349Z",
+  "updated": "2026-12-11T12:47:48.991698Z",
   "boards": {
     "walk": [
       {
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1642949,
+    "walk": 1642955,
     "elytra": 1152251,
-    "playtime": 2041035,
+    "playtime": 2041074,
     "kills": 266,
     "deaths": 408,
     "mined": 232918,
     "placed": 114070,
     "diamonds": 1755,
-    "jumps": 566327
+    "jumps": 566333
   },
   "profiles": {
     "troadd": {
@@ -911,8 +911,8 @@
     },
     "jonah893": {
       "name": "Jonah893",
-      "playtime": 28407,
-      "walk": 27526,
+      "playtime": 28446,
+      "walk": 27532,
       "kills": 4,
       "deaths": 0,
       "mined": 9187,
@@ -921,10 +921,10 @@
       "fav-block": "netherrack",
       "fav-count": 638,
       "first-joined": 1796241248838,
-      "last-seen": 1796904000000,
+      "last-seen": 1796990400000,
       "uuid": "5808f15c18264dadb11df7ca9fd5f399",
       "elytra": 751,
-      "jumps": 13770,
+      "jumps": 13776,
       "eaten": 310,
       "bred": 0,
       "fish": 0,
@@ -936,8 +936,8 @@
       "mob-count": 52,
       "mobs-killed": 318,
       "move": {
-        "laufen": 8375,
-        "sprinten": 19151,
+        "laufen": 8377,
+        "sprinten": 19155,
         "schwimmen": 2114,
         "elytra": 751,
         "boot": 1115,
@@ -945,13 +945,14 @@
         "lore": 0,
         "klettern": 190
       },
-      "tracked-minutes": 24,
+      "tracked-minutes": 25,
       "night-minutes": 0,
       "activity": {
         "2026-12-09": 20,
-        "2026-12-10": 4
+        "2026-12-10": 4,
+        "2026-12-11": 1
       },
-      "online-days": 2,
+      "online-days": 3,
       "nether": 0,
       "death-causes": {},
       "victim": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:18:02.247517Z",
+  "updated": "2026-12-11T16:48:02.952395Z",
   "boards": {
     "walk": [
       {
@@ -15,7 +15,7 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 197673
+        "value": 197675
       },
       {
         "name": "ButterflyCreeper",
@@ -30,7 +30,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 164289
+        "value": 164300
       },
       {
         "name": "YonDragon_YT",
@@ -186,12 +186,12 @@
       {
         "name": "JCrafter077",
         "uuid": "79df5d4e987c48039b04221b6b90cb84",
-        "value": 194286
+        "value": 194293
       },
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 187892
+        "value": 187916
       },
       {
         "name": "Nosh_Game",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1656886,
+    "walk": 1656899,
     "elytra": 1173076,
-    "playtime": 2055720,
+    "playtime": 2055751,
     "kills": 296,
     "deaths": 427,
     "mined": 233172,
     "placed": 114272,
     "diamonds": 1771,
-    "jumps": 569772
+    "jumps": 569773
   },
   "profiles": {
     "troadd": {
@@ -432,8 +432,8 @@
     },
     "silashdx": {
       "name": "SilasHDx",
-      "playtime": 187892,
-      "walk": 164289,
+      "playtime": 187916,
+      "walk": 164300,
       "kills": 30,
       "deaths": 11,
       "mined": 29791,
@@ -442,10 +442,10 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797001200000,
+      "last-seen": 1797004800000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57002,
-      "jumps": 53391,
+      "jumps": 53392,
       "eaten": 1411,
       "bred": 4,
       "fish": 0,
@@ -460,7 +460,7 @@
       "killed-by-count": 22,
       "move": {
         "laufen": 80002,
-        "sprinten": 84287,
+        "sprinten": 84297,
         "schwimmen": 105270,
         "elytra": 57002,
         "boot": 36842,
@@ -1195,8 +1195,8 @@
     },
     "jcrafter077": {
       "name": "JCrafter077",
-      "playtime": 194286,
-      "walk": 197673,
+      "playtime": 194293,
+      "walk": 197675,
       "kills": 55,
       "deaths": 51,
       "mined": 18215,
@@ -1205,7 +1205,7 @@
       "fav-block": "netherrack",
       "fav-count": 3272,
       "first-joined": 1791297207866,
-      "last-seen": 1797001200000,
+      "last-seen": 1797004800000,
       "uuid": "79df5d4e987c48039b04221b6b90cb84",
       "elytra": 232347,
       "jumps": 75104,
@@ -1222,7 +1222,7 @@
       "killed-by": "player",
       "killed-by-count": 74,
       "move": {
-        "laufen": 75633,
+        "laufen": 75635,
         "sprinten": 122039,
         "schwimmen": 11732,
         "elytra": 232347,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:36:06.805923Z",
+  "updated": "2026-12-12T18:06:06.808799Z",
   "boards": {
     "walk": [
       {
@@ -10,7 +10,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 213991
+        "value": 213998
       },
       {
         "name": "JCrafter077",
@@ -176,7 +176,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 223209
+        "value": 223225
       },
       {
         "name": "ButterflyCreeper",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1683394,
+    "walk": 1683401,
     "elytra": 1178605,
-    "playtime": 2100052,
+    "playtime": 2100068,
     "kills": 305,
     "deaths": 440,
     "mined": 236197,
     "placed": 117173,
     "diamonds": 1771,
-    "jumps": 576191
+    "jumps": 576194
   },
   "profiles": {
     "troadd": {
@@ -1139,8 +1139,8 @@
     },
     "jocontrol": {
       "name": "JoControl",
-      "playtime": 223209,
-      "walk": 213991,
+      "playtime": 223225,
+      "walk": 213998,
       "kills": 19,
       "deaths": 106,
       "mined": 32823,
@@ -1152,7 +1152,7 @@
       "last-seen": 1797094800000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 235701,
-      "jumps": 62629,
+      "jumps": 62632,
       "eaten": 1244,
       "bred": 2,
       "fish": 11,
@@ -1162,12 +1162,12 @@
       "tool-count": 16822,
       "mob": "zombie",
       "mob-count": 189,
-      "mobs-killed": 644,
+      "mobs-killed": 645,
       "killed-by": "player",
       "killed-by-count": 186,
       "move": {
-        "laufen": 81439,
-        "sprinten": 132551,
+        "laufen": 81440,
+        "sprinten": 132557,
         "schwimmen": 20254,
         "elytra": 235701,
         "boot": 4446,
@@ -1175,13 +1175,13 @@
         "lore": 4010,
         "klettern": 2018
       },
-      "tracked-minutes": 195,
+      "tracked-minutes": 196,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
         "2026-12-09": 131,
         "2026-12-10": 1,
-        "2026-12-12": 59
+        "2026-12-12": 60
       },
       "online-days": 4,
       "nether": 0,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:06:11.329073Z",
+  "updated": "2026-12-12T19:37:03.301377Z",
   "boards": {
     "walk": [
       {
@@ -137,6 +137,11 @@
         "value": 18
       },
       {
+        "name": "McAffe13",
+        "uuid": "ca82c64011854c4f850bf90050a47684",
+        "value": 15
+      },
+      {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
         "value": 14
@@ -144,11 +149,6 @@
       {
         "name": "AsianDari",
         "uuid": "d06d3ee1784941e2b44c90a51420741a",
-        "value": 13
-      },
-      {
-        "name": "McAffe13",
-        "uuid": "ca82c64011854c4f850bf90050a47684",
         "value": 13
       },
       {
@@ -206,7 +206,7 @@
       {
         "name": "McAffe13",
         "uuid": "ca82c64011854c4f850bf90050a47684",
-        "value": 59638
+        "value": 60256
       }
     ],
     "mined": [
@@ -315,16 +315,16 @@
     ]
   },
   "totals": {
-    "players": 25,
-    "walk": 1683410,
+    "players": 26,
+    "walk": 1684558,
     "elytra": 1178605,
-    "playtime": 2100479,
-    "kills": 305,
-    "deaths": 440,
-    "mined": 236197,
-    "placed": 117173,
+    "playtime": 2101997,
+    "kills": 306,
+    "deaths": 449,
+    "mined": 236202,
+    "placed": 117209,
     "diamonds": 1771,
-    "jumps": 576198
+    "jumps": 576770
   },
   "profiles": {
     "troadd": {
@@ -803,6 +803,64 @@
       "death-causes": {},
       "masks-owned": 0,
       "face-stolen": 2
+    },
+    "minimcaffe": {
+      "name": "MiniMcAffe",
+      "playtime": 900,
+      "walk": 461,
+      "kills": 1,
+      "deaths": 7,
+      "mined": 4,
+      "placed": 35,
+      "diamonds": 0,
+      "fav-block": "dirt",
+      "fav-count": 13,
+      "first-joined": 1797103023411,
+      "last-seen": 1797102000000,
+      "uuid": "3b8cae7a08064f75bb5567178287bbd7",
+      "elytra": 0,
+      "jumps": 326,
+      "eaten": 16,
+      "bred": 0,
+      "fish": 0,
+      "dragon": 0,
+      "wither": 0,
+      "tool": "wind_charge",
+      "tool-count": 139,
+      "mobs-killed": 0,
+      "killed-by": "player",
+      "killed-by-count": 6,
+      "move": {
+        "laufen": 285,
+        "sprinten": 175,
+        "schwimmen": 0,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 20,
+      "night-minutes": 0,
+      "activity": {
+        "2026-12-12": 20
+      },
+      "online-days": 1,
+      "nether": 0,
+      "death-causes": {
+        "entity-player": 3,
+        "entity-end_crystal": 4
+      },
+      "victim": {
+        "name": "der_bofrostman",
+        "count": 1
+      },
+      "nemesis": {
+        "name": "der_bofrostman",
+        "count": 7
+      },
+      "masks-owned": 0,
+      "face-stolen": 0
     },
     "butterflycreeper": {
       "name": "ButterflyCreeper",
@@ -1428,12 +1486,12 @@
     },
     "mcaffe13": {
       "name": "McAffe13",
-      "playtime": 59638,
-      "walk": 41431,
+      "playtime": 60256,
+      "walk": 42118,
       "kills": 2,
-      "deaths": 13,
-      "mined": 8725,
-      "placed": 1943,
+      "deaths": 15,
+      "mined": 8726,
+      "placed": 1944,
       "diamonds": 5,
       "fav-block": "netherrack",
       "fav-count": 726,
@@ -1441,40 +1499,43 @@
       "last-seen": 1797102000000,
       "uuid": "ca82c64011854c4f850bf90050a47684",
       "elytra": 0,
-      "jumps": 11327,
-      "eaten": 167,
+      "jumps": 11573,
+      "eaten": 172,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 6928,
+      "tool-count": 6929,
       "mob": "skeleton",
       "mob-count": 22,
-      "mobs-killed": 114,
+      "mobs-killed": 115,
       "killed-by": "player",
-      "killed-by-count": 36,
+      "killed-by-count": 38,
       "move": {
-        "laufen": 20076,
-        "sprinten": 21355,
-        "schwimmen": 2171,
+        "laufen": 20445,
+        "sprinten": 21672,
+        "schwimmen": 2293,
         "elytra": 0,
         "boot": 6189,
         "reiten": 0,
         "lore": 0,
-        "klettern": 875
+        "klettern": 876
       },
-      "tracked-minutes": 1,
+      "tracked-minutes": 11,
       "night-minutes": 0,
       "activity": {
-        "2026-12-09": 1
+        "2026-12-09": 1,
+        "2026-12-12": 10
       },
-      "online-days": 1,
+      "online-days": 2,
       "nether": 0,
-      "death-causes": {},
+      "death-causes": {
+        "entity-end_crystal": 2
+      },
       "nemesis": {
-        "name": "fotocast_mc",
-        "count": 1
+        "name": "der_bofrostman",
+        "count": 2
       },
       "masks-owned": 1,
       "face-stolen": 2

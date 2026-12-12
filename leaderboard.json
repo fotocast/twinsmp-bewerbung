@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:37:03.301377Z",
+  "updated": "2026-12-12T20:07:08.207774Z",
   "boards": {
     "walk": [
       {
@@ -25,7 +25,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 166671
+        "value": 166681
       },
       {
         "name": "fotocast_mc",
@@ -191,7 +191,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 193050
+        "value": 193093
       },
       {
         "name": "Nosh_Game",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 26,
-    "walk": 1684558,
+    "walk": 1684865,
     "elytra": 1178605,
-    "playtime": 2101997,
-    "kills": 306,
-    "deaths": 449,
-    "mined": 236202,
-    "placed": 117209,
+    "playtime": 2102522,
+    "kills": 307,
+    "deaths": 451,
+    "mined": 236212,
+    "placed": 117217,
     "diamonds": 1771,
-    "jumps": 576770
+    "jumps": 576987
   },
   "profiles": {
     "troadd": {
@@ -432,8 +432,8 @@
     },
     "silashdx": {
       "name": "SilasHDx",
-      "playtime": 193050,
-      "walk": 166671,
+      "playtime": 193093,
+      "walk": 166681,
       "kills": 30,
       "deaths": 11,
       "mined": 29842,
@@ -442,10 +442,10 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797084000000,
+      "last-seen": 1797102000000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57002,
-      "jumps": 53611,
+      "jumps": 53618,
       "eaten": 1419,
       "bred": 4,
       "fish": 0,
@@ -459,8 +459,8 @@
       "killed-by": "player",
       "killed-by-count": 22,
       "move": {
-        "laufen": 81689,
-        "sprinten": 84981,
+        "laufen": 81697,
+        "sprinten": 84984,
         "schwimmen": 105270,
         "elytra": 57002,
         "boot": 36842,
@@ -468,12 +468,12 @@
         "lore": 305,
         "klettern": 4197
       },
-      "tracked-minutes": 161,
+      "tracked-minutes": 162,
       "night-minutes": 49,
       "activity": {
         "2026-12-08": 3,
         "2026-12-11": 115,
-        "2026-12-12": 43
+        "2026-12-12": 44
       },
       "online-days": 3,
       "nether": 0,
@@ -806,58 +806,58 @@
     },
     "minimcaffe": {
       "name": "MiniMcAffe",
-      "playtime": 900,
-      "walk": 461,
-      "kills": 1,
-      "deaths": 7,
-      "mined": 4,
-      "placed": 35,
+      "playtime": 1382,
+      "walk": 758,
+      "kills": 2,
+      "deaths": 9,
+      "mined": 14,
+      "placed": 43,
       "diamonds": 0,
-      "fav-block": "dirt",
-      "fav-count": 13,
+      "fav-block": "spruce_planks",
+      "fav-count": 14,
       "first-joined": 1797103023411,
       "last-seen": 1797102000000,
       "uuid": "3b8cae7a08064f75bb5567178287bbd7",
       "elytra": 0,
-      "jumps": 326,
-      "eaten": 16,
+      "jumps": 536,
+      "eaten": 30,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "wind_charge",
-      "tool-count": 139,
+      "tool-count": 204,
       "mobs-killed": 0,
       "killed-by": "player",
-      "killed-by-count": 6,
+      "killed-by-count": 9,
       "move": {
-        "laufen": 285,
-        "sprinten": 175,
+        "laufen": 451,
+        "sprinten": 306,
         "schwimmen": 0,
         "elytra": 0,
         "boot": 0,
         "reiten": 0,
         "lore": 0,
-        "klettern": 0
+        "klettern": 5
       },
-      "tracked-minutes": 20,
+      "tracked-minutes": 23,
       "night-minutes": 0,
       "activity": {
-        "2026-12-12": 20
+        "2026-12-12": 23
       },
       "online-days": 1,
       "nether": 0,
       "death-causes": {
         "entity-player": 3,
-        "entity-end_crystal": 4
+        "entity-end_crystal": 6
       },
       "victim": {
         "name": "der_bofrostman",
-        "count": 1
+        "count": 2
       },
       "nemesis": {
         "name": "der_bofrostman",
-        "count": 7
+        "count": 9
       },
       "masks-owned": 0,
       "face-stolen": 0

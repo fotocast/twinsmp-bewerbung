@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:36:07.120492Z",
+  "updated": "2026-12-12T19:06:11.329073Z",
   "boards": {
     "walk": [
       {
@@ -30,7 +30,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 165583
+        "value": 165590
       },
       {
         "name": "YonDragon_YT",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 238167
+        "value": 238175
       },
       {
         "name": "JoControl",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1683403,
+    "walk": 1683410,
     "elytra": 1178605,
-    "playtime": 2100471,
+    "playtime": 2100479,
     "kills": 305,
     "deaths": 440,
     "mined": 236197,
     "placed": 117173,
     "diamonds": 1771,
-    "jumps": 576194
+    "jumps": 576198
   },
   "profiles": {
     "troadd": {
@@ -657,8 +657,8 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 238167,
-      "walk": 165583,
+      "playtime": 238175,
+      "walk": 165590,
       "kills": 62,
       "deaths": 86,
       "mined": 11022,
@@ -667,10 +667,10 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1797094800000,
+      "last-seen": 1797102000000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 178142,
-      "jumps": 69634,
+      "jumps": 69638,
       "eaten": 2206,
       "bred": 0,
       "fish": 0,
@@ -685,7 +685,7 @@
       "killed-by-count": 182,
       "move": {
         "laufen": 74464,
-        "sprinten": 91119,
+        "sprinten": 91125,
         "schwimmen": 16733,
         "elytra": 178142,
         "boot": 6377,
@@ -1438,7 +1438,7 @@
       "fav-block": "netherrack",
       "fav-count": 726,
       "first-joined": 1794154196852,
-      "last-seen": 1796817600000,
+      "last-seen": 1797102000000,
       "uuid": "ca82c64011854c4f850bf90050a47684",
       "elytra": 0,
       "jumps": 11327,

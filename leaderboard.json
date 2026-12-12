@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T16:06:04.722391Z",
+  "updated": "2026-12-12T17:06:05.934547Z",
   "boards": {
     "walk": [
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 216640
+        "value": 216959
       },
       {
         "name": "JoControl",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 277125
+        "value": 277580
       },
       {
         "name": "YonDragon_YT",
@@ -228,7 +228,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 29423
+        "value": 29428
       },
       {
         "name": "JCrafter077",
@@ -285,7 +285,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 10741
+        "value": 10746
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1682776,
+    "walk": 1683095,
     "elytra": 1178605,
-    "playtime": 2099123,
+    "playtime": 2099578,
     "kills": 305,
     "deaths": 440,
-    "mined": 236186,
-    "placed": 117162,
+    "mined": 236191,
+    "placed": 117167,
     "diamonds": 1771,
-    "jumps": 575869
+    "jumps": 575949
   },
   "profiles": {
     "troadd": {
@@ -988,35 +988,35 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 277125,
-      "walk": 216640,
+      "playtime": 277580,
+      "walk": 216959,
       "kills": 37,
       "deaths": 18,
-      "mined": 29423,
-      "placed": 10741,
+      "mined": 29428,
+      "placed": 10746,
       "diamonds": 187,
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1797084000000,
+      "last-seen": 1797091200000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
-      "jumps": 67096,
-      "eaten": 1193,
+      "jumps": 67176,
+      "eaten": 1194,
       "bred": 0,
       "fish": 0,
       "dragon": 2,
       "wither": 1,
       "tool": "netherite_pickaxe",
-      "tool-count": 16586,
+      "tool-count": 16588,
       "mob": "creeper",
       "mob-count": 1558,
       "mobs-killed": 2331,
       "killed-by": "player",
       "killed-by-count": 55,
       "move": {
-        "laufen": 114839,
-        "sprinten": 101800,
+        "laufen": 115008,
+        "sprinten": 101950,
         "schwimmen": 68739,
         "elytra": 221813,
         "boot": 24889,
@@ -1024,14 +1024,14 @@
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 466,
+      "tracked-minutes": 473,
       "night-minutes": 68,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
         "2026-12-10": 46,
         "2026-12-11": 24,
-        "2026-12-12": 166
+        "2026-12-12": 173
       },
       "online-days": 5,
       "nether": 0,
@@ -1149,7 +1149,7 @@
       "fav-block": "dirt",
       "fav-count": 4637,
       "first-joined": 1791212474130,
-      "last-seen": 1797087600000,
+      "last-seen": 1797094800000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 235701,
       "jumps": 62518,
@@ -1666,7 +1666,7 @@
     "current": {
       "name": "ReferesXP",
       "uuid": "c11396429c674aae8c16d36765d2c1de",
-      "value": 27970,
+      "value": 28425,
       "kills": 0
     }
   },

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T17:06:05.934547Z",
+  "updated": "2026-12-12T17:36:06.805923Z",
   "boards": {
     "walk": [
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 216959
+        "value": 217109
       },
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 213852
+        "value": 213991
       },
       {
         "name": "JCrafter077",
@@ -30,7 +30,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 165573
+        "value": 165583
       },
       {
         "name": "YonDragon_YT",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 277580
+        "value": 277829
       },
       {
         "name": "YonDragon_YT",
@@ -171,12 +171,12 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 238147
+        "value": 238167
       },
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 223004
+        "value": 223209
       },
       {
         "name": "ButterflyCreeper",
@@ -213,7 +213,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 32817
+        "value": 32823
       },
       {
         "name": "ButterflyCreeper",
@@ -265,7 +265,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 21420
+        "value": 21426
       },
       {
         "name": "SilasHDx",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1683095,
+    "walk": 1683394,
     "elytra": 1178605,
-    "playtime": 2099578,
+    "playtime": 2100052,
     "kills": 305,
     "deaths": 440,
-    "mined": 236191,
-    "placed": 117167,
+    "mined": 236197,
+    "placed": 117173,
     "diamonds": 1771,
-    "jumps": 575949
+    "jumps": 576191
   },
   "profiles": {
     "troadd": {
@@ -657,8 +657,8 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 238147,
-      "walk": 165573,
+      "playtime": 238167,
+      "walk": 165583,
       "kills": 62,
       "deaths": 86,
       "mined": 11022,
@@ -667,11 +667,11 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1797080400000,
+      "last-seen": 1797094800000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 178142,
-      "jumps": 69624,
-      "eaten": 2205,
+      "jumps": 69634,
+      "eaten": 2206,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
@@ -684,8 +684,8 @@
       "killed-by": "player",
       "killed-by-count": 182,
       "move": {
-        "laufen": 74454,
-        "sprinten": 91118,
+        "laufen": 74464,
+        "sprinten": 91119,
         "schwimmen": 16733,
         "elytra": 178142,
         "boot": 6377,
@@ -988,8 +988,8 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 277580,
-      "walk": 216959,
+      "playtime": 277829,
+      "walk": 217109,
       "kills": 37,
       "deaths": 18,
       "mined": 29428,
@@ -998,10 +998,10 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1797091200000,
+      "last-seen": 1797094800000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
-      "jumps": 67176,
+      "jumps": 67297,
       "eaten": 1194,
       "bred": 0,
       "fish": 0,
@@ -1015,23 +1015,23 @@
       "killed-by": "player",
       "killed-by-count": 55,
       "move": {
-        "laufen": 115008,
-        "sprinten": 101950,
-        "schwimmen": 68739,
+        "laufen": 115063,
+        "sprinten": 102046,
+        "schwimmen": 68759,
         "elytra": 221813,
         "boot": 24889,
         "reiten": 904,
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 473,
+      "tracked-minutes": 477,
       "night-minutes": 68,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
         "2026-12-10": 46,
         "2026-12-11": 24,
-        "2026-12-12": 173
+        "2026-12-12": 177
       },
       "online-days": 5,
       "nether": 0,
@@ -1139,12 +1139,12 @@
     },
     "jocontrol": {
       "name": "JoControl",
-      "playtime": 223004,
-      "walk": 213852,
+      "playtime": 223209,
+      "walk": 213991,
       "kills": 19,
       "deaths": 106,
-      "mined": 32817,
-      "placed": 21420,
+      "mined": 32823,
+      "placed": 21426,
       "diamonds": 156,
       "fav-block": "dirt",
       "fav-count": 4637,
@@ -1152,8 +1152,8 @@
       "last-seen": 1797094800000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 235701,
-      "jumps": 62518,
-      "eaten": 1243,
+      "jumps": 62629,
+      "eaten": 1244,
       "bred": 2,
       "fish": 11,
       "dragon": 0,
@@ -1161,13 +1161,13 @@
       "tool": "diamond_pickaxe",
       "tool-count": 16822,
       "mob": "zombie",
-      "mob-count": 182,
-      "mobs-killed": 620,
+      "mob-count": 189,
+      "mobs-killed": 644,
       "killed-by": "player",
       "killed-by-count": 186,
       "move": {
-        "laufen": 81398,
-        "sprinten": 132454,
+        "laufen": 81439,
+        "sprinten": 132551,
         "schwimmen": 20254,
         "elytra": 235701,
         "boot": 4446,
@@ -1175,13 +1175,13 @@
         "lore": 4010,
         "klettern": 2018
       },
-      "tracked-minutes": 192,
+      "tracked-minutes": 195,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
         "2026-12-09": 131,
         "2026-12-10": 1,
-        "2026-12-12": 56
+        "2026-12-12": 59
       },
       "online-days": 4,
       "nether": 0,
@@ -1666,7 +1666,7 @@
     "current": {
       "name": "ReferesXP",
       "uuid": "c11396429c674aae8c16d36765d2c1de",
-      "value": 28425,
+      "value": 28674,
       "kills": 0
     }
   },

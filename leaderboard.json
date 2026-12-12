@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:35:46.562623Z",
+  "updated": "2026-12-12T10:05:46.433521Z",
   "boards": {
     "walk": [
       {
@@ -35,7 +35,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 140344
+        "value": 140361
       },
       {
         "name": "Wild_AleXXX",
@@ -166,7 +166,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 261052
+        "value": 261228
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1675927,
+    "walk": 1675944,
     "elytra": 1173453,
-    "playtime": 2085641,
+    "playtime": 2085817,
     "kills": 297,
     "deaths": 427,
     "mined": 236002,
     "placed": 116974,
     "diamonds": 1771,
-    "jumps": 572899
+    "jumps": 572911
   },
   "profiles": {
     "troadd": {
@@ -493,8 +493,8 @@
     },
     "yondragon_yt": {
       "name": "YonDragon_YT",
-      "playtime": 261052,
-      "walk": 140344,
+      "playtime": 261228,
+      "walk": 140361,
       "kills": 8,
       "deaths": 6,
       "mined": 14812,
@@ -503,10 +503,10 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 1204,
       "first-joined": 1795345554191,
-      "last-seen": 1797030000000,
+      "last-seen": 1797066000000,
       "uuid": "b70c0d38e976443eaab0b8a470716dec",
       "elytra": 83341,
-      "jumps": 21944,
+      "jumps": 21956,
       "eaten": 528,
       "bred": 13,
       "fish": 5,
@@ -520,8 +520,8 @@
       "killed-by": "player",
       "killed-by-count": 5,
       "move": {
-        "laufen": 86823,
-        "sprinten": 53521,
+        "laufen": 86827,
+        "sprinten": 53534,
         "schwimmen": 6369,
         "elytra": 83341,
         "boot": 12838,
@@ -529,13 +529,13 @@
         "lore": 0,
         "klettern": 4341
       },
-      "tracked-minutes": 408,
+      "tracked-minutes": 411,
       "night-minutes": 162,
       "activity": {
         "2026-12-08": 158,
         "2026-12-09": 12,
         "2026-12-11": 186,
-        "2026-12-12": 52
+        "2026-12-12": 55
       },
       "online-days": 4,
       "nether": 0,
@@ -1660,7 +1660,7 @@
     "current": {
       "name": "YonDragon_YT",
       "uuid": "b70c0d38e976443eaab0b8a470716dec",
-      "value": 24700,
+      "value": 24876,
       "kills": 0
     }
   },

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T12:05:51.338785Z",
+  "updated": "2026-12-12T12:35:51.148540Z",
   "boards": {
     "walk": [
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 215978
+        "value": 216153
       },
       {
         "name": "JoControl",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 275143
+        "value": 275787
       },
       {
         "name": "YonDragon_YT",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1677829,
+    "walk": 1678004,
     "elytra": 1173453,
-    "playtime": 2091571,
+    "playtime": 2092215,
     "kills": 297,
     "deaths": 427,
     "mined": 236016,
     "placed": 116984,
     "diamonds": 1771,
-    "jumps": 573260
+    "jumps": 573339
   },
   "profiles": {
     "troadd": {
@@ -988,8 +988,8 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 275143,
-      "walk": 215978,
+      "playtime": 275787,
+      "walk": 216153,
       "kills": 37,
       "deaths": 18,
       "mined": 29422,
@@ -1001,8 +1001,8 @@
       "last-seen": 1797076800000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
-      "jumps": 66890,
-      "eaten": 1190,
+      "jumps": 66969,
+      "eaten": 1191,
       "bred": 0,
       "fish": 0,
       "dragon": 2,
@@ -1015,8 +1015,8 @@
       "killed-by": "player",
       "killed-by-count": 55,
       "move": {
-        "laufen": 114636,
-        "sprinten": 101342,
+        "laufen": 114671,
+        "sprinten": 101482,
         "schwimmen": 68739,
         "elytra": 221813,
         "boot": 24889,
@@ -1024,14 +1024,14 @@
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 436,
+      "tracked-minutes": 443,
       "night-minutes": 68,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
         "2026-12-10": 46,
         "2026-12-11": 24,
-        "2026-12-12": 136
+        "2026-12-12": 143
       },
       "online-days": 5,
       "nether": 0,

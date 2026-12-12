@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T09:05:46.422035Z",
+  "updated": "2026-12-12T09:35:46.562623Z",
   "boards": {
     "walk": [
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 214701
+        "value": 214765
       },
       {
         "name": "JoControl",
@@ -25,7 +25,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 166380
+        "value": 166386
       },
       {
         "name": "fotocast_mc",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 271863
+        "value": 272443
       },
       {
         "name": "YonDragon_YT",
@@ -191,7 +191,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 192153
+        "value": 192174
       },
       {
         "name": "Nosh_Game",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1675857,
+    "walk": 1675927,
     "elytra": 1173453,
-    "playtime": 2085040,
+    "playtime": 2085641,
     "kills": 297,
     "deaths": 427,
     "mined": 236002,
     "placed": 116974,
     "diamonds": 1771,
-    "jumps": 572857
+    "jumps": 572899
   },
   "profiles": {
     "troadd": {
@@ -432,8 +432,8 @@
     },
     "silashdx": {
       "name": "SilasHDx",
-      "playtime": 192153,
-      "walk": 166380,
+      "playtime": 192174,
+      "walk": 166386,
       "kills": 30,
       "deaths": 11,
       "mined": 29835,
@@ -442,7 +442,7 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797062400000,
+      "last-seen": 1797066000000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57002,
       "jumps": 53553,
@@ -459,8 +459,8 @@
       "killed-by": "player",
       "killed-by-count": 22,
       "move": {
-        "laufen": 81473,
-        "sprinten": 84906,
+        "laufen": 81475,
+        "sprinten": 84910,
         "schwimmen": 105270,
         "elytra": 57002,
         "boot": 36842,
@@ -988,8 +988,8 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 271863,
-      "walk": 214701,
+      "playtime": 272443,
+      "walk": 214765,
       "kills": 37,
       "deaths": 18,
       "mined": 29420,
@@ -998,10 +998,10 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1797062400000,
+      "last-seen": 1797066000000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
-      "jumps": 66584,
+      "jumps": 66626,
       "eaten": 1186,
       "bred": 0,
       "fish": 0,
@@ -1015,8 +1015,8 @@
       "killed-by": "player",
       "killed-by-count": 55,
       "move": {
-        "laufen": 113963,
-        "sprinten": 100738,
+        "laufen": 113966,
+        "sprinten": 100799,
         "schwimmen": 68736,
         "elytra": 221813,
         "boot": 24889,
@@ -1024,14 +1024,14 @@
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 378,
+      "tracked-minutes": 388,
       "night-minutes": 68,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
         "2026-12-10": 46,
         "2026-12-11": 24,
-        "2026-12-12": 78
+        "2026-12-12": 88
       },
       "online-days": 5,
       "nether": 0,

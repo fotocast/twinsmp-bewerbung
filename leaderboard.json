@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T14:05:55.597032Z",
+  "updated": "2026-12-12T14:36:01.420105Z",
   "boards": {
     "walk": [
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 216153
+        "value": 216505
       },
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 212796
+        "value": 212833
       },
       {
         "name": "JCrafter077",
@@ -109,7 +109,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 103
+        "value": 105
       },
       {
         "name": "fotocast_mc",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 275787
+        "value": 276942
       },
       {
         "name": "YonDragon_YT",
@@ -176,7 +176,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 221314
+        "value": 221414
       },
       {
         "name": "ButterflyCreeper",
@@ -228,7 +228,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 29422
+        "value": 29423
       },
       {
         "name": "JCrafter077",
@@ -265,7 +265,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 21281
+        "value": 21288
       },
       {
         "name": "SilasHDx",
@@ -285,7 +285,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 10740
+        "value": 10741
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 25,
-    "walk": 1679222,
+    "walk": 1679611,
     "elytra": 1173453,
-    "playtime": 2093671,
+    "playtime": 2094926,
     "kills": 298,
-    "deaths": 436,
-    "mined": 236045,
-    "placed": 116997,
+    "deaths": 438,
+    "mined": 236046,
+    "placed": 117005,
     "diamonds": 1771,
-    "jumps": 574099
+    "jumps": 574279
   },
   "profiles": {
     "troadd": {
@@ -442,7 +442,7 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797073200000,
+      "last-seen": 1797084000000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57002,
       "jumps": 53596,
@@ -468,12 +468,12 @@
         "lore": 305,
         "klettern": 4197
       },
-      "tracked-minutes": 156,
+      "tracked-minutes": 160,
       "night-minutes": 49,
       "activity": {
         "2026-12-08": 3,
         "2026-12-11": 115,
-        "2026-12-12": 38
+        "2026-12-12": 42
       },
       "online-days": 3,
       "nether": 0,
@@ -988,12 +988,12 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 275787,
-      "walk": 216153,
+      "playtime": 276942,
+      "walk": 216505,
       "kills": 37,
       "deaths": 18,
-      "mined": 29422,
-      "placed": 10740,
+      "mined": 29423,
+      "placed": 10741,
       "diamonds": 187,
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
@@ -1001,22 +1001,22 @@
       "last-seen": 1797084000000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
-      "jumps": 66969,
-      "eaten": 1191,
+      "jumps": 67077,
+      "eaten": 1192,
       "bred": 0,
       "fish": 0,
       "dragon": 2,
       "wither": 1,
       "tool": "netherite_pickaxe",
-      "tool-count": 16585,
+      "tool-count": 16586,
       "mob": "creeper",
       "mob-count": 1558,
       "mobs-killed": 2331,
       "killed-by": "player",
       "killed-by-count": 55,
       "move": {
-        "laufen": 114671,
-        "sprinten": 101482,
+        "laufen": 114729,
+        "sprinten": 101775,
         "schwimmen": 68739,
         "elytra": 221813,
         "boot": 24889,
@@ -1024,14 +1024,14 @@
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 445,
+      "tracked-minutes": 465,
       "night-minutes": 68,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
         "2026-12-10": 46,
         "2026-12-11": 24,
-        "2026-12-12": 145
+        "2026-12-12": 165
       },
       "online-days": 5,
       "nether": 0,
@@ -1139,20 +1139,20 @@
     },
     "jocontrol": {
       "name": "JoControl",
-      "playtime": 221314,
-      "walk": 212796,
+      "playtime": 221414,
+      "walk": 212833,
       "kills": 18,
-      "deaths": 103,
+      "deaths": 105,
       "mined": 32709,
-      "placed": 21281,
+      "placed": 21288,
       "diamonds": 156,
       "fav-block": "dirt",
       "fav-count": 4637,
       "first-joined": 1791212474130,
-      "last-seen": 1797080400000,
+      "last-seen": 1797084000000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 235701,
-      "jumps": 61796,
+      "jumps": 61868,
       "eaten": 1234,
       "bred": 2,
       "fish": 11,
@@ -1164,10 +1164,10 @@
       "mob-count": 175,
       "mobs-killed": 608,
       "killed-by": "player",
-      "killed-by-count": 183,
+      "killed-by-count": 185,
       "move": {
-        "laufen": 80916,
-        "sprinten": 131879,
+        "laufen": 80934,
+        "sprinten": 131899,
         "schwimmen": 20254,
         "elytra": 235701,
         "boot": 4446,
@@ -1175,22 +1175,22 @@
         "lore": 4010,
         "klettern": 2018
       },
-      "tracked-minutes": 163,
+      "tracked-minutes": 165,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
         "2026-12-09": 131,
         "2026-12-10": 1,
-        "2026-12-12": 27
+        "2026-12-12": 29
       },
       "online-days": 4,
       "nether": 0,
       "death-causes": {
         "entity-player": 6,
         "cause-fire_tick": 4,
-        "cause-fall": 1,
+        "cause-fall": 2,
         "entity-creeper": 1,
-        "entity-end_crystal": 6
+        "entity-end_crystal": 7
       },
       "victim": {
         "name": "Fotocast_MC",
@@ -1661,9 +1661,9 @@
     "week-start": 1796598000000,
     "winners": {},
     "current": {
-      "name": "YonDragon_YT",
-      "uuid": "b70c0d38e976443eaab0b8a470716dec",
-      "value": 27115,
+      "name": "ReferesXP",
+      "uuid": "c11396429c674aae8c16d36765d2c1de",
+      "value": 27787,
       "kills": 0
     }
   },

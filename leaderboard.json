@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T16:46:35.093024Z",
+  "updated": "2026-12-13T19:16:35.225151Z",
   "boards": {
     "walk": [
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 217109
+        "value": 217188
       },
       {
         "name": "JoControl",
@@ -161,7 +161,7 @@
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
-        "value": 277829
+        "value": 277887
       },
       {
         "name": "YonDragon_YT",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 26,
-    "walk": 1685067,
+    "walk": 1685146,
     "elytra": 1178605,
-    "playtime": 2103191,
+    "playtime": 2103249,
     "kills": 307,
     "deaths": 452,
     "mined": 236215,
     "placed": 117332,
     "diamonds": 1771,
-    "jumps": 577104
+    "jumps": 577126
   },
   "profiles": {
     "troadd": {
@@ -1052,8 +1052,8 @@
     },
     "referesxp": {
       "name": "ReferesXP",
-      "playtime": 277829,
-      "walk": 217109,
+      "playtime": 277887,
+      "walk": 217188,
       "kills": 37,
       "deaths": 18,
       "mined": 29428,
@@ -1062,10 +1062,10 @@
       "fav-block": "deepslate_bricks",
       "fav-count": 903,
       "first-joined": 1794154305602,
-      "last-seen": 1797094800000,
+      "last-seen": 1797188400000,
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "elytra": 221813,
-      "jumps": 67297,
+      "jumps": 67319,
       "eaten": 1194,
       "bred": 0,
       "fish": 0,
@@ -1079,8 +1079,8 @@
       "killed-by": "player",
       "killed-by-count": 55,
       "move": {
-        "laufen": 115063,
-        "sprinten": 102046,
+        "laufen": 115073,
+        "sprinten": 102115,
         "schwimmen": 68759,
         "elytra": 221813,
         "boot": 24889,
@@ -1088,16 +1088,17 @@
         "lore": 287,
         "klettern": 5421
       },
-      "tracked-minutes": 477,
+      "tracked-minutes": 478,
       "night-minutes": 68,
       "activity": {
         "2026-12-08": 168,
         "2026-12-09": 62,
         "2026-12-10": 46,
         "2026-12-11": 24,
-        "2026-12-12": 177
+        "2026-12-12": 177,
+        "2026-12-13": 1
       },
-      "online-days": 5,
+      "online-days": 6,
       "nether": 0,
       "death-causes": {
         "entity-player": 3
@@ -1733,7 +1734,7 @@
     "current": {
       "name": "ReferesXP",
       "uuid": "c11396429c674aae8c16d36765d2c1de",
-      "value": 28674,
+      "value": 28732,
       "kills": 0
     }
   },

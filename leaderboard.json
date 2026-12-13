@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:16:35.225151Z",
+  "updated": "2026-12-13T23:16:39.234842Z",
   "boards": {
     "walk": [
       {
@@ -1729,9 +1729,11 @@
     }
   },
   "weekly": {
-    "week-start": 1796598000000,
-    "winners": {},
-    "current": {
+    "week-start": 1797202800000,
+    "winners": {
+      "referesxp": 1
+    },
+    "last": {
       "name": "ReferesXP",
       "uuid": "c11396429c674aae8c16d36765d2c1de",
       "value": 28732,

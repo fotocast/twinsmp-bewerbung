@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:16:32.711797Z",
+  "updated": "2026-12-13T10:46:34.954776Z",
   "boards": {
     "walk": [
       {
@@ -30,7 +30,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 165627
+        "value": 165685
       },
       {
         "name": "YonDragon_YT",
@@ -114,7 +114,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 86
+        "value": 87
       },
       {
         "name": "JCrafter077",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 238463
+        "value": 238710
       },
       {
         "name": "JoControl",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 26,
-    "walk": 1684902,
+    "walk": 1684960,
     "elytra": 1178605,
-    "playtime": 2102810,
+    "playtime": 2103057,
     "kills": 307,
-    "deaths": 451,
+    "deaths": 452,
     "mined": 236212,
     "placed": 117217,
     "diamonds": 1771,
-    "jumps": 577004
+    "jumps": 577023
   },
   "profiles": {
     "troadd": {
@@ -610,10 +610,10 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 238463,
-      "walk": 165627,
+      "playtime": 238710,
+      "walk": 165685,
       "kills": 62,
-      "deaths": 86,
+      "deaths": 87,
       "mined": 11022,
       "placed": 9292,
       "diamonds": 83,
@@ -623,7 +623,7 @@
       "last-seen": 1797156000000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 178142,
-      "jumps": 69655,
+      "jumps": 69674,
       "eaten": 2209,
       "bred": 0,
       "fish": 0,
@@ -633,12 +633,12 @@
       "tool-count": 11922,
       "mob": "skeleton",
       "mob-count": 260,
-      "mobs-killed": 1505,
+      "mobs-killed": 1506,
       "killed-by": "player",
-      "killed-by-count": 182,
+      "killed-by-count": 183,
       "move": {
-        "laufen": 74481,
-        "sprinten": 91145,
+        "laufen": 74507,
+        "sprinten": 91178,
         "schwimmen": 16733,
         "elytra": 178142,
         "boot": 6377,
@@ -646,20 +646,21 @@
         "lore": 1696,
         "klettern": 3132
       },
-      "tracked-minutes": 49,
+      "tracked-minutes": 53,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
         "2026-12-09": 20,
         "2026-12-10": 1,
         "2026-12-12": 5,
-        "2026-12-13": 5
+        "2026-12-13": 9
       },
       "online-days": 5,
       "nether": 0,
       "death-causes": {
         "cause-void": 2,
-        "entity-player": 2
+        "entity-player": 2,
+        "entity-end_crystal": 1
       },
       "victim": {
         "name": "JoControl",

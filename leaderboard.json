@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:18:07.424920Z",
+  "updated": "2026-12-15T17:48:13.057582Z",
   "boards": {
     "walk": [
       {
@@ -30,7 +30,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 165685
+        "value": 165907
       },
       {
         "name": "YonDragon_YT",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 238710
+        "value": 239197
       },
       {
         "name": "JoControl",
@@ -290,7 +290,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 9292
+        "value": 9293
       },
       {
         "name": "YonDragon_YT",
@@ -315,16 +315,16 @@
     ]
   },
   "totals": {
-    "players": 26,
-    "walk": 1687853,
-    "elytra": 1184905,
-    "playtime": 2107404,
-    "kills": 308,
+    "players": 27,
+    "walk": 1688849,
+    "elytra": 1189807,
+    "playtime": 2129539,
+    "kills": 309,
     "deaths": 455,
-    "mined": 236282,
-    "placed": 117467,
+    "mined": 236296,
+    "placed": 117499,
     "diamonds": 1771,
-    "jumps": 578474
+    "jumps": 579182
   },
   "profiles": {
     "troadd": {
@@ -611,52 +611,53 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 238710,
-      "walk": 165685,
+      "playtime": 239197,
+      "walk": 165907,
       "kills": 62,
       "deaths": 87,
       "mined": 11022,
-      "placed": 9292,
+      "placed": 9293,
       "diamonds": 83,
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1797156000000,
+      "last-seen": 1797354000000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-      "elytra": 178142,
-      "jumps": 69674,
+      "elytra": 182015,
+      "jumps": 69806,
       "eaten": 2209,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "firework_rocket",
-      "tool-count": 11922,
+      "tool-count": 13138,
       "mob": "skeleton",
       "mob-count": 260,
-      "mobs-killed": 1506,
+      "mobs-killed": 1511,
       "killed-by": "player",
       "killed-by-count": 183,
       "move": {
-        "laufen": 74507,
-        "sprinten": 91178,
+        "laufen": 74575,
+        "sprinten": 91331,
         "schwimmen": 16733,
-        "elytra": 178142,
+        "elytra": 182015,
         "boot": 6377,
         "reiten": 1085,
         "lore": 1696,
-        "klettern": 3132
+        "klettern": 3133
       },
-      "tracked-minutes": 53,
+      "tracked-minutes": 61,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
         "2026-12-09": 20,
         "2026-12-10": 1,
         "2026-12-12": 5,
-        "2026-12-13": 9
+        "2026-12-13": 9,
+        "2026-12-15": 8
       },
-      "online-days": 5,
+      "online-days": 6,
       "nether": 0,
       "death-causes": {
         "cause-void": 2,
@@ -930,7 +931,7 @@
         "count": 4
       },
       "masks-owned": 10,
-      "face-stolen": 1
+      "face-stolen": 2
     },
     "troad13": {
       "name": "Troad13",
@@ -1555,6 +1556,60 @@
       "masks-owned": 1,
       "face-stolen": 2
     },
+    "abousecreeper": {
+      "name": "AbouseCreeper",
+      "playtime": 21648,
+      "walk": 774,
+      "kills": 1,
+      "deaths": 0,
+      "mined": 14,
+      "placed": 31,
+      "diamonds": 0,
+      "fav-block": "spruce_leaves",
+      "fav-count": 13,
+      "first-joined": 1794078273056,
+      "last-seen": 1797354000000,
+      "uuid": "83ca568062bd4b15b9d97f09b61ea1d1",
+      "elytra": 1029,
+      "jumps": 576,
+      "eaten": 18,
+      "bred": 0,
+      "fish": 0,
+      "dragon": 0,
+      "wither": 0,
+      "tool": "elytra",
+      "tool-count": 64,
+      "mob": "zombie",
+      "mob-count": 1,
+      "mobs-killed": 1,
+      "killed-by": "player",
+      "killed-by-count": 5,
+      "move": {
+        "laufen": 332,
+        "sprinten": 442,
+        "schwimmen": 2,
+        "elytra": 1029,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 23,
+      "night-minutes": 0,
+      "activity": {
+        "2026-12-11": 5,
+        "2026-12-15": 18
+      },
+      "online-days": 2,
+      "nether": 0,
+      "death-causes": {},
+      "victim": {
+        "name": "der_bofrostman",
+        "count": 1
+      },
+      "masks-owned": 2,
+      "face-stolen": 0
+    },
     "eincreeperkopf": {
       "name": "EinCreeperkopf",
       "playtime": 56586,
@@ -1755,11 +1810,11 @@
     }
   },
   "masks": {
-    "captured": 41,
-    "worn-hours": 2.641014722222222,
+    "captured": 43,
+    "worn-hours": 2.8257841666666668,
     "top-face": "fotocast_mc",
-    "top-face-count": 5,
-    "masked-kills": 10,
+    "top-face-count": 6,
+    "masked-kills": 11,
     "reveals": 5
   },
   "season": {

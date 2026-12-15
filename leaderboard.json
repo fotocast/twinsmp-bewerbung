@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:18:05.320902Z",
+  "updated": "2026-12-15T09:48:05.239708Z",
   "boards": {
     "walk": [
       {
@@ -20,7 +20,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 179228
+        "value": 179418
       },
       {
         "name": "SilasHDx",
@@ -181,7 +181,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 220226
+        "value": 220588
       },
       {
         "name": "JCrafter077",
@@ -218,7 +218,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 30619
+        "value": 30620
       },
       {
         "name": "SilasHDx",
@@ -280,7 +280,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 11588
+        "value": 11589
       },
       {
         "name": "ReferesXP",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 26,
-    "walk": 1686760,
+    "walk": 1686950,
     "elytra": 1179748,
-    "playtime": 2105246,
+    "playtime": 2105608,
     "kills": 308,
     "deaths": 455,
-    "mined": 236262,
-    "placed": 117454,
+    "mined": 236263,
+    "placed": 117455,
     "diamonds": 1771,
-    "jumps": 578079
+    "jumps": 578138
   },
   "profiles": {
     "troadd": {
@@ -869,21 +869,21 @@
     },
     "butterflycreeper": {
       "name": "ButterflyCreeper",
-      "playtime": 220226,
-      "walk": 179228,
+      "playtime": 220588,
+      "walk": 179418,
       "kills": 59,
       "deaths": 14,
-      "mined": 30619,
-      "placed": 11588,
+      "mined": 30620,
+      "placed": 11589,
       "diamonds": 171,
       "fav-block": "netherrack",
       "fav-count": 1717,
       "first-joined": 1791216306620,
-      "last-seen": 1797177600000,
+      "last-seen": 1797325200000,
       "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
       "elytra": 141139,
-      "jumps": 70599,
-      "eaten": 1439,
+      "jumps": 70658,
+      "eaten": 1440,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
@@ -896,8 +896,8 @@
       "killed-by": "player",
       "killed-by-count": 17,
       "move": {
-        "laufen": 83970,
-        "sprinten": 95258,
+        "laufen": 84005,
+        "sprinten": 95413,
         "schwimmen": 193341,
         "elytra": 141139,
         "boot": 14964,
@@ -905,16 +905,17 @@
         "lore": 1089,
         "klettern": 3709
       },
-      "tracked-minutes": 396,
+      "tracked-minutes": 402,
       "night-minutes": 146,
       "activity": {
         "2026-12-08": 208,
         "2026-12-09": 41,
         "2026-12-11": 111,
         "2026-12-12": 35,
-        "2026-12-13": 1
+        "2026-12-13": 1,
+        "2026-12-15": 6
       },
-      "online-days": 5,
+      "online-days": 6,
       "nether": 0,
       "death-causes": {
         "entity-end_crystal": 2,

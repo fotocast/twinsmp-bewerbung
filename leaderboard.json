@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:48:52.155821Z",
+  "updated": "2026-12-16T14:18:51.802807Z",
   "boards": {
     "walk": [
       {
@@ -30,7 +30,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 166681
+        "value": 166692
       },
       {
         "name": "YonDragon_YT",
@@ -191,7 +191,7 @@
       {
         "name": "SilasHDx",
         "uuid": "46f89403c81e4deab7d6215751eb9c43",
-        "value": 193093
+        "value": 193141
       },
       {
         "name": "Nosh_Game",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 26,
-    "walk": 1695817,
+    "walk": 1695828,
     "elytra": 1189761,
-    "playtime": 2116610,
+    "playtime": 2116658,
     "kills": 312,
     "deaths": 471,
     "mined": 236612,
     "placed": 117713,
     "diamonds": 1801,
-    "jumps": 581041
+    "jumps": 581044
   },
   "profiles": {
     "troadd": {
@@ -432,8 +432,8 @@
     },
     "silashdx": {
       "name": "SilasHDx",
-      "playtime": 193093,
-      "walk": 166681,
+      "playtime": 193141,
+      "walk": 166692,
       "kills": 30,
       "deaths": 11,
       "mined": 29842,
@@ -442,10 +442,10 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797102000000,
+      "last-seen": 1797429600000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57002,
-      "jumps": 53618,
+      "jumps": 53621,
       "eaten": 1419,
       "bred": 4,
       "fish": 0,
@@ -459,8 +459,8 @@
       "killed-by": "player",
       "killed-by-count": 22,
       "move": {
-        "laufen": 81697,
-        "sprinten": 84984,
+        "laufen": 81698,
+        "sprinten": 84994,
         "schwimmen": 105270,
         "elytra": 57002,
         "boot": 36842,
@@ -468,14 +468,15 @@
         "lore": 305,
         "klettern": 4197
       },
-      "tracked-minutes": 162,
+      "tracked-minutes": 163,
       "night-minutes": 49,
       "activity": {
         "2026-12-08": 3,
         "2026-12-11": 115,
-        "2026-12-12": 44
+        "2026-12-12": 44,
+        "2026-12-16": 1
       },
-      "online-days": 3,
+      "online-days": 4,
       "nether": 0,
       "death-causes": {
         "entity-player": 1

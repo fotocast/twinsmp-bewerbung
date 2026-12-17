@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:19:22.017098Z",
+  "updated": "2026-12-17T20:19:36.798041Z",
   "boards": {
     "walk": [
       {
@@ -25,7 +25,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 167436
+        "value": 167481
       },
       {
         "name": "SilasHDx",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 241277
+        "value": 241303
       },
       {
         "name": "JoControl",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 26,
-    "walk": 1700009,
+    "walk": 1700054,
     "elytra": 1195853,
-    "playtime": 2120391,
+    "playtime": 2120417,
     "kills": 313,
     "deaths": 473,
     "mined": 236880,
     "placed": 118112,
     "diamonds": 1801,
-    "jumps": 581713
+    "jumps": 581730
   },
   "profiles": {
     "troadd": {
@@ -614,8 +614,8 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 241277,
-      "walk": 167436,
+      "playtime": 241303,
+      "walk": 167481,
       "kills": 66,
       "deaths": 91,
       "mined": 11053,
@@ -624,11 +624,11 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1797357600000,
+      "last-seen": 1797537600000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 182147,
-      "jumps": 70696,
-      "eaten": 2255,
+      "jumps": 70713,
+      "eaten": 2257,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
@@ -637,12 +637,12 @@
       "tool-count": 13146,
       "mob": "skeleton",
       "mob-count": 262,
-      "mobs-killed": 1514,
+      "mobs-killed": 1516,
       "killed-by": "player",
       "killed-by-count": 186,
       "move": {
-        "laufen": 75200,
-        "sprinten": 92235,
+        "laufen": 75218,
+        "sprinten": 92262,
         "schwimmen": 16774,
         "elytra": 182147,
         "boot": 6377,
@@ -650,7 +650,7 @@
         "lore": 1696,
         "klettern": 3133
       },
-      "tracked-minutes": 96,
+      "tracked-minutes": 97,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
@@ -658,9 +658,10 @@
         "2026-12-10": 1,
         "2026-12-12": 5,
         "2026-12-13": 9,
-        "2026-12-15": 43
+        "2026-12-15": 43,
+        "2026-12-17": 1
       },
-      "online-days": 6,
+      "online-days": 7,
       "nether": 0,
       "death-causes": {
         "cause-void": 2,

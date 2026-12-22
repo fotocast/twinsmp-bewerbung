@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:04:08.143700Z",
+  "updated": "2026-12-22T20:04:17.712649Z",
   "boards": {
     "walk": [
       {
@@ -28,7 +28,7 @@
         "value": 169286
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 168263
       },
@@ -55,9 +55,9 @@
     ],
     "kills": [
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 66
+        "value": 67
       },
       {
         "name": "JCrafter077",
@@ -112,7 +112,7 @@
         "value": 121
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 91
       },
@@ -169,7 +169,7 @@
         "value": 272190
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 241728
       },
@@ -246,7 +246,7 @@
         "value": 14449
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 11053
       },
@@ -288,7 +288,7 @@
         "value": 11037
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 9409
       },
@@ -319,7 +319,7 @@
     "walk": 1711066,
     "elytra": 1202632,
     "playtime": 2133108,
-    "kills": 320,
+    "kills": 321,
     "deaths": 486,
     "mined": 237304,
     "placed": 118542,
@@ -442,7 +442,7 @@
       "fav-block": "stone_bricks",
       "fav-count": 2570,
       "first-joined": 1794154350558,
-      "last-seen": 1797800400000,
+      "last-seen": 1797969600000,
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "elytra": 57295,
       "jumps": 54593,
@@ -617,10 +617,10 @@
       "face-stolen": 1
     },
     "fotocast_mc": {
-      "name": "fotocast_mc",
+      "name": "Fotocast_MC",
       "playtime": 241728,
       "walk": 168263,
-      "kills": 66,
+      "kills": 67,
       "deaths": 91,
       "mined": 11053,
       "placed": 9409,
@@ -628,7 +628,7 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1797962400000,
+      "last-seen": 1797969600000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 182147,
       "jumps": 70985,
@@ -654,7 +654,7 @@
         "lore": 1696,
         "klettern": 3133
       },
-      "tracked-minutes": 104,
+      "tracked-minutes": 105,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
@@ -664,7 +664,7 @@
         "2026-12-13": 9,
         "2026-12-15": 43,
         "2026-12-17": 1,
-        "2026-12-22": 7
+        "2026-12-22": 8
       },
       "online-days": 8,
       "nether": 0,
@@ -681,7 +681,7 @@
         "name": "JCrafter077",
         "count": 15
       },
-      "masks-owned": 8,
+      "masks-owned": 9,
       "face-stolen": 7
     },
     "dangerlouigi": {
@@ -1779,7 +1779,7 @@
     }
   },
   "masks": {
-    "captured": 45,
+    "captured": 46,
     "worn-hours": 3.0812780555555555,
     "top-face": "fotocast_mc",
     "top-face-count": 6,

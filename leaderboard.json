@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:04:29.119561Z",
+  "updated": "2026-12-22T17:53:27.264457Z",
   "boards": {
     "walk": [
       {
@@ -1308,7 +1308,7 @@
       "fav-block": "netherrack",
       "fav-count": 3274,
       "first-joined": 1791297207866,
-      "last-seen": 1797343200000,
+      "last-seen": 1797958800000,
       "uuid": "79df5d4e987c48039b04221b6b90cb84",
       "elytra": 239307,
       "jumps": 76435,
@@ -1334,7 +1334,7 @@
         "lore": 330,
         "klettern": 2136
       },
-      "tracked-minutes": 243,
+      "tracked-minutes": 244,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 9,
@@ -1343,9 +1343,10 @@
         "2026-12-11": 49,
         "2026-12-12": 34,
         "2026-12-14": 15,
-        "2026-12-15": 4
+        "2026-12-15": 4,
+        "2026-12-22": 1
       },
-      "online-days": 7,
+      "online-days": 8,
       "nether": 797,
       "death-causes": {
         "cause-fall": 2,

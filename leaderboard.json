@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:12:10.351306Z",
+  "updated": "2026-12-24T08:43:18.909177Z",
   "boards": {
     "walk": [
       {
@@ -253,7 +253,7 @@
       {
         "name": "Jonah893",
         "uuid": "5808f15c18264dadb11df7ca9fd5f399",
-        "value": 9239
+        "value": 9243
       },
       {
         "name": "LOLXXX11",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1722234,
+    "walk": 1722301,
     "elytra": 1206391,
-    "playtime": 2144377,
+    "playtime": 2144463,
     "kills": 355,
     "deaths": 521,
-    "mined": 237506,
-    "placed": 119190,
+    "mined": 237510,
+    "placed": 119193,
     "diamonds": 1803,
-    "jumps": 590001
+    "jumps": 590031
   },
   "profiles": {
     "troadd": {
@@ -1009,20 +1009,20 @@
     },
     "jonah893": {
       "name": "Jonah893",
-      "playtime": 30492,
-      "walk": 30535,
+      "playtime": 30578,
+      "walk": 30602,
       "kills": 11,
       "deaths": 7,
-      "mined": 9239,
-      "placed": 1396,
+      "mined": 9243,
+      "placed": 1399,
       "diamonds": 102,
       "fav-block": "netherrack",
       "fav-count": 638,
       "first-joined": 1796241248838,
-      "last-seen": 1797346800000,
+      "last-seen": 1798099200000,
       "uuid": "5808f15c18264dadb11df7ca9fd5f399",
       "elytra": 751,
-      "jumps": 14637,
+      "jumps": 14667,
       "eaten": 345,
       "bred": 0,
       "fish": 0,
@@ -1032,12 +1032,12 @@
       "tool-count": 8329,
       "mob": "husk",
       "mob-count": 52,
-      "mobs-killed": 319,
+      "mobs-killed": 322,
       "killed-by": "player",
       "killed-by-count": 4,
       "move": {
-        "laufen": 10259,
-        "sprinten": 20276,
+        "laufen": 10283,
+        "sprinten": 20318,
         "schwimmen": 2245,
         "elytra": 751,
         "boot": 1115,
@@ -1045,16 +1045,17 @@
         "lore": 0,
         "klettern": 214
       },
-      "tracked-minutes": 60,
+      "tracked-minutes": 62,
       "night-minutes": 0,
       "activity": {
         "2026-12-09": 20,
         "2026-12-10": 4,
         "2026-12-11": 30,
         "2026-12-14": 2,
-        "2026-12-15": 4
+        "2026-12-15": 4,
+        "2026-12-24": 2
       },
-      "online-days": 5,
+      "online-days": 6,
       "nether": 0,
       "death-causes": {
         "cause-void": 1,

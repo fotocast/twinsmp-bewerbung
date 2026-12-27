@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:53:54.803116Z",
+  "updated": "2026-12-27T23:23:54.888271Z",
   "boards": {
     "walk": [
       {
@@ -90,11 +90,6 @@
         "value": 11
       },
       {
-        "name": "AbouseCreeper",
-        "uuid": "83ca568062bd4b15b9d97f09b61ea1d1",
-        "value": 10
-      },
-      {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
         "value": 8
@@ -102,6 +97,11 @@
       {
         "name": "Nosh_Game",
         "uuid": "dfcf6c7c66d548e6a8b2bb8edba5b89a",
+        "value": 5
+      },
+      {
+        "name": "Wild_AleXXX",
+        "uuid": "da13bae295a549d68cd57d9d0eb96daa",
         "value": 5
       }
     ],
@@ -315,16 +315,16 @@
     ]
   },
   "totals": {
-    "players": 28,
-    "walk": 1729211,
-    "elytra": 1207420,
-    "playtime": 2175498,
-    "kills": 369,
-    "deaths": 527,
-    "mined": 237584,
-    "placed": 119440,
+    "players": 27,
+    "walk": 1724363,
+    "elytra": 1206391,
+    "playtime": 2146263,
+    "kills": 359,
+    "deaths": 525,
+    "mined": 237520,
+    "placed": 119202,
     "diamonds": 1803,
-    "jumps": 593083
+    "jumps": 590372
   },
   "profiles": {
     "troadd": {
@@ -1599,70 +1599,6 @@
       "masks-owned": 1,
       "face-stolen": 2
     },
-    "abousecreeper": {
-      "name": "AbouseCreeper",
-      "playtime": 29235,
-      "walk": 4848,
-      "kills": 10,
-      "deaths": 2,
-      "mined": 64,
-      "placed": 238,
-      "diamonds": 0,
-      "fav-block": "grass_block",
-      "fav-count": 45,
-      "first-joined": 1794078273056,
-      "last-seen": 1798408800000,
-      "uuid": "83ca568062bd4b15b9d97f09b61ea1d1",
-      "elytra": 1029,
-      "jumps": 2711,
-      "eaten": 63,
-      "bred": 0,
-      "fish": 0,
-      "dragon": 0,
-      "wither": 0,
-      "tool": "diamond_sword",
-      "tool-count": 340,
-      "mob": "skeleton",
-      "mob-count": 9,
-      "mobs-killed": 17,
-      "killed-by": "player",
-      "killed-by-count": 7,
-      "move": {
-        "laufen": 1896,
-        "sprinten": 2951,
-        "schwimmen": 94,
-        "elytra": 1029,
-        "boot": 0,
-        "reiten": 0,
-        "lore": 0,
-        "klettern": 6
-      },
-      "tracked-minutes": 151,
-      "night-minutes": 83,
-      "activity": {
-        "2026-12-11": 5,
-        "2026-12-15": 57,
-        "2026-12-17": 1,
-        "2026-12-20": 33,
-        "2026-12-27": 55
-      },
-      "online-days": 5,
-      "nether": 0,
-      "death-causes": {
-        "entity-end_crystal": 1,
-        "entity-player": 1
-      },
-      "victim": {
-        "name": "JoControl",
-        "count": 5
-      },
-      "nemesis": {
-        "name": "Fotocast_MC",
-        "count": 2
-      },
-      "masks-owned": 2,
-      "face-stolen": 1
-    },
     "eincreeperkopf": {
       "name": "EinCreeperkopf",
       "playtime": 56586,
@@ -1898,17 +1834,12 @@
     }
   },
   "weekly": {
-    "week-start": 1797807600000,
+    "week-start": 1798412400000,
     "winners": {
-      "referesxp": 2
+      "referesxp": 2,
+      "silashdx": 1
     },
     "last": {
-      "name": "ReferesXP",
-      "uuid": "c11396429c674aae8c16d36765d2c1de",
-      "value": 8516,
-      "kills": 4
-    },
-    "current": {
       "name": "SilasHDx",
       "uuid": "46f89403c81e4deab7d6215751eb9c43",
       "value": 4760,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:24:25.952387Z",
+  "updated": "2026-12-27T22:53:54.803116Z",
   "boards": {
     "walk": [
       {
@@ -35,7 +35,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 151137
+        "value": 151182
       },
       {
         "name": "Wild_AleXXX",
@@ -166,7 +166,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 273327
+        "value": 273405
       },
       {
         "name": "fotocast_mc",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 28,
-    "walk": 1728874,
+    "walk": 1729211,
     "elytra": 1207420,
-    "playtime": 2173620,
+    "playtime": 2175498,
     "kills": 369,
     "deaths": 527,
     "mined": 237584,
-    "placed": 119372,
+    "placed": 119440,
     "diamonds": 1803,
-    "jumps": 593033
+    "jumps": 593083
   },
   "profiles": {
     "troadd": {
@@ -503,8 +503,8 @@
     },
     "yondragon_yt": {
       "name": "YonDragon_YT",
-      "playtime": 273327,
-      "walk": 151137,
+      "playtime": 273405,
+      "walk": 151182,
       "kills": 8,
       "deaths": 9,
       "mined": 15283,
@@ -516,7 +516,7 @@
       "last-seen": 1798408800000,
       "uuid": "b70c0d38e976443eaab0b8a470716dec",
       "elytra": 90665,
-      "jumps": 23278,
+      "jumps": 23279,
       "eaten": 563,
       "bred": 13,
       "fish": 5,
@@ -530,8 +530,8 @@
       "killed-by": "player",
       "killed-by-count": 5,
       "move": {
-        "laufen": 92251,
-        "sprinten": 58885,
+        "laufen": 92278,
+        "sprinten": 58904,
         "schwimmen": 6381,
         "elytra": 90665,
         "boot": 12838,
@@ -539,8 +539,8 @@
         "lore": 0,
         "klettern": 4341
       },
-      "tracked-minutes": 613,
-      "night-minutes": 264,
+      "tracked-minutes": 615,
+      "night-minutes": 266,
       "activity": {
         "2026-12-08": 158,
         "2026-12-09": 12,
@@ -550,7 +550,7 @@
         "2026-12-15": 39,
         "2026-12-16": 28,
         "2026-12-20": 71,
-        "2026-12-27": 19
+        "2026-12-27": 21
       },
       "online-days": 9,
       "nether": 0,
@@ -1601,12 +1601,12 @@
     },
     "abousecreeper": {
       "name": "AbouseCreeper",
-      "playtime": 27435,
-      "walk": 4556,
+      "playtime": 29235,
+      "walk": 4848,
       "kills": 10,
       "deaths": 2,
       "mined": 64,
-      "placed": 170,
+      "placed": 238,
       "diamonds": 0,
       "fav-block": "grass_block",
       "fav-count": 45,
@@ -1614,7 +1614,7 @@
       "last-seen": 1798408800000,
       "uuid": "83ca568062bd4b15b9d97f09b61ea1d1",
       "elytra": 1029,
-      "jumps": 2662,
+      "jumps": 2711,
       "eaten": 63,
       "bred": 0,
       "fish": 0,
@@ -1628,8 +1628,8 @@
       "killed-by": "player",
       "killed-by-count": 7,
       "move": {
-        "laufen": 1778,
-        "sprinten": 2778,
+        "laufen": 1896,
+        "sprinten": 2951,
         "schwimmen": 94,
         "elytra": 1029,
         "boot": 0,
@@ -1637,14 +1637,14 @@
         "lore": 0,
         "klettern": 6
       },
-      "tracked-minutes": 121,
-      "night-minutes": 53,
+      "tracked-minutes": 151,
+      "night-minutes": 83,
       "activity": {
         "2026-12-11": 5,
         "2026-12-15": 57,
         "2026-12-17": 1,
         "2026-12-20": 33,
-        "2026-12-27": 25
+        "2026-12-27": 55
       },
       "online-days": 5,
       "nether": 0,

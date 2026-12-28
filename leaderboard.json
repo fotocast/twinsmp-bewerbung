@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:23:55.247327Z",
+  "updated": "2026-12-28T18:52:29.437905Z",
   "boards": {
     "walk": [
       {
@@ -28,7 +28,7 @@
         "value": 173459
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 170311
       },
@@ -60,7 +60,7 @@
         "value": 76
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 68
       },
@@ -112,7 +112,7 @@
         "value": 121
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 95
       },
@@ -169,7 +169,7 @@
         "value": 276978
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 243168
       },
@@ -246,7 +246,7 @@
         "value": 14449
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 11059
       },
@@ -288,7 +288,7 @@
         "value": 11366
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 9456
       },
@@ -681,7 +681,7 @@
       "face-stolen": 2
     },
     "fotocast_mc": {
-      "name": "fotocast_mc",
+      "name": "Fotocast_MC",
       "playtime": 243168,
       "walk": 170311,
       "kills": 68,
@@ -692,7 +692,7 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1797969600000,
+      "last-seen": 1798480800000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 182178,
       "jumps": 71794,
@@ -718,7 +718,7 @@
         "lore": 1696,
         "klettern": 3133
       },
-      "tracked-minutes": 128,
+      "tracked-minutes": 129,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
@@ -728,9 +728,10 @@
         "2026-12-13": 9,
         "2026-12-15": 43,
         "2026-12-17": 1,
-        "2026-12-22": 31
+        "2026-12-22": 31,
+        "2026-12-28": 1
       },
-      "online-days": 8,
+      "online-days": 9,
       "nether": 0,
       "death-causes": {
         "cause-void": 2,

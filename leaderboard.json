@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:52:29.437905Z",
+  "updated": "2026-12-28T19:22:30.807494Z",
   "boards": {
     "walk": [
       {
@@ -28,9 +28,9 @@
         "value": 173459
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 170311
+        "value": 170967
       },
       {
         "name": "YonDragon_YT",
@@ -60,7 +60,7 @@
         "value": 76
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 68
       },
@@ -112,9 +112,9 @@
         "value": 121
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 95
+        "value": 97
       },
       {
         "name": "JCrafter077",
@@ -169,9 +169,9 @@
         "value": 276978
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 243168
+        "value": 244782
       },
       {
         "name": "JoControl",
@@ -181,7 +181,7 @@
       {
         "name": "ButterflyCreeper",
         "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
-        "value": 222121
+        "value": 222131
       },
       {
         "name": "SilasHDx",
@@ -246,9 +246,9 @@
         "value": 14449
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 11059
+        "value": 11068
       },
       {
         "name": "Jonah893",
@@ -288,9 +288,9 @@
         "value": 11366
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 9456
+        "value": 9569
       },
       {
         "name": "YonDragon_YT",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1727278,
-    "elytra": 1207906,
-    "playtime": 2149993,
+    "walk": 1727934,
+    "elytra": 1218221,
+    "playtime": 2151617,
     "kills": 359,
-    "deaths": 537,
-    "mined": 237535,
-    "placed": 119207,
+    "deaths": 539,
+    "mined": 237544,
+    "placed": 119320,
     "diamonds": 1803,
-    "jumps": 591098
+    "jumps": 591566
   },
   "profiles": {
     "troadd": {
@@ -681,44 +681,44 @@
       "face-stolen": 2
     },
     "fotocast_mc": {
-      "name": "Fotocast_MC",
-      "playtime": 243168,
-      "walk": 170311,
+      "name": "fotocast_mc",
+      "playtime": 244782,
+      "walk": 170967,
       "kills": 68,
-      "deaths": 95,
-      "mined": 11059,
-      "placed": 9456,
+      "deaths": 97,
+      "mined": 11068,
+      "placed": 9569,
       "diamonds": 83,
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1798480800000,
+      "last-seen": 1798484400000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-      "elytra": 182178,
-      "jumps": 71794,
-      "eaten": 2320,
+      "elytra": 192493,
+      "jumps": 72262,
+      "eaten": 2349,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "firework_rocket",
-      "tool-count": 13146,
+      "tool-count": 13500,
       "mob": "skeleton",
-      "mob-count": 263,
-      "mobs-killed": 1522,
+      "mob-count": 267,
+      "mobs-killed": 1556,
       "killed-by": "player",
-      "killed-by-count": 189,
+      "killed-by-count": 190,
       "move": {
-        "laufen": 75760,
-        "sprinten": 94550,
-        "schwimmen": 16779,
-        "elytra": 182178,
+        "laufen": 76132,
+        "sprinten": 94835,
+        "schwimmen": 16947,
+        "elytra": 192493,
         "boot": 6377,
         "reiten": 1085,
         "lore": 1696,
         "klettern": 3133
       },
-      "tracked-minutes": 129,
+      "tracked-minutes": 155,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
@@ -729,15 +729,16 @@
         "2026-12-15": 43,
         "2026-12-17": 1,
         "2026-12-22": 31,
-        "2026-12-28": 1
+        "2026-12-28": 27
       },
       "online-days": 9,
-      "nether": 0,
+      "nether": 795,
       "death-causes": {
         "cause-void": 2,
-        "entity-player": 7,
+        "entity-player": 8,
         "entity-end_crystal": 3,
-        "cause-block_explosion": 1
+        "cause-block_explosion": 1,
+        "entity-iron_golem": 1
       },
       "victim": {
         "name": "JoControl",
@@ -898,7 +899,7 @@
     },
     "butterflycreeper": {
       "name": "ButterflyCreeper",
-      "playtime": 222121,
+      "playtime": 222131,
       "walk": 180240,
       "kills": 63,
       "deaths": 14,
@@ -908,7 +909,7 @@
       "fav-block": "netherrack",
       "fav-count": 1717,
       "first-joined": 1791216306620,
-      "last-seen": 1798405200000,
+      "last-seen": 1798484400000,
       "uuid": "fd86a9e7f3a34dbb9191cb3e91b8af70",
       "elytra": 145631,
       "jumps": 70963,
@@ -934,7 +935,7 @@
         "lore": 1089,
         "klettern": 3709
       },
-      "tracked-minutes": 425,
+      "tracked-minutes": 426,
       "night-minutes": 149,
       "activity": {
         "2026-12-08": 208,
@@ -943,9 +944,10 @@
         "2026-12-12": 35,
         "2026-12-13": 1,
         "2026-12-15": 26,
-        "2026-12-27": 3
+        "2026-12-27": 3,
+        "2026-12-28": 1
       },
-      "online-days": 7,
+      "online-days": 8,
       "nether": 0,
       "death-causes": {
         "entity-end_crystal": 2,
@@ -959,7 +961,7 @@
         "name": "ReferesXP",
         "count": 4
       },
-      "masks-owned": 12,
+      "masks-owned": 13,
       "face-stolen": 3
     },
     "troad13": {
@@ -1545,7 +1547,7 @@
         "count": 3
       },
       "masks-owned": 2,
-      "face-stolen": 2
+      "face-stolen": 4
     },
     "mcaffe13": {
       "name": "McAffe13",
@@ -1857,11 +1859,11 @@
     }
   },
   "masks": {
-    "captured": 48,
-    "worn-hours": 2.9682922222222223,
+    "captured": 50,
+    "worn-hours": 3.051111666666667,
     "top-face": "fotocast_mc",
     "top-face-count": 5,
-    "masked-kills": 14,
+    "masked-kills": 15,
     "reveals": 7
   },
   "season": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:23:47.176141Z",
+  "updated": "2026-12-29T17:53:52.092564Z",
   "boards": {
     "walk": [
       {
@@ -28,9 +28,9 @@
         "value": 174409
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 171635
+        "value": 171886
       },
       {
         "name": "YonDragon_YT",
@@ -60,7 +60,7 @@
         "value": 83
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 68
       },
@@ -112,7 +112,7 @@
         "value": 127
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 97
       },
@@ -169,9 +169,9 @@
         "value": 278345
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 245302
+        "value": 246278
       },
       {
         "name": "JoControl",
@@ -206,7 +206,7 @@
       {
         "name": "McAffe13",
         "uuid": "ca82c64011854c4f850bf90050a47684",
-        "value": 60450
+        "value": 60489
       }
     ],
     "mined": [
@@ -246,7 +246,7 @@
         "value": 14449
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 11068
       },
@@ -288,7 +288,7 @@
         "value": 11368
       },
       {
-        "name": "Fotocast_MC",
+        "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 9573
       },
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1740212,
-    "elytra": 1243107,
-    "playtime": 2167661,
+    "walk": 1740639,
+    "elytra": 1246260,
+    "playtime": 2168829,
     "kills": 369,
     "deaths": 550,
     "mined": 239381,
     "placed": 119898,
     "diamonds": 1805,
-    "jumps": 594616
+    "jumps": 594698
   },
   "profiles": {
     "troadd": {
@@ -630,9 +630,9 @@
       "face-stolen": 2
     },
     "fotocast_mc": {
-      "name": "Fotocast_MC",
-      "playtime": 245302,
-      "walk": 171635,
+      "name": "fotocast_mc",
+      "playtime": 246278,
+      "walk": 171886,
       "kills": 68,
       "deaths": 97,
       "mined": 11068,
@@ -643,31 +643,31 @@
       "first-joined": 1791211757447,
       "last-seen": 1798563600000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-      "elytra": 194076,
-      "jumps": 72404,
+      "elytra": 197229,
+      "jumps": 72479,
       "eaten": 2349,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "firework_rocket",
-      "tool-count": 13698,
+      "tool-count": 13818,
       "mob": "skeleton",
       "mob-count": 267,
-      "mobs-killed": 1557,
+      "mobs-killed": 1558,
       "killed-by": "player",
       "killed-by-count": 190,
       "move": {
-        "laufen": 76558,
-        "sprinten": 95076,
-        "schwimmen": 16983,
-        "elytra": 194076,
+        "laufen": 76732,
+        "sprinten": 95153,
+        "schwimmen": 17043,
+        "elytra": 197229,
         "boot": 6377,
         "reiten": 1085,
         "lore": 1696,
         "klettern": 3133
       },
-      "tracked-minutes": 165,
+      "tracked-minutes": 180,
       "night-minutes": 1,
       "activity": {
         "2026-12-08": 18,
@@ -679,7 +679,7 @@
         "2026-12-17": 1,
         "2026-12-22": 31,
         "2026-12-28": 27,
-        "2026-12-29": 10
+        "2026-12-29": 25
       },
       "online-days": 10,
       "nether": 795,
@@ -844,8 +844,8 @@
     },
     "minimcaffe": {
       "name": "MiniMcAffe",
-      "playtime": 5773,
-      "walk": 1807,
+      "playtime": 5926,
+      "walk": 1975,
       "kills": 2,
       "deaths": 10,
       "mined": 14,
@@ -854,10 +854,10 @@
       "fav-block": "podzol",
       "fav-count": 132,
       "first-joined": 1797103023411,
-      "last-seen": 1798556400000,
+      "last-seen": 1798563600000,
       "uuid": "3b8cae7a08064f75bb5567178287bbd7",
       "elytra": 0,
-      "jumps": 673,
+      "jumps": 679,
       "eaten": 30,
       "bred": 0,
       "fish": 0,
@@ -871,20 +871,20 @@
       "killed-by": "player",
       "killed-by-count": 10,
       "move": {
-        "laufen": 1027,
-        "sprinten": 779,
-        "schwimmen": 0,
+        "laufen": 1177,
+        "sprinten": 797,
+        "schwimmen": 2,
         "elytra": 0,
         "boot": 0,
         "reiten": 0,
         "lore": 0,
         "klettern": 5
       },
-      "tracked-minutes": 95,
+      "tracked-minutes": 97,
       "night-minutes": 0,
       "activity": {
         "2026-12-12": 23,
-        "2026-12-29": 72
+        "2026-12-29": 74
       },
       "online-days": 2,
       "nether": 0,
@@ -1562,8 +1562,8 @@
     },
     "mcaffe13": {
       "name": "McAffe13",
-      "playtime": 60450,
-      "walk": 42268,
+      "playtime": 60489,
+      "walk": 42276,
       "kills": 2,
       "deaths": 15,
       "mined": 8733,
@@ -1572,10 +1572,10 @@
       "fav-block": "netherrack",
       "fav-count": 726,
       "first-joined": 1794154196852,
-      "last-seen": 1798549200000,
+      "last-seen": 1798563600000,
       "uuid": "ca82c64011854c4f850bf90050a47684",
       "elytra": 0,
-      "jumps": 11630,
+      "jumps": 11631,
       "eaten": 174,
       "bred": 0,
       "fish": 0,
@@ -1589,8 +1589,8 @@
       "killed-by": "player",
       "killed-by-count": 38,
       "move": {
-        "laufen": 20534,
-        "sprinten": 21734,
+        "laufen": 20540,
+        "sprinten": 21736,
         "schwimmen": 2293,
         "elytra": 0,
         "boot": 6189,
@@ -1598,12 +1598,12 @@
         "lore": 0,
         "klettern": 876
       },
-      "tracked-minutes": 14,
+      "tracked-minutes": 15,
       "night-minutes": 0,
       "activity": {
         "2026-12-09": 1,
         "2026-12-12": 10,
-        "2026-12-29": 3
+        "2026-12-29": 4
       },
       "online-days": 3,
       "nether": 0,

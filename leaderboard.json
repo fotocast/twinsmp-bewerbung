@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:53:52.092564Z",
+  "updated": "2026-12-29T18:23:49.384904Z",
   "boards": {
     "walk": [
       {
@@ -28,7 +28,7 @@
         "value": 174409
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 171886
       },
@@ -60,7 +60,7 @@
         "value": 83
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 68
       },
@@ -112,7 +112,7 @@
         "value": 127
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 97
       },
@@ -169,7 +169,7 @@
         "value": 278345
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 246278
       },
@@ -246,7 +246,7 @@
         "value": 14449
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 11068
       },
@@ -288,7 +288,7 @@
         "value": 11368
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 9573
       },
@@ -630,7 +630,7 @@
       "face-stolen": 2
     },
     "fotocast_mc": {
-      "name": "fotocast_mc",
+      "name": "Fotocast_MC",
       "playtime": 246278,
       "walk": 171886,
       "kills": 68,
@@ -641,7 +641,7 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1798563600000,
+      "last-seen": 1798567200000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 197229,
       "jumps": 72479,
@@ -1268,7 +1268,7 @@
       "fav-block": "dirt",
       "fav-count": 4655,
       "first-joined": 1791212474130,
-      "last-seen": 1798552800000,
+      "last-seen": 1798567200000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 246012,
       "jumps": 64814,
@@ -1294,7 +1294,7 @@
         "lore": 4010,
         "klettern": 2064
       },
-      "tracked-minutes": 304,
+      "tracked-minutes": 306,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
@@ -1304,7 +1304,7 @@
         "2026-12-14": 12,
         "2026-12-15": 30,
         "2026-12-19": 2,
-        "2026-12-29": 64
+        "2026-12-29": 66
       },
       "online-days": 8,
       "nether": 0,

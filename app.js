@@ -454,7 +454,8 @@ async function loadFun() {
   const d = await getSiteData();
   // Countdown
   const cd = $("#season-countdown");
-  const s = d.season || {};
+  const fixed = window.TWIN_CONFIG?.nextSeason;
+  const s = d.season?.start > Date.now() ? d.season : fixed?.start > Date.now() ? fixed : d.season || {};
   clearInterval(loadFun.timer);
   if (s.start && s.start > Date.now()) {
     const units = h("div", { class: "cd-units" });

@@ -14,4 +14,6 @@ window.TWIN_CONFIG = {
   // Impressum: Angaben (Anschrift fehlt bewusst, kann als street/city ergaenzt werden).
   impressum: { name: "Liam Pott", email: "fotocast@outlook.de" },
   serverAddress: "stamina-smc.tun.ply.gg",
+  // Countdown auf der Startseite (gilt, solange der Server keinen eigenen Season-Termin meldet)
+  nextSeason: { name: "Season 2", start: Date.parse("2027-01-02T16:00:00+01:00") },
 };

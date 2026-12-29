@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:56:44.941656Z",
+  "updated": "2026-12-29T15:26:50.236321Z",
   "boards": {
     "walk": [
       {
@@ -318,13 +318,13 @@
     "players": 27,
     "walk": 1740212,
     "elytra": 1243107,
-    "playtime": 2166117,
+    "playtime": 2167661,
     "kills": 369,
     "deaths": 550,
     "mined": 239381,
     "placed": 119898,
     "diamonds": 1805,
-    "jumps": 594615
+    "jumps": 594616
   },
   "profiles": {
     "troadd": {
@@ -844,7 +844,7 @@
     },
     "minimcaffe": {
       "name": "MiniMcAffe",
-      "playtime": 4229,
+      "playtime": 5773,
       "walk": 1807,
       "kills": 2,
       "deaths": 10,
@@ -854,10 +854,10 @@
       "fav-block": "podzol",
       "fav-count": 132,
       "first-joined": 1797103023411,
-      "last-seen": 1798552800000,
+      "last-seen": 1798556400000,
       "uuid": "3b8cae7a08064f75bb5567178287bbd7",
       "elytra": 0,
-      "jumps": 672,
+      "jumps": 673,
       "eaten": 30,
       "bred": 0,
       "fish": 0,
@@ -880,11 +880,11 @@
         "lore": 0,
         "klettern": 5
       },
-      "tracked-minutes": 71,
+      "tracked-minutes": 95,
       "night-minutes": 0,
       "activity": {
         "2026-12-12": 23,
-        "2026-12-29": 48
+        "2026-12-29": 72
       },
       "online-days": 2,
       "nether": 0,

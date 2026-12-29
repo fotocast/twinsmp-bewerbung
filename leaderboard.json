@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:20:10.402768596Z",
+  "updated": "2026-12-29T22:50:10.232113325Z",
   "boards": {
     "walk": [
       {
@@ -30,7 +30,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 173159
+        "value": 173173
       },
       {
         "name": "YonDragon_YT",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 247748
+        "value": 247767
       },
       {
         "name": "JoControl",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1743659,
-    "elytra": 1248442,
-    "playtime": 2171886,
+    "walk": 1743673,
+    "elytra": 1248446,
+    "playtime": 2171905,
     "kills": 375,
     "deaths": 558,
     "mined": 239403,
     "placed": 120007,
     "diamonds": 1805,
-    "jumps": 595925
+    "jumps": 595943
   },
   "profiles": {
     "troadd": {
@@ -631,8 +631,8 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 247748,
-      "walk": 173159,
+      "playtime": 247767,
+      "walk": 173173,
       "kills": 70,
       "deaths": 101,
       "mined": 11076,
@@ -643,9 +643,9 @@
       "first-joined": 1791211757447,
       "last-seen": 1798581600000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-      "elytra": 199383,
-      "jumps": 73032,
-      "eaten": 2393,
+      "elytra": 199387,
+      "jumps": 73050,
+      "eaten": 2394,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
@@ -658,10 +658,10 @@
       "killed-by": "player",
       "killed-by-count": 194,
       "move": {
-        "laufen": 77351,
-        "sprinten": 95807,
+        "laufen": 77353,
+        "sprinten": 95820,
         "schwimmen": 17267,
-        "elytra": 199383,
+        "elytra": 199387,
         "boot": 6377,
         "reiten": 1085,
         "lore": 1696,

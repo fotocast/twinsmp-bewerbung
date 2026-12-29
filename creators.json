@@ -199,5 +199,18 @@
     "platform": "youtube",
     "link": "https://youtube.com/@mrbeast",
     "added": "2026-11-20T12:09:28.703058Z"
+  },
+  {
+    "name": "JanoxYT",
+    "uuid": "ed1b1ca460cd49f8a90c82b0ccaf3a82",
+    "links": [
+      {
+        "platform": "youtube",
+        "link": "https://www.youtube.com/@janoxtv"
+      }
+    ],
+    "platform": "youtube",
+    "link": "https://www.youtube.com/@janoxtv",
+    "added": "2026-12-29T15:12:41.305875Z"
   }
 ]

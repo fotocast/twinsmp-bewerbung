@@ -13,7 +13,7 @@ window.TWIN_CONFIG = {
   discordInvite: "https://discord.gg/M9KbfPg3w2",
   // Impressum: Angaben (Anschrift fehlt bewusst, kann als street/city ergaenzt werden).
   impressum: { name: "Liam Pott", email: "fotocast@outlook.de" },
-  serverAddress: "stamina-smc.tun.ply.gg",
+  serverAddress: "45.142.115.96:25590",
   // Countdown auf der Startseite (gilt, solange der Server keinen eigenen Season-Termin meldet)
   nextSeason: { name: "Season 2", start: Date.parse("2027-01-02T16:00:00+01:00") },
 };

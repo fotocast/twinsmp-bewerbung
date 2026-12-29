@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:49:03.726321Z",
+  "updated": "2026-12-29T12:19:04.043775Z",
   "boards": {
     "walk": [
       {
@@ -206,7 +206,7 @@
       {
         "name": "McAffe13",
         "uuid": "ca82c64011854c4f850bf90050a47684",
-        "value": 60256
+        "value": 60357
       }
     ],
     "mined": [
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1730163,
+    "walk": 1730222,
     "elytra": 1218382,
-    "playtime": 2154908,
+    "playtime": 2155009,
     "kills": 360,
     "deaths": 541,
-    "mined": 237559,
+    "mined": 237566,
     "placed": 119340,
     "diamonds": 1803,
-    "jumps": 592120
+    "jumps": 592153
   },
   "profiles": {
     "troadd": {
@@ -1556,11 +1556,11 @@
     },
     "mcaffe13": {
       "name": "McAffe13",
-      "playtime": 60256,
-      "walk": 42118,
+      "playtime": 60357,
+      "walk": 42177,
       "kills": 2,
       "deaths": 15,
-      "mined": 8726,
+      "mined": 8733,
       "placed": 1944,
       "diamonds": 5,
       "fav-block": "netherrack",
@@ -1569,22 +1569,22 @@
       "last-seen": 1798542000000,
       "uuid": "ca82c64011854c4f850bf90050a47684",
       "elytra": 0,
-      "jumps": 11573,
+      "jumps": 11606,
       "eaten": 172,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 6929,
+      "tool-count": 6936,
       "mob": "skeleton",
       "mob-count": 22,
-      "mobs-killed": 115,
+      "mobs-killed": 116,
       "killed-by": "player",
       "killed-by-count": 38,
       "move": {
-        "laufen": 20445,
-        "sprinten": 21672,
+        "laufen": 20475,
+        "sprinten": 21702,
         "schwimmen": 2293,
         "elytra": 0,
         "boot": 6189,

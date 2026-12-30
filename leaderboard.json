@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:29:44.925708066Z",
+  "updated": "2026-12-30T21:29:44.738838900Z",
   "boards": {
     "walk": [
       {
@@ -25,7 +25,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 176257
+        "value": 176259
       },
       {
         "name": "SilasHDx",
@@ -171,7 +171,7 @@
       {
         "name": "fotocast_mc",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 252427
+        "value": 252450
       },
       {
         "name": "JoControl",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1752797,
+    "walk": 1752799,
     "elytra": 1259973,
-    "playtime": 2184582,
+    "playtime": 2184605,
     "kills": 393,
     "deaths": 582,
     "mined": 239600,
     "placed": 120883,
     "diamonds": 1805,
-    "jumps": 600956
+    "jumps": 600957
   },
   "profiles": {
     "troadd": {
@@ -631,8 +631,8 @@
     },
     "fotocast_mc": {
       "name": "fotocast_mc",
-      "playtime": 252427,
-      "walk": 176257,
+      "playtime": 252450,
+      "walk": 176259,
       "kills": 83,
       "deaths": 106,
       "mined": 11130,
@@ -641,10 +641,10 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1798646400000,
+      "last-seen": 1798664400000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 204381,
-      "jumps": 74767,
+      "jumps": 74768,
       "eaten": 2484,
       "bred": 0,
       "fish": 0,
@@ -659,7 +659,7 @@
       "killed-by-count": 199,
       "move": {
         "laufen": 79043,
-        "sprinten": 97214,
+        "sprinten": 97215,
         "schwimmen": 17680,
         "elytra": 204381,
         "boot": 6377,

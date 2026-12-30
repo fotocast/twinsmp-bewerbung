@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:50:10.232113325Z",
+  "updated": "2026-12-30T14:29:17.531326685Z",
   "boards": {
     "walk": [
       {
@@ -28,7 +28,7 @@
         "value": 174409
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 173173
       },
@@ -60,7 +60,7 @@
         "value": 83
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 70
       },
@@ -112,7 +112,7 @@
         "value": 131
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 101
       },
@@ -169,7 +169,7 @@
         "value": 278345
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 247767
       },
@@ -246,7 +246,7 @@
         "value": 14449
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 11076
       },
@@ -288,7 +288,7 @@
         "value": 11368
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
         "value": 9673
       },
@@ -630,7 +630,7 @@
       "face-stolen": 2
     },
     "fotocast_mc": {
-      "name": "fotocast_mc",
+      "name": "Fotocast_MC",
       "playtime": 247767,
       "walk": 173173,
       "kills": 70,
@@ -641,7 +641,7 @@
       "fav-block": "netherrack",
       "fav-count": 926,
       "first-joined": 1791211757447,
-      "last-seen": 1798581600000,
+      "last-seen": 1798639200000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 199387,
       "jumps": 73050,

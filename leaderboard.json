@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:29:38.480139506Z",
+  "updated": "2026-12-30T15:59:41.344001520Z",
   "boards": {
     "walk": [
       {
@@ -10,7 +10,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 222740
+        "value": 224554
       },
       {
         "name": "JCrafter077",
@@ -23,9 +23,9 @@
         "value": 180460
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 174486
+        "value": 176041
       },
       {
         "name": "SilasHDx",
@@ -60,9 +60,9 @@
         "value": 85
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 72
+        "value": 80
       },
       {
         "name": "ButterflyCreeper",
@@ -109,12 +109,12 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 133
+        "value": 144
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 102
+        "value": 105
       },
       {
         "name": "JCrafter077",
@@ -169,14 +169,14 @@
         "value": 278345
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 250368
+        "value": 252035
       },
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 233106
+        "value": 234705
       },
       {
         "name": "ButterflyCreeper",
@@ -213,7 +213,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 34504
+        "value": 34537
       },
       {
         "name": "ButterflyCreeper",
@@ -246,9 +246,9 @@
         "value": 14449
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 11103
+        "value": 11126
       },
       {
         "name": "Jonah893",
@@ -265,7 +265,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 21893
+        "value": 21988
       },
       {
         "name": "SilasHDx",
@@ -288,9 +288,9 @@
         "value": 11368
       },
       {
-        "name": "fotocast_mc",
+        "name": "Fotocast_MC",
         "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
-        "value": 9739
+        "value": 9909
       },
       {
         "name": "YonDragon_YT",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1748154,
-    "elytra": 1259762,
-    "playtime": 2178970,
-    "kills": 380,
-    "deaths": 563,
-    "mined": 239510,
-    "placed": 120145,
+    "walk": 1751523,
+    "elytra": 1259973,
+    "playtime": 2182236,
+    "kills": 388,
+    "deaths": 577,
+    "mined": 239566,
+    "placed": 120410,
     "diamonds": 1805,
-    "jumps": 598972
+    "jumps": 600369
   },
   "profiles": {
     "troadd": {
@@ -630,13 +630,13 @@
       "face-stolen": 2
     },
     "fotocast_mc": {
-      "name": "fotocast_mc",
-      "playtime": 250368,
-      "walk": 174486,
-      "kills": 72,
-      "deaths": 102,
-      "mined": 11103,
-      "placed": 9739,
+      "name": "Fotocast_MC",
+      "playtime": 252035,
+      "walk": 176041,
+      "kills": 80,
+      "deaths": 105,
+      "mined": 11126,
+      "placed": 9909,
       "diamonds": 83,
       "fav-block": "netherrack",
       "fav-count": 926,
@@ -644,8 +644,8 @@
       "last-seen": 1798642800000,
       "uuid": "d03adf98fbae4dc79b9a8a273cc096c5",
       "elytra": 204381,
-      "jumps": 73880,
-      "eaten": 2423,
+      "jumps": 74677,
+      "eaten": 2475,
       "bred": 0,
       "fish": 0,
       "dragon": 0,
@@ -653,21 +653,21 @@
       "tool": "firework_rocket",
       "tool-count": 14048,
       "mob": "zombie",
-      "mob-count": 294,
-      "mobs-killed": 1666,
+      "mob-count": 303,
+      "mobs-killed": 1685,
       "killed-by": "player",
-      "killed-by-count": 195,
+      "killed-by-count": 198,
       "move": {
-        "laufen": 77930,
-        "sprinten": 96555,
-        "schwimmen": 17505,
+        "laufen": 78879,
+        "sprinten": 97161,
+        "schwimmen": 17676,
         "elytra": 204381,
         "boot": 6377,
         "reiten": 1085,
         "lore": 1696,
         "klettern": 3138
       },
-      "tracked-minutes": 246,
+      "tracked-minutes": 274,
       "night-minutes": 4,
       "activity": {
         "2026-12-08": 18,
@@ -680,7 +680,7 @@
         "2026-12-22": 31,
         "2026-12-28": 27,
         "2026-12-29": 48,
-        "2026-12-30": 43
+        "2026-12-30": 71
       },
       "online-days": 11,
       "nether": 795,
@@ -690,11 +690,12 @@
         "entity-end_crystal": 3,
         "cause-block_explosion": 1,
         "entity-iron_golem": 1,
-        "entity-zombie": 1
+        "entity-zombie": 1,
+        "entity-tnt": 3
       },
       "victim": {
         "name": "JoControl",
-        "count": 33
+        "count": 41
       },
       "nemesis": {
         "name": "JCrafter077",
@@ -1260,43 +1261,43 @@
     },
     "jocontrol": {
       "name": "JoControl",
-      "playtime": 233106,
-      "walk": 222740,
+      "playtime": 234705,
+      "walk": 224554,
       "kills": 26,
-      "deaths": 133,
-      "mined": 34504,
-      "placed": 21893,
+      "deaths": 144,
+      "mined": 34537,
+      "placed": 21988,
       "diamonds": 158,
       "fav-block": "dirt",
-      "fav-count": 4655,
+      "fav-count": 4672,
       "first-joined": 1791212474130,
       "last-seen": 1798642800000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-      "elytra": 246014,
-      "jumps": 65939,
-      "eaten": 1410,
+      "elytra": 246225,
+      "jumps": 66539,
+      "eaten": 1442,
       "bred": 2,
       "fish": 11,
       "dragon": 0,
       "wither": 0,
       "tool": "diamond_pickaxe",
-      "tool-count": 18325,
+      "tool-count": 18326,
       "mob": "zombie",
-      "mob-count": 215,
-      "mobs-killed": 733,
+      "mob-count": 220,
+      "mobs-killed": 740,
       "killed-by": "player",
-      "killed-by-count": 206,
+      "killed-by-count": 215,
       "move": {
-        "laufen": 84986,
-        "sprinten": 137754,
-        "schwimmen": 21158,
-        "elytra": 246014,
+        "laufen": 86059,
+        "sprinten": 138495,
+        "schwimmen": 21488,
+        "elytra": 246225,
         "boot": 4539,
         "reiten": 32772,
         "lore": 4010,
         "klettern": 2064
       },
-      "tracked-minutes": 362,
+      "tracked-minutes": 392,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
@@ -1307,19 +1308,20 @@
         "2026-12-15": 30,
         "2026-12-19": 2,
         "2026-12-29": 83,
-        "2026-12-30": 39
+        "2026-12-30": 69
       },
       "online-days": 9,
       "nether": 0,
       "death-causes": {
-        "entity-player": 19,
-        "cause-fire_tick": 7,
-        "cause-fall": 3,
+        "entity-player": 20,
+        "cause-fire_tick": 8,
+        "cause-fall": 4,
         "entity-creeper": 1,
-        "entity-end_crystal": 9,
+        "entity-end_crystal": 13,
         "cause-custom": 3,
         "cause-contact": 2,
-        "cause-block_explosion": 4
+        "cause-block_explosion": 4,
+        "entity-tnt": 4
       },
       "victim": {
         "name": "Fotocast_MC",
@@ -1327,7 +1329,7 @@
       },
       "nemesis": {
         "name": "Fotocast_MC",
-        "count": 29
+        "count": 37
       },
       "masks-owned": 2,
       "face-stolen": 4
@@ -1870,7 +1872,7 @@
     "current": {
       "name": "JoControl",
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-      "value": 7284,
+      "value": 8883,
       "kills": 7
     }
   },

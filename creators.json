@@ -212,5 +212,18 @@
     "platform": "youtube",
     "link": "https://www.youtube.com/@janoxtv",
     "added": "2026-12-29T15:12:41.305875Z"
+  },
+  {
+    "name": "LuxaTX",
+    "uuid": "f0c032ca5479416989db34e1a3a6e3f4",
+    "links": [
+      {
+        "platform": "youtube",
+        "link": "https://youtube.com/channel/UCaEmd66g2DAFGFppbF9vE-A"
+      }
+    ],
+    "platform": "youtube",
+    "link": "https://youtube.com/channel/UCaEmd66g2DAFGFppbF9vE-A",
+    "added": "2026-12-31T21:16:44.736235586Z"
   }
 ]

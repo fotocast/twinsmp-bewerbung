@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T21:29:44.738838900Z",
+  "updated": "2026-12-31T13:58:02.338524769Z",
   "boards": {
     "walk": [
+      {
+        "name": "JoControl",
+        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
+        "value": 225854
+      },
       {
         "name": "ReferesXP",
         "uuid": "c11396429c674aae8c16d36765d2c1de",
         "value": 225795
-      },
-      {
-        "name": "JoControl",
-        "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 225419
       },
       {
         "name": "JCrafter077",
@@ -176,7 +176,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 236256
+        "value": 237756
       },
       {
         "name": "ButterflyCreeper",
@@ -265,7 +265,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 22421
+        "value": 23004
       },
       {
         "name": "SilasHDx",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1752799,
+    "walk": 1753234,
     "elytra": 1259973,
-    "playtime": 2184605,
+    "playtime": 2186105,
     "kills": 393,
     "deaths": 582,
     "mined": 239600,
-    "placed": 120883,
+    "placed": 121466,
     "diamonds": 1805,
-    "jumps": 600957
+    "jumps": 601043
   },
   "profiles": {
     "troadd": {
@@ -1262,20 +1262,20 @@
     },
     "jocontrol": {
       "name": "JoControl",
-      "playtime": 236256,
-      "walk": 225419,
+      "playtime": 237756,
+      "walk": 225854,
       "kills": 28,
       "deaths": 148,
       "mined": 34546,
-      "placed": 22421,
+      "placed": 23004,
       "diamonds": 158,
       "fav-block": "dirt",
       "fav-count": 4672,
       "first-joined": 1791212474130,
-      "last-seen": 1798646400000,
+      "last-seen": 1798722000000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 246225,
-      "jumps": 66895,
+      "jumps": 66981,
       "eaten": 1452,
       "bred": 2,
       "fish": 11,
@@ -1289,16 +1289,16 @@
       "killed-by": "player",
       "killed-by-count": 220,
       "move": {
-        "laufen": 86525,
-        "sprinten": 138894,
-        "schwimmen": 21505,
+        "laufen": 86687,
+        "sprinten": 139166,
+        "schwimmen": 21506,
         "elytra": 246225,
         "boot": 4539,
         "reiten": 32772,
         "lore": 4010,
         "klettern": 2065
       },
-      "tracked-minutes": 414,
+      "tracked-minutes": 439,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
@@ -1309,9 +1309,10 @@
         "2026-12-15": 30,
         "2026-12-19": 2,
         "2026-12-29": 83,
-        "2026-12-30": 91
+        "2026-12-30": 91,
+        "2026-12-31": 25
       },
-      "online-days": 9,
+      "online-days": 10,
       "nether": 0,
       "death-causes": {
         "entity-player": 20,
@@ -1873,7 +1874,7 @@
     "current": {
       "name": "JoControl",
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-      "value": 10434,
+      "value": 11934,
       "kills": 9
     }
   },

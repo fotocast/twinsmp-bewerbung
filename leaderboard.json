@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:58:09.164762848Z",
+  "updated": "2026-12-31T21:11:51.459273827Z",
   "boards": {
     "walk": [
       {
@@ -502,61 +502,6 @@
       "masks-owned": 3,
       "face-stolen": 2
     },
-    "wild_alexxx": {
-      "name": "Wild_AleXXX",
-      "playtime": 68967,
-      "walk": 69902,
-      "kills": 5,
-      "deaths": 25,
-      "mined": 6735,
-      "placed": 3783,
-      "diamonds": 95,
-      "fav-block": "quartz_block",
-      "fav-count": 618,
-      "first-joined": 1795191622841,
-      "last-seen": 1795885200000,
-      "uuid": "da13bae295a549d68cd57d9d0eb96daa",
-      "elytra": 0,
-      "jumps": 19883,
-      "eaten": 239,
-      "bred": 0,
-      "fish": 0,
-      "dragon": 0,
-      "wither": 0,
-      "tool": "diamond_pickaxe",
-      "tool-count": 4740,
-      "mob": "zombie",
-      "mob-count": 43,
-      "mobs-killed": 170,
-      "killed-by": "player",
-      "killed-by-count": 17,
-      "move": {
-        "laufen": 46292,
-        "sprinten": 23609,
-        "schwimmen": 7442,
-        "elytra": 0,
-        "boot": 18764,
-        "reiten": 0,
-        "lore": 0,
-        "klettern": 290
-      },
-      "tracked-minutes": 0,
-      "night-minutes": 0,
-      "activity": {},
-      "online-days": 0,
-      "nether": 0,
-      "death-causes": {},
-      "victim": {
-        "name": "fotocast_mc",
-        "count": 1
-      },
-      "nemesis": {
-        "name": "fotocast_mc",
-        "count": 3
-      },
-      "masks-owned": 1,
-      "face-stolen": 5
-    },
     "yondragon_yt": {
       "name": "YonDragon_YT",
       "playtime": 278345,
@@ -627,6 +572,114 @@
         "count": 12
       },
       "masks-owned": 1,
+      "face-stolen": 2
+    },
+    "wild_alexxx": {
+      "name": "Wild_AleXXX",
+      "playtime": 68967,
+      "walk": 69902,
+      "kills": 5,
+      "deaths": 25,
+      "mined": 6735,
+      "placed": 3783,
+      "diamonds": 95,
+      "fav-block": "quartz_block",
+      "fav-count": 618,
+      "first-joined": 1795191622841,
+      "last-seen": 1795885200000,
+      "uuid": "da13bae295a549d68cd57d9d0eb96daa",
+      "elytra": 0,
+      "jumps": 19883,
+      "eaten": 239,
+      "bred": 0,
+      "fish": 0,
+      "dragon": 0,
+      "wither": 0,
+      "tool": "diamond_pickaxe",
+      "tool-count": 4740,
+      "mob": "zombie",
+      "mob-count": 43,
+      "mobs-killed": 170,
+      "killed-by": "player",
+      "killed-by-count": 17,
+      "move": {
+        "laufen": 46292,
+        "sprinten": 23609,
+        "schwimmen": 7442,
+        "elytra": 0,
+        "boot": 18764,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 290
+      },
+      "tracked-minutes": 0,
+      "night-minutes": 0,
+      "activity": {},
+      "online-days": 0,
+      "nether": 0,
+      "death-causes": {},
+      "victim": {
+        "name": "fotocast_mc",
+        "count": 1
+      },
+      "nemesis": {
+        "name": "fotocast_mc",
+        "count": 3
+      },
+      "masks-owned": 1,
+      "face-stolen": 5
+    },
+    "dangerlouigi": {
+      "name": "DangerLouigi",
+      "playtime": 9039,
+      "walk": 477,
+      "kills": 0,
+      "deaths": 5,
+      "mined": 1,
+      "placed": 1,
+      "diamonds": 0,
+      "fav-block": "shulker_box",
+      "fav-count": 1,
+      "first-joined": 1794154313380,
+      "last-seen": 1798405200000,
+      "uuid": "db6d99109eb94b7da0a754b9e415b741",
+      "elytra": 0,
+      "jumps": 135,
+      "eaten": 0,
+      "bred": 0,
+      "fish": 0,
+      "dragon": 0,
+      "wither": 0,
+      "mobs-killed": 0,
+      "killed-by": "player",
+      "killed-by-count": 5,
+      "move": {
+        "laufen": 108,
+        "sprinten": 369,
+        "schwimmen": 6,
+        "elytra": 0,
+        "boot": 0,
+        "reiten": 0,
+        "lore": 0,
+        "klettern": 0
+      },
+      "tracked-minutes": 21,
+      "night-minutes": 4,
+      "activity": {
+        "2026-12-11": 17,
+        "2026-12-20": 2,
+        "2026-12-27": 2
+      },
+      "online-days": 3,
+      "nether": 0,
+      "death-causes": {
+        "entity-player": 4
+      },
+      "nemesis": {
+        "name": "YonDragon_YT",
+        "count": 1
+      },
+      "masks-owned": 0,
       "face-stolen": 2
     },
     "fotocast_mc": {
@@ -704,59 +757,6 @@
       },
       "masks-owned": 10,
       "face-stolen": 4
-    },
-    "dangerlouigi": {
-      "name": "DangerLouigi",
-      "playtime": 9039,
-      "walk": 477,
-      "kills": 0,
-      "deaths": 5,
-      "mined": 1,
-      "placed": 1,
-      "diamonds": 0,
-      "fav-block": "shulker_box",
-      "fav-count": 1,
-      "first-joined": 1794154313380,
-      "last-seen": 1798405200000,
-      "uuid": "db6d99109eb94b7da0a754b9e415b741",
-      "elytra": 0,
-      "jumps": 135,
-      "eaten": 0,
-      "bred": 0,
-      "fish": 0,
-      "dragon": 0,
-      "wither": 0,
-      "mobs-killed": 0,
-      "killed-by": "player",
-      "killed-by-count": 5,
-      "move": {
-        "laufen": 108,
-        "sprinten": 369,
-        "schwimmen": 6,
-        "elytra": 0,
-        "boot": 0,
-        "reiten": 0,
-        "lore": 0,
-        "klettern": 0
-      },
-      "tracked-minutes": 21,
-      "night-minutes": 4,
-      "activity": {
-        "2026-12-11": 17,
-        "2026-12-20": 2,
-        "2026-12-27": 2
-      },
-      "online-days": 3,
-      "nether": 0,
-      "death-causes": {
-        "entity-player": 4
-      },
-      "nemesis": {
-        "name": "YonDragon_YT",
-        "count": 1
-      },
-      "masks-owned": 0,
-      "face-stolen": 2
     },
     "lqzu": {
       "name": "Lqzu",

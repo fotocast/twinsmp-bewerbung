@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T14:28:02.800309353Z",
+  "updated": "2026-12-31T14:58:02.362633640Z",
   "boards": {
     "walk": [
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 225905
+        "value": 225908
       },
       {
         "name": "ReferesXP",
@@ -176,7 +176,7 @@
       {
         "name": "JoControl",
         "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-        "value": 239556
+        "value": 240007
       },
       {
         "name": "ButterflyCreeper",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1753285,
+    "walk": 1753288,
     "elytra": 1259973,
-    "playtime": 2187905,
+    "playtime": 2188356,
     "kills": 393,
     "deaths": 582,
     "mined": 239600,
     "placed": 121693,
     "diamonds": 1805,
-    "jumps": 601075
+    "jumps": 601076
   },
   "profiles": {
     "troadd": {
@@ -1262,8 +1262,8 @@
     },
     "jocontrol": {
       "name": "JoControl",
-      "playtime": 239556,
-      "walk": 225905,
+      "playtime": 240007,
+      "walk": 225908,
       "kills": 28,
       "deaths": 148,
       "mined": 34546,
@@ -1275,7 +1275,7 @@
       "last-seen": 1798725600000,
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
       "elytra": 246225,
-      "jumps": 67013,
+      "jumps": 67014,
       "eaten": 1452,
       "bred": 2,
       "fish": 11,
@@ -1290,7 +1290,7 @@
       "killed-by-count": 220,
       "move": {
         "laufen": 86717,
-        "sprinten": 139188,
+        "sprinten": 139190,
         "schwimmen": 21506,
         "elytra": 246225,
         "boot": 4539,
@@ -1298,7 +1298,7 @@
         "lore": 4010,
         "klettern": 2065
       },
-      "tracked-minutes": 469,
+      "tracked-minutes": 476,
       "night-minutes": 0,
       "activity": {
         "2026-12-08": 4,
@@ -1310,7 +1310,7 @@
         "2026-12-19": 2,
         "2026-12-29": 83,
         "2026-12-30": 91,
-        "2026-12-31": 55
+        "2026-12-31": 62
       },
       "online-days": 10,
       "nether": 0,
@@ -1874,7 +1874,7 @@
     "current": {
       "name": "JoControl",
       "uuid": "4b0fe64f84d04e29aa1857e13af105fe",
-      "value": 13734,
+      "value": 14185,
       "kills": 9
     }
   },

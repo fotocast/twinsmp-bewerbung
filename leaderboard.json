@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:29:20.700881602Z",
+  "updated": "2027-01-01T22:59:22.276331270Z",
   "boards": {
     "walk": [
       {
@@ -35,7 +35,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 154828
+        "value": 155103
       },
       {
         "name": "Wild_AleXXX",
@@ -166,7 +166,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 278345
+        "value": 278941
       },
       {
         "name": "fotocast_mc",
@@ -238,7 +238,7 @@
       {
         "name": "YonDragon_YT",
         "uuid": "b70c0d38e976443eaab0b8a470716dec",
-        "value": 15298
+        "value": 15306
       },
       {
         "name": "Nosh_Game",
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1755701,
+    "walk": 1755976,
     "elytra": 1260262,
-    "playtime": 2191654,
+    "playtime": 2192250,
     "kills": 393,
     "deaths": 582,
-    "mined": 239613,
+    "mined": 239621,
     "placed": 121714,
     "diamonds": 1805,
-    "jumps": 601606
+    "jumps": 601672
   },
   "profiles": {
     "troadd": {
@@ -559,21 +559,21 @@
     },
     "yondragon_yt": {
       "name": "YonDragon_YT",
-      "playtime": 278345,
-      "walk": 154828,
+      "playtime": 278941,
+      "walk": 155103,
       "kills": 8,
       "deaths": 21,
-      "mined": 15298,
+      "mined": 15306,
       "placed": 7703,
       "diamonds": 47,
       "fav-block": "deepslate_bricks",
       "fav-count": 1234,
       "first-joined": 1795345554191,
-      "last-seen": 1798542000000,
+      "last-seen": 1798840800000,
       "uuid": "b70c0d38e976443eaab0b8a470716dec",
       "elytra": 91810,
-      "jumps": 24019,
-      "eaten": 587,
+      "jumps": 24085,
+      "eaten": 590,
       "bred": 13,
       "fish": 5,
       "dragon": 0,
@@ -582,12 +582,12 @@
       "tool-count": 4197,
       "mob": "creeper",
       "mob-count": 124,
-      "mobs-killed": 280,
+      "mobs-killed": 283,
       "killed-by": "player",
       "killed-by-count": 17,
       "move": {
-        "laufen": 94139,
-        "sprinten": 60689,
+        "laufen": 94300,
+        "sprinten": 60802,
         "schwimmen": 6385,
         "elytra": 91810,
         "boot": 12838,
@@ -595,8 +595,8 @@
         "lore": 0,
         "klettern": 4341
       },
-      "tracked-minutes": 698,
-      "night-minutes": 326,
+      "tracked-minutes": 708,
+      "night-minutes": 336,
       "activity": {
         "2026-12-08": 158,
         "2026-12-09": 12,
@@ -608,10 +608,11 @@
         "2026-12-20": 71,
         "2026-12-27": 21,
         "2026-12-28": 60,
-        "2026-12-29": 23
+        "2026-12-29": 23,
+        "2027-01-01": 10
       },
-      "online-days": 11,
-      "nether": 0,
+      "online-days": 12,
+      "nether": 84,
       "death-causes": {
         "entity-end_crystal": 2,
         "cause-fall": 3,

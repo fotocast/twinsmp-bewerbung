@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:11:51.459273827Z",
+  "updated": "2027-01-01T09:11:55.658326417Z",
   "boards": {
     "walk": [
       {
@@ -206,7 +206,7 @@
       {
         "name": "McAffe13",
         "uuid": "ca82c64011854c4f850bf90050a47684",
-        "value": 60633
+        "value": 60682
       }
     ],
     "mined": [
@@ -316,15 +316,15 @@
   },
   "totals": {
     "players": 27,
-    "walk": 1755344,
+    "walk": 1755367,
     "elytra": 1260262,
-    "playtime": 2190251,
+    "playtime": 2190300,
     "kills": 393,
     "deaths": 582,
-    "mined": 239605,
+    "mined": 239613,
     "placed": 121698,
     "diamonds": 1805,
-    "jumps": 601380
+    "jumps": 601423
   },
   "profiles": {
     "troadd": {
@@ -1571,20 +1571,20 @@
     },
     "mcaffe13": {
       "name": "McAffe13",
-      "playtime": 60633,
-      "walk": 42361,
+      "playtime": 60682,
+      "walk": 42384,
       "kills": 2,
       "deaths": 15,
-      "mined": 8738,
+      "mined": 8746,
       "placed": 1944,
       "diamonds": 5,
       "fav-block": "netherrack",
       "fav-count": 726,
       "first-joined": 1794154196852,
-      "last-seen": 1798743600000,
+      "last-seen": 1798790400000,
       "uuid": "ca82c64011854c4f850bf90050a47684",
       "elytra": 0,
-      "jumps": 11703,
+      "jumps": 11746,
       "eaten": 175,
       "bred": 0,
       "fish": 0,
@@ -1594,12 +1594,12 @@
       "tool-count": 6936,
       "mob": "zombie",
       "mob-count": 30,
-      "mobs-killed": 129,
+      "mobs-killed": 131,
       "killed-by": "player",
       "killed-by-count": 38,
       "move": {
-        "laufen": 20576,
-        "sprinten": 21785,
+        "laufen": 20579,
+        "sprinten": 21805,
         "schwimmen": 2293,
         "elytra": 0,
         "boot": 6189,
@@ -1607,15 +1607,16 @@
         "lore": 0,
         "klettern": 876
       },
-      "tracked-minutes": 17,
+      "tracked-minutes": 18,
       "night-minutes": 0,
       "activity": {
         "2026-12-09": 1,
         "2026-12-12": 10,
         "2026-12-29": 4,
-        "2026-12-31": 2
+        "2026-12-31": 2,
+        "2027-01-01": 1
       },
-      "online-days": 4,
+      "online-days": 5,
       "nether": 0,
       "death-causes": {
         "entity-end_crystal": 2

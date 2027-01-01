@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T09:10:12.462115911Z",
+  "updated": "2027-01-01T18:29:51.352727661Z",
   "videos": [
+    {
+      "id": "imkUlw1zodE",
+      "title": "Wie ich einen Corrupten Server Admin gestoppt habe",
+      "channel": "ButterflyCreeper",
+      "mc": "butterflycreeper",
+      "published": 1798822853000,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=imkUlw1zodE"
+    },
     {
       "id": "EEwVOU_ZkDE",
       "title": "Ich habe meine Teammates gekillt… aber ich war OFFLINE",
